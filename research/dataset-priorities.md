@@ -1,0 +1,28 @@
+# Project-wide conflict dataset ranking
+
+**November 29, 2026.** Priority reflects what can be built from records in hand, what is known about missing sources, and how well a stronger dataset could serve the research design. Pilot ratings refer to useful subdaily ordering evidence, including testing reported clocks. Sustained ratings refer to repeatable two-sided coverage with occurrence times, human damage, another damage or coercion measure, and interpretable reporting gaps. Ratings are qualitative. A conditional assessment depends on obtaining and checking the listed source.
+
+| Priority | Conflict | Evidence in hand | Pilot | Sustained multidimensional series |
+| ---: | --- | --- | --- | --- |
+| 1 | Vietnam | 638,760 ground-combat records, 555,653 usable clocks and 1,001 nearby opposite-side candidate pairs. VNDBA also measures material loss. | High | Medium for a wartime study if clock meaning and reporting coverage can be validated. Material loss is sparse in the close pairs. Separate 1973–75 INCDA files remain outstanding. |
+| 2 | Bosnia / Sarajevo | All ten parts of the UN commission chronology, including 28 February 1994 date headings. Includes shelling, civilian casualties, infrastructure and aid access. | High | Medium conditional on the daily Sector Sarajevo logs or comparable records. The chronology combines sources with heterogeneous detail. |
+| 3 | Cyprus | 34 public UNFICYP documents indexed, with 18 clocked or bounded observations among 40 curated rows. Some observations include both parties and quiet intervals. | High | Low–medium conditional on original observer reports. The documented active conflict window is short. |
+| 4 | Colombia | 94,450 CNMH cases, including 39,507 military-action cases, and 95,791 linked victim rows. Selected episodes and public tripartite cases supply within-case ordering. | High for selected episodes | Low–medium. Bulk dates lack clocks. The 64-violation annex and a recurring field series remain outstanding, and the annex's clock fields are still unverified. |
+| 5 | Yemen | 25,054 coalition air raids, 2,744 minute-timed coalition claims about Houthi activity, and 59 independent Hudaydah cases. | Medium | Low–medium conditional on UNMHA logs or comparable opposite-side ground reports. Independent cases have half-day labels at best. |
+| 6 | Iraq | 251,845 timestamped SIGACT records, especially explosive hazards and enemy actions. | Medium for chronology of recorded activity | Low. Initiators are poorly identified, and the release lacks systematic friendly-initiated actions and measured casualties or damage. |
+| 7 | Mindanao | One original civilian monitoring investigation with clocks, accounts from both sides, casualties and displacement. | Medium–high for the Midsayap episode | Low under current access. The availability of a recurring register is unverified. |
+| 8 | Sri Lanka | Final report confirms 12,678 complaints and archival deposit of the original SLMM Incident Management System. Public summaries cover both parties. | Medium for selected public cases | Low under current access. Potential rises substantially if a usable field-level export is released. Timestamp fields remain unverified. |
+| 9 | Kosovo | OSCE syntheses and exact tribunal references to original observer daily reports. | Medium | Low–medium conditional on retrieving a continuous run of original reports. |
+| 10 | Northern Ireland | The manuscript documents 426 preliminary measurements covering casualties, security activity and border restrictions. | Low for action ordering | Low without acquiring the British military logs or comparable records with clocks. The separate measurement table and NIRI records have not been audited in the workspace. |
+| 11 | Lebanon | The handoff describes a 2006 daily humanitarian dispatch series. UNIFIL reporting is a source lead. | Low for action ordering | Low without obtaining the dispatch file and recurring within-day military records with both sides. |
+| 12 | Falklands/Malvinas | Argentine, British and U.S. sources supply clocks for selected engagements. | High for individual engagements | Low. The campaign was short and the documents do not provide continuous common-observer coverage. |
+| 13 | Syria | SOHR and SNHR are identified sources. | Unverified | Low on present evidence. A sustained two-sided record of nonfatal actions with reliable clocks has not been verified. |
+| 14 | El Salvador | Public ONUSAL mission report and archive series. | Low | Low without original verification logs and evidence of sufficient incident frequency. |
+| 15 | Guatemala | Public MINUGUA report identifies six complaints in the observed ceasefire process. | Low | Very low for repeated armed interaction within that monitoring window. |
+| 16 | Georgia/Abkhazia | UNOMIG is an identified archival lead. | Unverified | Low based on available evidence. No suitable subdaily record series has been acquired. |
+
+**Israel–Gaza is the benchmark.** The paper documents two-sided UN reports with occurrence clocks up to five-minute precision. The handoff says the collaborator holds the expected-human-damage and crossings series. The source tables were not available for direct workspace audit.
+
+The best scale test with current data is Vietnam. Sarajevo and Cyprus are the strongest new observer-based pilots. Among the original projects, Colombia has the broadest recorded dimensions, Yemen has the sharper clocks but more asymmetric reporting, and Northern Ireland has a distinctive mobility measure with the weakest timing among those three.
+
+[Existing data inventory and workspace locations](conflict-data-review.md) · [New candidate evidence and archive paths](new-dataset-options.md) · [Vietnam clock audit](vietnam-ordering-review.md)

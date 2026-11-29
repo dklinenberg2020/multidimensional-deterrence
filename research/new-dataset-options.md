@@ -1,6 +1,7 @@
 # Ranked options for new conflict datasets
 
 November 29, 2026
+[Project-wide ranking including existing datasets](dataset-priorities.md)
 
 The ranking is a research priority judgment based on the records inspected, the likely value of a pilot and the evidence that a larger series survives. **Pilot** means a source-cited extract that can show within-day ordering over a bounded episode. **Sustained series** means recurring, reasonably comparable coverage of both sides with occurrence time, human outcomes and another measurable damage or coercion dimension. It also requires observation metadata sufficient to assess reporting gaps. High, medium and low are qualitative judgments. They do not imply numeric probabilities.
 
