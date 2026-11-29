@@ -104,11 +104,68 @@ def sivel(directory):
     }
 
 
+def vndba_completion(pilot_path, pairs_path):
+    pilot = pd.read_csv(pilot_path, dtype=str).set_index("master_event_id", verify_integrity=True)
+    start = pd.to_datetime(pilot["date"] + " " + pilot["event_time"], format="%Y-%m-%d %H:%M:%S")
+    end = pd.to_datetime(
+        pilot["completion_date"] + " " + pilot["completion_time"],
+        errors="coerce", format="%Y-%m-%d %H:%M",
+    )
+    pairs = pd.read_csv(pairs_path, dtype=str)
+    pairs = pairs.loc[pairs["data_file_origin"].eq("VNDBA") & pairs["date"].str.startswith("1969-")]
+    first = pairs["master_event_id"]
+    last = pairs["next_master_event_id"]
+    first_start = first.map(start)
+    first_end = first.map(end)
+    last_start = last.map(start)
+    usable = first_end.ge(first_start) & last_start.notna()
+    gap = (last_start - first_end).where(usable)
+    return {
+        "pilot_rows": len(pilot),
+        "usable_completion_fields": int(end.ge(start).sum()),
+        "same_start_and_completion": int(end.eq(start).sum()),
+        "completion_strictly_after_start": int(end.gt(start).sum()),
+        "candidate_pairs": len(pairs),
+        "earlier_completion_available": int(usable.sum()),
+        "second_start_after_first_completion": int(gap.gt(pd.Timedelta(0)).sum()),
+        "second_start_tied_with_first_completion": int(gap.eq(pd.Timedelta(0)).sum()),
+        "second_start_before_first_completion": int(gap.lt(pd.Timedelta(0)).sum()),
+        "strictly_ordered_pairs_with_positive_first_duration": int(
+            (gap.gt(pd.Timedelta(0)) & first_end.gt(first_start)).sum()
+        ),
+    }
+
+
+def sivel_party_candidates(path):
+    state_labels = {
+        "Armada", "CTI", "DAS", "Ejército", "Estado Colombiano", "Fiscalía",
+        "Fuerza Aerea", "Fuerza Pública", "Fuerzas Militares", "GAULA", "INPEC", "Policía", "SIJIN",
+    }
+    records = pd.read_csv(path, dtype=str)
+    flags = records.loc[records["time_language_matches"].astype(int).gt(0)]
+    parties = flags["party_as_listed"].fillna("").map(
+        lambda value: {label.strip() for label in value.split(",") if label.strip()}
+    )
+    return {
+        "case_rows": len(records),
+        "records_with_time_like_text": len(flags),
+        "state_label_present": int(parties.map(lambda labels: bool(labels & state_labels)).sum()),
+        "state_labels_only": int(parties.map(lambda labels: bool(labels) and labels <= state_labels).sum()),
+        "farc_ep_label_present": int(parties.map(lambda labels: "FARC-EP" in labels).sum()),
+        "farc_ep_label_only": int(parties.map(lambda labels: labels == {"FARC-EP"}).sum()),
+        "both_state_and_farc_ep_labels_present": int(
+            parties.map(lambda labels: "FARC-EP" in labels and bool(labels & state_labels)).sum()
+        ),
+    }
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("vietnam_tidy_csv", type=Path)
     parser.add_argument("colombia_source_directory", type=Path)
     parser.add_argument("--sivel-january", type=Path, help="Saved January 2002 case result pages")
+    parser.add_argument("--vndba-ordering", nargs=2, type=Path, metavar=("PILOT_CSV", "PAIRS_CSV"))
+    parser.add_argument("--sivel-party-queues", nargs="+", type=Path, metavar="QUEUE_CSV")
     args = parser.parse_args()
     result = {
         "vietnam": vietnam(args.vietnam_tidy_csv),
@@ -116,6 +173,12 @@ def main():
     }
     if args.sivel_january:
         result["colombia_sivel_january_2002_candidates"] = sivel(args.sivel_january)
+    if args.vndba_ordering:
+        result["vietnam_vndba_completion"] = vndba_completion(*args.vndba_ordering)
+    if args.sivel_party_queues:
+        result["colombia_sivel_party_candidates"] = {
+            path.name: sivel_party_candidates(path) for path in args.sivel_party_queues
+        }
     print(json.dumps(result, indent=2))
 
 

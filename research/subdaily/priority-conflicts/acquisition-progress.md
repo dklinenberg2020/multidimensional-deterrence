@@ -41,3 +41,11 @@ python scripts/extract_vndba_pilot.py ../deterrence-tidy/vietnam-tidy-incidents.
 ```
 
 The complete case review queues and VNDBA pilot CSV remain in the cloud workspace. The repository holds the script, aggregate audit and manually reviewed source-cited observations. [Prepared requests for original archival data](archive-request-drafts.md)
+
+## Checks for the next extraction pass
+
+- **Vietnam.** Among the 27 VNDBA 1969 pairs already screened at 30 minutes and 5 km, 26 later starts fall after the earlier reported completion and one overlaps. Every one of those 26 earlier actions has its completion recorded at the same minute as its start. Across the 2,477 pilot rows, 2,472 have a parseable completion at or after start, including 2,273 with identical clocks. Retain separate start and completion tests. Validate what zero recorded duration means before treating a gap as a response opportunity.
+- **Colombia.** Of the 2,416 timing candidates, 400 display at least one Colombian state-body label and 390 display FARC-EP. The counts overlap on 82 rows. State-body labels include military, police and other state institutions. Their presence does not establish which actor performed the timed action. The review should prioritize the state-labelled cases and look for additional government-side observations in periods and places shared with specific opposing actors. These two years alone have fewer than 500 flagged state-labelled cases under this screen.
+- **Sri Lanka and post-ceasefire Vietnam.** For incoming archival material, check the field dictionary and a continuous sample first. The switch rule's 30-day window begins on actual submission. The draft authorization and compose links do not verify submission.
+
+The [timing audit](../../audits/priority-timing-audit.json) records the checks. Reproduce with the prior [timing screen command](README.md#reproduce-the-timing-screen), adding `--vndba-ordering` with the 1969 pilot CSV followed by the Vietnam candidate-pairs CSV, and `--sivel-party-queues` with the two SIVeL annual review queues.

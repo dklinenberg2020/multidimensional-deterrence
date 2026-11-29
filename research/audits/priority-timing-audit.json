@@ -242,5 +242,37 @@
         "sha256": "7b9c9667113051c4ef01ec6d4fcbcc3a2231cbc228e65b9beee109522ad7bf34"
       }
     ]
+  },
+  "vietnam_vndba_completion": {
+    "pilot_rows": 2477,
+    "usable_completion_fields": 2472,
+    "same_start_and_completion": 2273,
+    "completion_strictly_after_start": 199,
+    "candidate_pairs": 27,
+    "earlier_completion_available": 27,
+    "second_start_after_first_completion": 26,
+    "second_start_tied_with_first_completion": 0,
+    "second_start_before_first_completion": 1,
+    "strictly_ordered_pairs_with_positive_first_duration": 0
+  },
+  "colombia_sivel_party_candidates": {
+    "sivel-2002-1-2-3-4-5-6-7-8-9-10-11-12-review-queue.csv": {
+      "case_rows": 3588,
+      "records_with_time_like_text": 1181,
+      "state_label_present": 206,
+      "state_labels_only": 88,
+      "farc_ep_label_present": 253,
+      "farc_ep_label_only": 184,
+      "both_state_and_farc_ep_labels_present": 60
+    },
+    "sivel-2003-1-2-3-4-5-6-7-8-9-10-11-12-review-queue.csv": {
+      "case_rows": 3236,
+      "records_with_time_like_text": 1235,
+      "state_label_present": 194,
+      "state_labels_only": 121,
+      "farc_ep_label_present": 137,
+      "farc_ep_label_only": 112,
+      "both_state_and_farc_ep_labels_present": 22
+    }
   }
 }
