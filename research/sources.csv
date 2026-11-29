@@ -26,3 +26,5 @@ yemen,air-raids-2015-2026.csv,publisher release,https://www.yemendataproject.org
 yemen,methodology.html,publisher methodology,https://www.yemendataproject.org/methodology-1,51338,f28c934b0c4cdd398ef917ebbab72733b0eb81357de49b3fbaeb17bce2eec990,
 yemen,data-page.html,release and license page,https://www.yemendataproject.org/data/,69146,a5605cca5c63f736b34a19f4008f8dcec1b53e4601bbde4095fc6a4c929008bb,
 vietnam,smith-2025-beyond-body-counts.pdf,release construction paper,https://gl-smith.github.io/VietnamWarData/papers/smith-2025-cmps-beyond-body-counts.pdf,17401245,e8f7f534a88ba11c2fac9e8dd47022eef7e82213bd48a32865113baa9b74e8bb,
+vietnam,vietwar_conga.rds,cleaned release,https://github.com/gl-smith/VietnamWarData/releases/download/v1.0.0/vietwar_conga.rds,2959924,6a0531a974b41daf3ac7d45ff1c109e5d7ca5d8931463ab1f9a3fecbaaea7e8a,Data redistribution terms unverified
+vietnam,conga-guide.pdf,technical guide,https://gl-smith.github.io/VietnamWarData/guides/conga-guide.pdf,1276395,83e9e3c9265d0bfb853b5ceb5c49c247885202c801e3739ed470f2201c79aa02,

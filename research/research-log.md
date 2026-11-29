@@ -1,5 +1,9 @@
 # Research log
 
+## Vietnam incident-based attack catalog
+
+Broadened the ground incident coding and acquired the Combat Naval Gunfire Support File to identify separately timed allied firing missions. The [incident catalog methods](vietnam-incident-attacks.md) document the two sources, clocks, and coverage limits.
+
 ## Vietnam attack extract
 
 Built 7,962 individual attack records using the VNDBA release classification, preserving clocks, objectives, losses, source links, and original timing ties. The category covers one initiating side. See the [attack dataset and audit](vietnam-attack-dataset.md).

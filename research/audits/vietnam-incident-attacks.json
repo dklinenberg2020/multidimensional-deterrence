@@ -1,0 +1,112 @@
+{
+  "VNDBA": {
+    "input_rows": 82635,
+    "selected": 30292,
+    "selected_outside_strict_archival_category": 22330,
+    "excluded_friendly_operation_rows": 40167,
+    "excluded_enemy_types": {
+      "Mined": 5518,
+      "Harrassed": 2837,
+      "Kidnapped": 1371,
+      "Sabatoged": 886,
+      "Destroyed": 385,
+      "Entered": 212,
+      "Blocked": 193,
+      "Booby Trapped": 156,
+      "Propagandized": 101,
+      "missing": 101,
+      "Damaged": 77,
+      "Stopped": 59,
+      "Stole": 58,
+      "Aggregate Acts Propaganda": 57,
+      "Engaged": 56,
+      "Aggregate Acts of Sabatoge": 32,
+      "Terrorized": 27,
+      "Burned": 18,
+      "Captured": 10,
+      "Aggregate Harrassments": 6,
+      "Aggregate Acts of Terror": 5,
+      "Aggregate Armed Attacks": 3,
+      "Distributed Leaflets": 3,
+      "Covertly Entered": 3,
+      "Lectured": 2
+    }
+  },
+  "CONGA": {
+    "release_rows": 161283,
+    "south_vietnam_1966_1969_input_rows": 107062,
+    "south_vietnam_1966_1969_control_keys": 70688,
+    "control_keys_passing_clock_screen": 36490,
+    "excluded_after_clock_screen": {
+      "missing_target_location": 2253,
+      "no_documented_destructive_ordnance": 24118,
+      "coordinates_outside_south_vietnam_screen": 268,
+      "missing_or_ineligible_target_type": 171,
+      "conflicting_target": 28,
+      "conflicting_ordnance_subset": 26
+    },
+    "selected": 9626,
+    "selected_with_coordinates": 8460
+  },
+  "combined_rows": 39918,
+  "by_year_and_source": {
+    "1963": {
+      "CONGA": 0,
+      "VNDBA": 3722
+    },
+    "1964": {
+      "CONGA": 0,
+      "VNDBA": 9536
+    },
+    "1965": {
+      "CONGA": 0,
+      "VNDBA": 6
+    },
+    "1966": {
+      "CONGA": 2554,
+      "VNDBA": 7
+    },
+    "1967": {
+      "CONGA": 4968,
+      "VNDBA": 3
+    },
+    "1968": {
+      "CONGA": 1430,
+      "VNDBA": 5
+    },
+    "1969": {
+      "CONGA": 674,
+      "VNDBA": 17013
+    }
+  },
+  "by_source_and_attack_type": {
+    "CONGA": {
+      "ambush": 0,
+      "assassination": 0,
+      "assault": 0,
+      "attack_unspecified": 0,
+      "bombing": 0,
+      "deliberate_killing": 0,
+      "explosive_detonation": 0,
+      "explosive_sabotage": 0,
+      "fire_unspecified": 0,
+      "grenade_attack": 0,
+      "harassing_fire": 0,
+      "naval_gunfire": 9626
+    },
+    "VNDBA": {
+      "ambush": 1243,
+      "assassination": 642,
+      "assault": 1070,
+      "attack_unspecified": 5007,
+      "bombing": 80,
+      "deliberate_killing": 62,
+      "explosive_detonation": 187,
+      "explosive_sabotage": 521,
+      "fire_unspecified": 1605,
+      "grenade_attack": 423,
+      "harassing_fire": 19452,
+      "naval_gunfire": 0
+    }
+  }
+}

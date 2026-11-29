@@ -1,5 +1,7 @@
 # Vietnam VNDBA attack records
 
+This older extract uses the archival category. For the later incident-based adaptation of Berman et al., see the [Vietnam attack incident catalog](vietnam-incident-attacks.md).
+
 The attack extract contains **7,962 individually reported, minute-stamped attacks** from the 82,635-row linked VNDBA action file. It applies the source release's broad `Attacks` category and requires a populated, nonaggregate incident type and a source same-day action count of one. Three source-classified attacks are explicitly labelled `Aggregate Armed Attacks` and are excluded. Source labels retain their original spelling. [VNDBA data and construction](subdaily/priority-conflicts/analysis-datasets.md#vietnam) · [Technical guide](https://gl-smith.github.io/VietnamWarData/guides/vndba-guide.pdf)
 
 | Source incident type | Records |
