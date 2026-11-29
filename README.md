@@ -7,6 +7,7 @@ Research repository for extending empirical deterrence response curves to multip
 - [Conflict data inventory and limitations](research/conflict-data-review.md)
 - [Ranked options for new datasets](research/new-dataset-options.md)
 - [Project-wide dataset ranking](research/dataset-priorities.md)
+- [Vietnam, Colombia and Sri Lanka timing thresholds and acquisition status](research/subdaily/priority-conflicts/README.md)
 - [Vietnam clock and ordering audit](research/vietnam-ordering-review.md)
 - [Incident data dictionary](research/data-dictionary.md)
 - [Acquired source inventory and SHA-256 checksums](research/sources.csv)

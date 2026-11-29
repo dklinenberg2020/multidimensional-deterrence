@@ -1,0 +1,11 @@
+case_group,date,clock_start,clock_end,clock_role,actor,basis,event,outcome,source_url
+SLMM-019,2003-03-10,09:00,09:30,approximate_occurrence_window,Sri Lanka Navy,Navy account reproduced by SLMM,Navy reports firing warning shots over the merchant vessel,,https://peaceinsrilanka.lk/negotiations/slmm-019
+SLMM-019,2003-03-10,,,relative_order_only,LTTE vessel,Navy account reproduced by SLMM,Navy reports fire from the LTTE vessel after its warning shots,No independent occurrence clock.,https://peaceinsrilanka.lk/negotiations/slmm-019
+SLMM-019,2003-03-10,10:30,,approximate_occurrence,Unknown,Navy account reproduced by SLMM,LTTE vessel reportedly caught fire and became disabled,Vessel disabled.,https://peaceinsrilanka.lk/negotiations/slmm-019
+SLMM-019,2003-03-10,14:00,,approximate_receipt,LTTE,LTTE account reproduced by SLMM,LTTE reports receiving message that tanker was under attack and sinking,,https://peaceinsrilanka.lk/negotiations/slmm-019
+SLMM-019,2003-03-10,15:09,,asserted_occurrence,Unknown,Navy clock reported to SLMM,Vessel reportedly sank,Sinking documented on Navy video. Cause unresolved by investigation.,https://peaceinsrilanka.lk/negotiations/slmm-019
+SLMM-015,2003-06-14,04:50,,asserted_occurrence,Sri Lanka Navy,Navy account reproduced by SLMM,Navy reports firing warning shots,Navy reports warning shots missed.,https://peaceinsrilanka.lk/negotiations/slmm-015
+SLMM-015,2003-06-14,05:30,05:40,asserted_occurrence_window,Unknown,Navy account reproduced by SLMM,Navy reports seeing and hearing an explosion on the tanker,Vessel caught fire.,https://peaceinsrilanka.lk/negotiations/slmm-015
+SLMM-015,2003-06-14,06:10,,asserted_communication,LTTE vessel,LTTE account reproduced by SLMM,LTTE reports captain called base and identified Navy vessels,Separate allegations about firing have no independently anchored clock in this account.,https://peaceinsrilanka.lk/negotiations/slmm-015
+SLMM-015,2003-06-14,06:23,,monitor_receipt,Sri Lanka Monitoring Mission,SLMM receipt log described in report,SLMM chief received notice of naval interception,,https://peaceinsrilanka.lk/negotiations/slmm-015
+SLMM-015,2003-06-14,09:00,,asserted_occurrence,Unknown,Navy account reproduced by SLMM,Navy reports tanker sank,Vessel lost.,https://peaceinsrilanka.lk/negotiations/slmm-015

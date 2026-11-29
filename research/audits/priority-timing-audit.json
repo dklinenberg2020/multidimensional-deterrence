@@ -1,0 +1,246 @@
+{
+  "vietnam": {
+    "timed_rows_in_two_sided_source_province_days": 81650,
+    "two_sided_source_province_days": 15173,
+    "by_year_and_source": [
+      {
+        "year": "1964",
+        "archive_series": "VNDBA",
+        "Enemy": 3473,
+        "Friendly": 2112
+      },
+      {
+        "year": "1965",
+        "archive_series": "VNDBA",
+        "Enemy": 5,
+        "Friendly": 6
+      },
+      {
+        "year": "1966",
+        "archive_series": "VNDBA",
+        "Enemy": 13,
+        "Friendly": 28
+      },
+      {
+        "year": "1967",
+        "archive_series": "VNDBA",
+        "Enemy": 19,
+        "Friendly": 36
+      },
+      {
+        "year": "1968",
+        "archive_series": "SITRA",
+        "Enemy": 8578,
+        "Friendly": 5472
+      },
+      {
+        "year": "1968",
+        "archive_series": "VNDBA",
+        "Enemy": 2,
+        "Friendly": 3
+      },
+      {
+        "year": "1969",
+        "archive_series": "SITRA",
+        "Enemy": 10337,
+        "Friendly": 7218
+      },
+      {
+        "year": "1969",
+        "archive_series": "VNDBA",
+        "Enemy": 1514,
+        "Friendly": 963
+      },
+      {
+        "year": "1970",
+        "archive_series": "SITRA",
+        "Enemy": 10229,
+        "Friendly": 6869
+      },
+      {
+        "year": "1971",
+        "archive_series": "SITRA",
+        "Enemy": 7718,
+        "Friendly": 5506
+      },
+      {
+        "year": "1972",
+        "archive_series": "SITRA",
+        "Enemy": 6501,
+        "Friendly": 5048
+      }
+    ]
+  },
+  "colombia_cinep_2002_candidates": {
+    "case_fragments": 4045,
+    "fragments_with_time_like_text": 1055,
+    "time_like_expressions": 1154,
+    "months": {
+      "01": {
+        "case_fragments": 373,
+        "fragments_with_time_like_text": 101,
+        "time_like_expressions": 118,
+        "source_pdf_sha256": "360a669771859cf7044ee93ef73de5e36a2069c9425b2a998f5bd24ea1ae4eb0"
+      },
+      "02": {
+        "case_fragments": 329,
+        "fragments_with_time_like_text": 103,
+        "time_like_expressions": 111,
+        "source_pdf_sha256": "533e87c5804d2df9bed01247d3e4e7baedff8447f1e79622242795015eb20474"
+      },
+      "03": {
+        "case_fragments": 366,
+        "fragments_with_time_like_text": 93,
+        "time_like_expressions": 98,
+        "source_pdf_sha256": "9bb811266db6d089080e59f492017a8deeb84a2331ac985696d250d5f6d9bec0"
+      },
+      "04": {
+        "case_fragments": 356,
+        "fragments_with_time_like_text": 80,
+        "time_like_expressions": 88,
+        "source_pdf_sha256": "c069753337495a42340bdc4f60e2e279be26f4eb45c93f1070897f39b645d885"
+      },
+      "05": {
+        "case_fragments": 349,
+        "fragments_with_time_like_text": 80,
+        "time_like_expressions": 94,
+        "source_pdf_sha256": "fafca7a15bf3af8456320b11a49b3fd1d6085c3ca16fd0ac1a917305ee2a6843"
+      },
+      "06": {
+        "case_fragments": 326,
+        "fragments_with_time_like_text": 81,
+        "time_like_expressions": 89,
+        "source_pdf_sha256": "9e56187b1f5b5f569c8028584772c088d76e856f7268de46953edd41560f4df0"
+      },
+      "07": {
+        "case_fragments": 313,
+        "fragments_with_time_like_text": 86,
+        "time_like_expressions": 94,
+        "source_pdf_sha256": "28fbf3d320b52748de83aca9318d7fb640c32d596f41239c3552453a38e7cfab"
+      },
+      "08": {
+        "case_fragments": 371,
+        "fragments_with_time_like_text": 85,
+        "time_like_expressions": 97,
+        "source_pdf_sha256": "229f4766648cdf8a550753deb80e6111dfa35b1f64726382f7d0065e985561f4"
+      },
+      "09": {
+        "case_fragments": 337,
+        "fragments_with_time_like_text": 78,
+        "time_like_expressions": 83,
+        "source_pdf_sha256": "897d057effd92c3c320692a56acf328d4db5fd0ba8c58b37721a79b9daa9d494"
+      },
+      "10": {
+        "case_fragments": 356,
+        "fragments_with_time_like_text": 73,
+        "time_like_expressions": 77,
+        "source_pdf_sha256": "253b3a258b57c68f4f591e63ed822dbdabc719f0ee15e97bd23fe70e6e3d1fc5"
+      },
+      "11": {
+        "case_fragments": 345,
+        "fragments_with_time_like_text": 116,
+        "time_like_expressions": 122,
+        "source_pdf_sha256": "9a75a937eb6fd865621dbaf2bba8e2337c69f4c63aacf997001a585a9ba97a67"
+      },
+      "12": {
+        "case_fragments": 224,
+        "fragments_with_time_like_text": 79,
+        "time_like_expressions": 83,
+        "source_pdf_sha256": "0d160eba562dae921fe1827e86df323550490dd47564930558dce9c9a7d25dcd"
+      }
+    }
+  },
+  "colombia_sivel_january_2002_candidates": {
+    "result_pages": 17,
+    "case_rows": 334,
+    "distinct_export_payloads": 334,
+    "rows_with_time_like_text": 111,
+    "pages": [
+      {
+        "page": 1,
+        "rows": 20,
+        "sha256": "ebeabeea04e7d0988a744e8dde7536a1c92d81fb387ed7d82fa83226903dbdc4"
+      },
+      {
+        "page": 2,
+        "rows": 20,
+        "sha256": "f862d0a4eb686f9a09e937266f1717ec1b3a2c8d38b1927149f447850ba4f5c8"
+      },
+      {
+        "page": 3,
+        "rows": 20,
+        "sha256": "95751b6399df673fc76fcb2f8d1bb759d97afbea9aa5dc40fba0ab52e0ee35cd"
+      },
+      {
+        "page": 4,
+        "rows": 20,
+        "sha256": "9c17036b05a6e079ffe17d49d3b77b5779c1485f1b0819c86290434478d444aa"
+      },
+      {
+        "page": 5,
+        "rows": 20,
+        "sha256": "8b19d3a2399398887c2bb6b8be0bed9c5320d0d0021590201d13ba8b581d13b3"
+      },
+      {
+        "page": 6,
+        "rows": 20,
+        "sha256": "c91f50dc969fac4c5a6c2df8d8ac7bf09450f4af374632c415317db193f137cd"
+      },
+      {
+        "page": 7,
+        "rows": 20,
+        "sha256": "3fae4631b3d8e7be5010211b12bbaa19f68f39349e034c74e16865ee4a654e1d"
+      },
+      {
+        "page": 8,
+        "rows": 20,
+        "sha256": "787d4c850d35cc7b2b1896b835be2f4c81dc21cd64716bbbb5d19658deae5483"
+      },
+      {
+        "page": 9,
+        "rows": 20,
+        "sha256": "8be10d2674472557a8ec2e6dc10d4b1f259e42cfb57e4d7c688a126781fac65f"
+      },
+      {
+        "page": 10,
+        "rows": 20,
+        "sha256": "94e4cac6d002ee33bd7dc71572f748ad9f4572f87c06ed1f03cd90294077d457"
+      },
+      {
+        "page": 11,
+        "rows": 20,
+        "sha256": "6e016916900a8deec4e9d77055df81575d9eace26fe8842fcb118033d4adb70d"
+      },
+      {
+        "page": 12,
+        "rows": 20,
+        "sha256": "d11e3c64ae39f25a69f70cc3e8dda28bc36f0181f411cb67e11d3251787757af"
+      },
+      {
+        "page": 13,
+        "rows": 20,
+        "sha256": "9cae797ad17580ab7664dd614b2b497bc50bfc29a927ed355751f7ef849ac2fc"
+      },
+      {
+        "page": 14,
+        "rows": 20,
+        "sha256": "ea26bc607b009fe3576a56b6c657cca9b965f09cc6263ed7258c478103f26ab2"
+      },
+      {
+        "page": 15,
+        "rows": 20,
+        "sha256": "6737943ab49be771ed471446e7428e79e186bc4246ca32f7679e7273e7f7ec46"
+      },
+      {
+        "page": 16,
+        "rows": 20,
+        "sha256": "bcf765fdb222c9f1c764bb820bd6499d86ef954c35f8dbbda55fdcf98f6c8a36"
+      },
+      {
+        "page": 17,
+        "rows": 14,
+        "sha256": "7b9c9667113051c4ef01ec6d4fcbcc3a2231cbc228e65b9beee109522ad7bf34"
+      }
+    ]
+  }
+}

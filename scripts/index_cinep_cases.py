@@ -38,7 +38,7 @@ def page_lines(page):
                 yield line["bbox"], text
 
 
-def index_pdf(path, month):
+def index_pdf(path, month, time_pattern=CLOCK):
     with fitz.open(path) as pdf:
         rows = []
         for page_number, page in enumerate(pdf, 1):
@@ -60,7 +60,7 @@ def index_pdf(path, month):
                 )
                 region = fitz.Rect(max(right - 171, 0), top, min(right + 2, page.rect.width), next_heading)
                 text = unicodedata.normalize("NFC", page.get_text(clip=region, sort=True))
-                expressions = [item.group(0) for item in CLOCK.finditer(text)]
+                expressions = [item.group(0) for item in time_pattern.finditer(text)]
                 rows.append({
                     "source_month": month,
                     "pdf_page": page_number,
