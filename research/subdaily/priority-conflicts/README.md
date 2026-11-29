@@ -1,4 +1,5 @@
 # Vietnam, Colombia and Sri Lanka acquisition priorities
+[Latest acquisitions and data locations](acquisition-progress.md)
 
 ## When to keep going or switch
 

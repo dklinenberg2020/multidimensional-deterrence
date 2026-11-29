@@ -21,7 +21,7 @@ DAYPART = re.compile(
 SIDES = ["Enemy", "Friendly"]
 
 
-def vietnam(path):
+def vietnam_clock_overlap(path):
     columns = ["incident_id", "date", "archive_series", "event_time", "place", "actor_reported", "event_type"]
     frame = pd.read_csv(path, usecols=columns, dtype=str)
     if not frame["incident_id"].is_unique:
@@ -37,7 +37,12 @@ def vietnam(path):
     untied = rows.loc[~rows.duplicated(partition + ["event_time"], keep=False)]
     known = untied.loc[untied["actor_reported"].isin(SIDES)]
     two_sided = known.groupby(partition)["actor_reported"].transform("nunique").eq(2)
-    overlap = known.loc[two_sided].assign(year=lambda table: table["date"].str[:4])
+    return known.loc[two_sided].assign(year=lambda table: table["date"].str[:4])
+
+
+def vietnam(path):
+    overlap = vietnam_clock_overlap(path)
+    partition = ["archive_series", "place", "date"]
     grouped = overlap.groupby(["year", "archive_series", "actor_reported"]).size().unstack(fill_value=0)
     return {
         "timed_rows_in_two_sided_source_province_days": len(overlap),

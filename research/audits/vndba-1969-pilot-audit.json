@@ -1,0 +1,23 @@
+{
+  "screened_rows": 2477,
+  "sides": {
+    "Enemy": 1514,
+    "Friendly": 963
+  },
+  "unique_component_matches": 2475,
+  "matching_component_start_clocks": 2475,
+  "matching_component_initiating_sides": 2475,
+  "any_positive_structure_loss": 15,
+  "positive_structure_loss_by_side": {
+    "n_friendly_structures_lost": 14,
+    "n_enemy_structures_lost": 1
+  },
+  "any_positive_selected_material_loss": 396,
+  "any_positive_selected_nonweapons_loss": 36,
+  "action_counter_equal_to_one_by_side": {
+    "Enemy": 1513,
+    "Friendly": 930
+  },
+  "action_counter_greater_than_one": 32,
+  "action_counter_missing_or_nonnumeric": 2
+}

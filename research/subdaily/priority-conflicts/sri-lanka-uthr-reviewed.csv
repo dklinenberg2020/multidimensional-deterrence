@@ -1,0 +1,4 @@
+reported_date,reported_clock,clock_role,place,attributed_actor,reported_action,outcome,qualification,source_url
+2005-05-28,18:30,occurrence,Batticaloa,LTTE,Shooting of police officer involved in tsunami relief,One death reported,UTHR attribution,https://gunasekare.github.io/mirrors/uthr.org/bulletins/bul38.htm
+2006-06-10,19:00,approximate_occurrence,"Wellawatte, Colombo",LTTE,Fatal shooting at a residence,One death reported,UTHR attribution,https://gunasekare.github.io/mirrors/uthr.org/bulletins/bul40.htm
+2006-11-08,19:00,occurrence,"Eravur, Batticaloa",LTTE,Fatal shooting at a residence,One death reported,UTHR attribution,https://gunasekare.github.io/mirrors/uthr.org/bulletins/bul42.htm
