@@ -1,5 +1,9 @@
 # Research log
 
+## Full Vietnam tidy export
+
+Exported all VNDBA and CONGA rows into a common CSV and preserved the full original columns in separate source tables. Also exported the complete overlapping ground-combat master separately. See the [full tidy files and data dictionary](vietnam-full-tidy.md).
+
 ## Vietnam incident-based attack catalog
 
 Broadened the ground incident coding and acquired the Combat Naval Gunfire Support File to identify separately timed allied firing missions. The [incident catalog methods](vietnam-incident-attacks.md) document the two sources, clocks, and coverage limits.

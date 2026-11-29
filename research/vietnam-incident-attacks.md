@@ -1,5 +1,7 @@
 # Vietnam attack incidents under the Berman et al. unit of observation
 
+For data preparation and analysis with all rows retained, use the [complete tidy files](vietnam-full-tidy.md). This page documents the earlier filtered research extract.
+
 This file treats a discrete reported violent incident as an attack. It follows the distinction in Berman, Khadka, Klinenberg and Klor between a recorded attack, which can include a barrage or multiple munitions, and an action, which groups attacks by the same side before an opponent attack. The Vietnam file stops at incident-level reporting. It adapts the unit to two source systems with different reporting rules and is not an exact reconstruction of the Gaza data. [Berman et al., Sections 3–5 and Table 3](https://eklor.huji.ac.il/publications/deterrence-through-response-curves-empirical-analysis-gaza-israel-conflict)
 
 ## Source and inclusion rules

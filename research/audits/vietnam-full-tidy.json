@@ -1,0 +1,24 @@
+{
+  "VNDBA": {
+    "rows": 365015,
+    "original_columns": 108,
+    "input_sha256": "6afb82129f32d0b8f5f0310ce20451b3c36322c374755e8752b4d29c2348fe27"
+  },
+  "CONGA": {
+    "rows": 161283,
+    "original_columns": 46,
+    "input_sha256": "6a0531a974b41daf3ac7d45ff1c109e5d7ca5d8931463ab1f9a3fecbaaea7e8a"
+  },
+  "GROUND_MASTER": {
+    "rows": 638760,
+    "original_columns": 43,
+    "input_sha256": "02372b4a134b1f39ec9c6575db7d257d6f353a77fe5855c1fb699c28511dd038"
+  },
+  "combined": {
+    "rows": 526298,
+    "source_series": {
+      "VNDBA": 365015,
+      "CONGA": 161283
+    }
+  }
+}
