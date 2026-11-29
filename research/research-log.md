@@ -1,5 +1,9 @@
 # Research log
 
+## Vietnam damage coverage and Sarajevo
+
+Audited Vietnam start pairs across distance and time cutoffs and screened the full February 1994 Sarajevo chronology. Retrieved original Sarajevo exhibits and documented the remaining access gap for a recurring daily report series. See the [follow-up audit](vietnam-sarajevo-follow-up.md).
+
 ## Vietnam, Colombia and Sri Lanka analysis builds
 
 Expanded the linked Vietnam VNDBA file to 82,635 minute-stamped single-action records and audited opposing-side support by province and year. Built a 37,699-case daily CNMH extract for Colombia and a 4,159-event daily UCDP extract for Sri Lanka. Acquired CINEP's 2004 and 2005 public case snapshots and added 50 reviewed Colombian source observations and 13 reviewed Sri Lankan observations. See the [analysis datasets and reproduction instructions](subdaily/priority-conflicts/analysis-datasets.md).
