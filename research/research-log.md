@@ -1,5 +1,9 @@
 # Research log
 
+## Vietnam, Colombia and Sri Lanka analysis builds
+
+Expanded the linked Vietnam VNDBA file to 82,635 minute-stamped single-action records and audited opposing-side support by province and year. Built a 37,699-case daily CNMH extract for Colombia and a 4,159-event daily UCDP extract for Sri Lanka. Acquired CINEP's 2004 and 2005 public case snapshots and added 50 reviewed Colombian source observations and 13 reviewed Sri Lankan observations. See the [analysis datasets and reproduction instructions](subdaily/priority-conflicts/analysis-datasets.md).
+
 ## Yemen and Colombia source expansion
 
 Extracted 2,746 ordered coalition claims from UN-circulated Yemen filings, with 2,744 usable minute clocks. Retrieved and indexed 506 pages of CINEP's Colombian case sections for 2002. The [coverage comparison](subdaily/yemen-colombia/README.md) records the remaining differences from the Gaza SITREP and links to the data and source audits.

@@ -31,6 +31,7 @@ COLUMNS = [
     "actor_as_reported", "observation", "outcome_as_reported", "clock_start", "clock_end",
     "daypart_as_reported", "source_timing_label", "time_role", "order_within_case",
     "comparison_observation_id", "qualification", "source_url", "source_locator",
+    "attribution_group",
 ]
 
 
@@ -76,6 +77,15 @@ def page_reference(page, row_number):
 
 
 def colombia_rows():
+    for r in read_csv(PRIORITY / "colombia-cinep-shared-case-actions.csv"):
+        yield row(
+            r["observation_id"], r["date"], r["observation"], r["source_url"],
+            case_group=f"cinep-{r['case_digest']}", place_as_reported=r["location"],
+            actor_as_reported=r["reported_actor"], attribution_group=r["attribution"],
+            clock_start=r["clock_start"], clock_end=r["clock_end"], daypart_as_reported=r["reported_daypart"],
+            source_timing_label=r["precision"], order_within_case=r["sequence"], qualification=r["qualification"],
+            source_locator=f"{r['source_locator']} | SHA-256 {r['case_digest']}",
+        )
     for r in read_csv(PRIORITY / "colombia-sivel-2002-reviewed-sample.csv"):
         clock = r["occurrence_time_reported"]
         is_daypart = r["precision"] == "daypart"

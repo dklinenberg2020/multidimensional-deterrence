@@ -1,0 +1,172 @@
+{
+  "vietnam_vndba": {
+    "eligible_master_serial_dates": 86516,
+    "unique_component_matches": 83098,
+    "matched_clock_and_side": 83098,
+    "single_action_rows": 82635,
+    "by_year_and_side": [
+      {
+        "year": "1963",
+        "Enemy": 5327,
+        "Friendly": 0
+      },
+      {
+        "year": "1964",
+        "Enemy": 15538,
+        "Friendly": 3853
+      },
+      {
+        "year": "1965",
+        "Enemy": 16,
+        "Friendly": 6013
+      },
+      {
+        "year": "1966",
+        "Enemy": 12,
+        "Friendly": 11619
+      },
+      {
+        "year": "1967",
+        "Enemy": 15,
+        "Friendly": 16015
+      },
+      {
+        "year": "1968",
+        "Enemy": 7,
+        "Friendly": 724
+      },
+      {
+        "year": "1969",
+        "Enemy": 21553,
+        "Friendly": 1943
+      }
+    ],
+    "same_province_year_side_counts": {
+      "1964": {
+        "Enemy": 15538,
+        "Friendly": 3853
+      },
+      "1965": {
+        "Enemy": 16,
+        "Friendly": 2298
+      },
+      "1966": {
+        "Enemy": 12,
+        "Friendly": 5790
+      },
+      "1967": {
+        "Enemy": 15,
+        "Friendly": 3566
+      },
+      "1968": {
+        "Enemy": 7,
+        "Friendly": 103
+      },
+      "1969": {
+        "Enemy": 21545,
+        "Friendly": 1943
+      }
+    },
+    "same_province_unique_clock_adjacent_opposite_side_pairs": {
+      "1963": 0,
+      "1964": 2046,
+      "1965": 4,
+      "1966": 9,
+      "1967": 5,
+      "1968": 2,
+      "1969": 758
+    },
+    "rows_with_same_province_date_and_start_tie": 9282,
+    "duration_status": {
+      "identical_reported_clocks": 75348,
+      "positive_reported_duration": 7190,
+      "missing_or_invalid_completion": 49,
+      "completion_before_start": 48
+    },
+    "recorded_positive_structure_loss": 2122,
+    "recorded_positive_nonweapon_loss": 3096
+  },
+  "daily_extracts": {
+    "colombia-cnmh-dated-military-cases": {
+      "military_case_rows": 39507,
+      "exact_day_and_municipality": 37699,
+      "source_initiative_side": {
+        "unassigned": 12990,
+        "state": 12717,
+        "organized_armed_group": 11992
+      },
+      "first_date": "1946-02-02",
+      "last_date": "2026-01-27"
+    },
+    "sri-lanka-ucdp-dated-fatal-events": {
+      "sri_lanka_source_rows": 4581,
+      "exact_day_events": 4159,
+      "first_date": "1989-01-05",
+      "last_date": "2019-04-21",
+      "violence_type_counts": {
+        "1": 3768,
+        "2": 78,
+        "3": 313
+      },
+      "state_ltte_state_based_events": 3669
+    }
+  },
+  "source_observations": {
+    "vietnam": {
+      "rows": 2477,
+      "source_component_matches": 2475
+    },
+    "colombia": {
+      "rows": 138,
+      "time_roles": {
+        "reported_daypart": 15,
+        "reported_occurrence": 104,
+        "bound_or_end": 2,
+        "communication": 2,
+        "relative_order": 6,
+        "date_only": 9
+      },
+      "linked_source_comparisons": 8
+    },
+    "sri_lanka": {
+      "rows": 26,
+      "time_roles": {
+        "reported_occurrence": 22,
+        "relative_order": 1,
+        "receipt": 2,
+        "communication": 1
+      },
+      "linked_source_comparisons": 0
+    }
+  },
+  "sivel_acquisition": {
+    "2002": {
+      "rows": 3588,
+      "distinct_case_payloads": 3588,
+      "time_language_candidates": 1181,
+      "manifest_sha256": "af227c06b5fda10544eeca8628e1d263879a7182fabe157485bad91dfd645f73"
+    },
+    "2003": {
+      "rows": 3236,
+      "distinct_case_payloads": 3236,
+      "time_language_candidates": 1235,
+      "manifest_sha256": "0b63de5947785cb52870d5886b93dd6360a8336b34e599d752c7511dd3309a86"
+    },
+    "2004": {
+      "rows": 2631,
+      "distinct_case_payloads": 2631,
+      "time_language_candidates": 898,
+      "manifest_sha256": "8a3729e3ecbd48cfc83fc5f42c3d14996c18256f61875fa8401be292fe1557e6"
+    },
+    "2005": {
+      "rows": 2095,
+      "distinct_case_payloads": 2095,
+      "time_language_candidates": 813,
+      "manifest_sha256": "11a6829cd47daf2dccc5a0e7e757021f10367515c4664aebcb9776aca83cb3a7"
+    }
+  },
+  "ucdp_input_sha256": {
+    "ged261-csv.zip": "8c941d84954e555ee2e54f40fa04d9203bf1e2f962203d0a9930966c4947c667",
+    "ged261-codebook.pdf": "f767380ebbf365aec7586f98b6d100cafb69fb54010a908604d53bd9ad655972"
+  }
+}

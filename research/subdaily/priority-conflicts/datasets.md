@@ -1,5 +1,7 @@
 # Data and measurement for the Vietnam, Colombia and Sri Lanka pilots
 
+This page describes the original pilots. The [analysis builds](analysis-datasets.md) extend their coverage and provide updated counts.
+
 We assembled one research table per conflict from archival releases and source-cited case transcriptions. Vietnam's table preserves the incident-level military release and its linked measurements. The Colombian and Sri Lankan tables use the source observation as their unit. An observation can be an account of an action, an outcome, or a report about an event. Accounts of the same historical event can appear more than once, and timing disagreements remain visible. We preserve the reported role of the clock and retain unresolved attribution. We use neither proximity in time nor the order in which records are printed to infer a response.
 
 | Dataset | Unit | Rows | Current use |

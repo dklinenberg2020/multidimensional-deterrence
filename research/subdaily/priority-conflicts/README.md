@@ -1,6 +1,6 @@
 # Vietnam, Colombia and Sri Lanka acquisition priorities
 [Latest acquisitions and data locations](acquisition-progress.md)
-[Data and measurement write-up for all three pilots](datasets.md)
+[Current analysis files, counts and methods](analysis-datasets.md) · [Original pilot write-up](datasets.md)
 
 ## When to keep going or switch
 
