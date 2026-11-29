@@ -1,0 +1,33 @@
+{
+  "input_action_rows": 82635,
+  "input_action_rows_by_initiating_side": {
+    "Enemy": 42468,
+    "Friendly": 40167
+  },
+  "source_attacks_category_rows": 7965,
+  "source_aggregate_labels_excluded": 3,
+  "strict_attack_rows": 7962,
+  "attack_rows_by_initiating_side": {
+    "Enemy": 7962
+  },
+  "attack_rows_by_year": {
+    "1963": 2789,
+    "1964": 1769,
+    "1965": 4,
+    "1966": 2,
+    "1967": 1,
+    "1969": 3397
+  },
+  "attack_rows_by_source_incident_type": {
+    "Assassinated": 642,
+    "Attacked": 5007,
+    "Ambused": 1243,
+    "Assaulted": 1070
+  },
+  "attack_rows_with_reported_objective": 7948,
+  "attack_rows_with_tied_clocks_in_full_action_file": 750,
+  "attack_rows_with_tied_clocks_in_attack_file": 244,
+  "positive_casualty_count": 5949,
+  "positive_structure_loss": 194,
+  "positive_nonweapon_material_loss": 252
+}

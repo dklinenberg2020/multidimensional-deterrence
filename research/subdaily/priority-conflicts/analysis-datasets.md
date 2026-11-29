@@ -12,6 +12,8 @@ The analysis files are in `/workspace/deterrence-subdaily-sources/analysis-datas
 
 ## Vietnam
 
+A separate [strict attack extract](../../vietnam-attack-dataset.md) classifies the source attack category and documents its one-sided coverage.
+
 The build uses the VietnamWarData 1.0.0 ground-combat master and detailed VNDBA component. It retains records in South Vietnam with a source-coded initiating side, a locatable province and coordinates, a usable whole-minute start, and an unambiguous serial–date join. The component must match the master's start and side and record one action in its native same-day count. Serial–date matches validate linkage between two parts of the release. Historical corroboration requires another source. The sample excludes encoded midnight, whose interpretation needs independent verification. [VietnamWarData release](https://github.com/gl-smith/VietnamWarData/releases/tag/v1.0.0) · [NARA publication guide](https://www.archives.gov/research/military/vietnam-war/electronic-data-files)
 
 | Year | Enemy | Friendly | Adjacent opposite-side starts on the same province-day, both at unique reported clocks |

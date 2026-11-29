@@ -1,5 +1,9 @@
 # Research log
 
+## Vietnam attack extract
+
+Built 7,962 individual attack records using the VNDBA release classification, preserving clocks, objectives, losses, source links, and original timing ties. The category covers one initiating side. See the [attack dataset and audit](vietnam-attack-dataset.md).
+
 ## Vietnam damage coverage and Sarajevo
 
 Audited Vietnam start pairs across distance and time cutoffs and screened the full February 1994 Sarajevo chronology. Retrieved original Sarajevo exhibits and documented the remaining access gap for a recurring daily report series. See the [follow-up audit](vietnam-sarajevo-follow-up.md).
