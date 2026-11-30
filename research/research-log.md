@@ -1,5 +1,9 @@
 # Research log
 
+## Sarajevo tribunal exhibit acquisition
+
+Acquired nine public exhibit PDFs and two Canadian intelligence compilations. Verified report dates where visible, found exact January and February 1994 exhibit references, and documented the remaining consecutive-coverage and access gaps. See the [acquisition report](subdaily/sarajevo/tribunal-acquisition.md).
+
 ## Full Vietnam tidy export
 
 Exported all VNDBA and CONGA rows into a common CSV and preserved the full original columns in separate source tables. Also exported the complete overlapping ground-combat master separately. See the [full tidy files and data dictionary](vietnam-full-tidy.md).
