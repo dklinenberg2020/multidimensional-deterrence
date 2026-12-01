@@ -1,5 +1,9 @@
 # Research log
 
+## Cyprus original UNFICYP cables
+
+Acquired the 129-page headquarters scan and transcribed 44 selected observations from reports dated July 20–26, 1974. Twenty-one use an occurrence clock. The [pilot and provenance](subdaily/cyprus-unficyp-acquisition.md) document the limitations for inferring within-location ordering and identify the Canadian daily operations logs.
+
 ## Sarajevo tribunal exhibit acquisition
 
 Acquired nine public exhibit PDFs and two Canadian intelligence compilations. Verified report dates where visible, found exact January and February 1994 exhibit references, and documented the remaining consecutive-coverage and access gaps. See the [acquisition report](subdaily/sarajevo/tribunal-acquisition.md).
