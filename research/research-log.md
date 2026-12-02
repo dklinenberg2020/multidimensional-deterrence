@@ -1,5 +1,9 @@
 # Research log
 
+## Longer conflict screen
+
+Retrieved and audited the 76,911-report Afghan War Diary and acquired eight Salvadoran CEDOC bulletins. Verified examples of separately timed actions and documented limits of the structured clocks. See the [longer-conflict screen](long-conflict-screen.md).
+
 ## Cyprus original UNFICYP cables
 
 Acquired the 129-page headquarters scan and transcribed 44 selected observations from reports dated July 20–26, 1974. Twenty-one use an occurrence clock. The [pilot and provenance](subdaily/cyprus-unficyp-acquisition.md) document the limitations for inferring within-location ordering and identify the Canadian daily operations logs.

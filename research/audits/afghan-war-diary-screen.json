@@ -1,0 +1,152 @@
+{
+  "by_action_type_and_year": {
+    "Enemy Action": {
+      "2004": {
+        "all_reports": 965,
+        "any_positive_casualty_field": 303,
+        "midnight_minute": 385,
+        "narrow_category_non_midnight_minute": 554,
+        "narrow_category_reports": 881,
+        "non_midnight_minute": 580,
+        "tracking_year_comparable": 965,
+        "tracking_year_differs": 965
+      },
+      "2005": {
+        "all_reports": 747,
+        "any_positive_casualty_field": 146,
+        "midnight_minute": 14,
+        "narrow_category_non_midnight_minute": 704,
+        "narrow_category_reports": 714,
+        "non_midnight_minute": 733,
+        "tracking_year_comparable": 747,
+        "tracking_year_differs": 747
+      },
+      "2006": {
+        "all_reports": 2667,
+        "any_positive_casualty_field": 557,
+        "midnight_minute": 74,
+        "narrow_category_non_midnight_minute": 2442,
+        "narrow_category_reports": 2505,
+        "non_midnight_minute": 2593,
+        "tracking_year_comparable": 2667,
+        "tracking_year_differs": 2667
+      },
+      "2007": {
+        "all_reports": 5589,
+        "any_positive_casualty_field": 1091,
+        "midnight_minute": 74,
+        "narrow_category_non_midnight_minute": 4792,
+        "narrow_category_reports": 4850,
+        "non_midnight_minute": 5515,
+        "tracking_year_comparable": 5576,
+        "tracking_year_differs": 6
+      },
+      "2008": {
+        "all_reports": 5368,
+        "any_positive_casualty_field": 956,
+        "midnight_minute": 62,
+        "narrow_category_non_midnight_minute": 4728,
+        "narrow_category_reports": 4788,
+        "non_midnight_minute": 5306,
+        "tracking_year_comparable": 980,
+        "tracking_year_differs": 0
+      },
+      "2009": {
+        "all_reports": 11742,
+        "any_positive_casualty_field": 1878,
+        "midnight_minute": 20,
+        "narrow_category_non_midnight_minute": 10791,
+        "narrow_category_reports": 10808,
+        "non_midnight_minute": 11722
+      }
+    },
+    "Friendly Action": {
+      "2004": {
+        "all_reports": 557,
+        "any_positive_casualty_field": 17,
+        "midnight_minute": 233,
+        "narrow_category_non_midnight_minute": 0,
+        "narrow_category_reports": 11,
+        "non_midnight_minute": 324,
+        "tracking_year_comparable": 557,
+        "tracking_year_differs": 557
+      },
+      "2005": {
+        "all_reports": 1270,
+        "any_positive_casualty_field": 448,
+        "midnight_minute": 8,
+        "narrow_category_non_midnight_minute": 229,
+        "narrow_category_reports": 229,
+        "non_midnight_minute": 1262,
+        "tracking_year_comparable": 1270,
+        "tracking_year_differs": 1270
+      },
+      "2006": {
+        "all_reports": 1487,
+        "any_positive_casualty_field": 720,
+        "midnight_minute": 28,
+        "narrow_category_non_midnight_minute": 404,
+        "narrow_category_reports": 410,
+        "non_midnight_minute": 1459,
+        "tracking_year_comparable": 1487,
+        "tracking_year_differs": 1487
+      },
+      "2007": {
+        "all_reports": 2907,
+        "any_positive_casualty_field": 998,
+        "midnight_minute": 165,
+        "narrow_category_non_midnight_minute": 735,
+        "narrow_category_reports": 739,
+        "non_midnight_minute": 2742,
+        "tracking_year_comparable": 2900,
+        "tracking_year_differs": 5
+      },
+      "2008": {
+        "all_reports": 2369,
+        "any_positive_casualty_field": 303,
+        "midnight_minute": 39,
+        "narrow_category_non_midnight_minute": 170,
+        "narrow_category_reports": 170,
+        "non_midnight_minute": 2330,
+        "tracking_year_comparable": 521,
+        "tracking_year_differs": 0
+      },
+      "2009": {
+        "all_reports": 5144,
+        "any_positive_casualty_field": 409,
+        "midnight_minute": 23,
+        "narrow_category_non_midnight_minute": 241,
+        "narrow_category_reports": 241,
+        "non_midnight_minute": 5121
+      }
+    }
+  },
+  "dates_with_at_least_one_report": 2185,
+  "earliest_date": "2004-01-01",
+  "latest_date": "2009-12-31",
+  "narrow_candidate_categories": [
+    "ambush",
+    "attack",
+    "direct fire",
+    "indirect fire"
+  ],
+  "records": 76911,
+  "report_types": {
+    "": 3,
+    "Air Mission": 431,
+    "Counter Insurgency": 4,
+    "Counter-Insurgency": 39,
+    "Criminal Event": 480,
+    "Detainee Operations": 1208,
+    "Enemy": 13,
+    "Enemy Action": 27078,
+    "Explosive Hazard": 23082,
+    "Friendly Action": 13734,
+    "Friendly Fire": 148,
+    "Non-Combat Event": 7719,
+    "Other": 2752,
+    "Suspicious Incident": 208,
+    "Unknown Initiated Action": 12
+  },
+  "unique_report_keys": 76911
+}
