@@ -1,5 +1,9 @@
 # Research log
 
+## El Salvador CEDOC transcription
+
+Transcribed 188 observations, including 80 attack candidates, and matched sample events against Salvadoran university, UN and press records. The [El Salvador dataset and coverage audit](subdaily/el-salvador/README.md) document four place-days with independently clocked actions by both sides in the CEDOC narrative and the later-war reporting leads.
+
 ## Longer conflict screen
 
 Retrieved and audited the 76,911-report Afghan War Diary and acquired eight Salvadoran CEDOC bulletins. Verified examples of separately timed actions and documented limits of the structured clocks. See the [longer-conflict screen](long-conflict-screen.md).

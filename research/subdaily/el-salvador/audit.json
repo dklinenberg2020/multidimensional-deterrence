@@ -1,0 +1,79 @@
+{
+  "attack_candidate_count": 80,
+  "attack_candidate_count_by_actor": {
+    "FMLN": 37,
+    "Fuerza Armada": 36,
+    "Fuerza Armada de Honduras": 2,
+    "unknown": 5
+  },
+  "attack_candidates_with_occurrence_clock": 24,
+  "attack_categories": [
+    "ambush",
+    "attack",
+    "bombardment",
+    "counterfire",
+    "killing"
+  ],
+  "distinct_start_dates": 51,
+  "occurrence_clock_by_main_actor": {
+    "FMLN": 42,
+    "Fuerza Armada": 17
+  },
+  "place_days_with_clocked_attack_candidates_for_both_main_actors": [],
+  "place_days_with_occurrence_clock_for_both_main_actors": [
+    {
+      "date": "1983-09-23",
+      "place": "Nuevo Ed\u00e9n de San Juan"
+    },
+    {
+      "date": "1983-11-15",
+      "place": "Sector San Francisco Javier, Usulut\u00e1n"
+    },
+    {
+      "date": "1983-11-16",
+      "place": "Cruzadilla de San Juan, carretera Panamericana"
+    },
+    {
+      "date": "1983-11-30",
+      "place": "La Quinta y La Casona, Tierra Blanca"
+    }
+  ],
+  "rows": 188,
+  "rows_by_actor": {
+    "Detenido": 1,
+    "Escuadrones de la muerte": 1,
+    "FMLN": 95,
+    "FMLN; Escuadrones de la muerte": 1,
+    "FMLN; Fuerza Armada": 11,
+    "Fuerza Armada": 67,
+    "Fuerza Armada de Honduras": 3,
+    "Fuerzas estadounidenses seg\u00fan el bolet\u00edn": 1,
+    "unknown": 8
+  },
+  "rows_by_clock_role": {
+    "boundary": 1,
+    "none": 119,
+    "occurrence": 64,
+    "part_of_day": 1,
+    "reported_damage_observation": 2,
+    "reported_state": 1
+  },
+  "rows_by_dimension": {
+    "access": 7,
+    "coercion": 11,
+    "economic": 5,
+    "human": 54,
+    "physical": 16
+  },
+  "rows_by_source": {
+    "sv-cedoc-01": 10,
+    "sv-cedoc-02": 7,
+    "sv-cedoc-03": 2,
+    "sv-cedoc-04": 129,
+    "sv-cedoc-05": 6,
+    "sv-cedoc-06": 2,
+    "sv-cedoc-07": 6,
+    "sv-cedoc-09": 26
+  },
+  "rows_with_clock_flag": 4
+}
