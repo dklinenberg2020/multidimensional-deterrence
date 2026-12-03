@@ -1,0 +1,100 @@
+{
+  "attack_candidate_rows": 12454,
+  "attack_candidate_rows_screened_clock": 12057,
+  "attack_ordering_screen": {
+    "adjacent_untied_opposing_starts_within_30_minutes": 1,
+    "same_coded_coordinate_days_with_both_sides": 10
+  },
+  "by_year": {
+    "1973": {
+      "enemy_attack_candidate_screened_clock": 4186,
+      "enemy_single_screened_clock": 4377,
+      "enemy_vs_other_side_rows": 7520,
+      "friendly_attack_candidate_screened_clock": 12,
+      "friendly_single_screened_clock": 14,
+      "friendly_vs_other_side_rows": 56,
+      "incident_rows": 7650,
+      "screened_clock_rows": 4511,
+      "single_reported_incident": 4716
+    },
+    "1974": {
+      "enemy_attack_candidate_screened_clock": 5529,
+      "enemy_single_screened_clock": 5907,
+      "enemy_vs_other_side_rows": 8802,
+      "friendly_attack_candidate_screened_clock": 390,
+      "friendly_single_screened_clock": 395,
+      "friendly_vs_other_side_rows": 1754,
+      "incident_rows": 10577,
+      "screened_clock_rows": 6558,
+      "single_reported_incident": 6707
+    },
+    "1975": {
+      "enemy_attack_candidate_screened_clock": 1668,
+      "enemy_single_screened_clock": 1880,
+      "enemy_vs_other_side_rows": 2661,
+      "friendly_attack_candidate_screened_clock": 200,
+      "friendly_single_screened_clock": 203,
+      "friendly_vs_other_side_rows": 596,
+      "incident_rows": 3262,
+      "screened_clock_rows": 2114,
+      "single_reported_incident": 2168
+    }
+  },
+  "data_sha256": {
+    "FIX": "72d16afa092e9592c35cfb5fbc4cb59419683f9c145ed4bf9116b8161aecc3e7",
+    "PER1": "3dd1aa8eeddab87fd805ff4d702ef30f187d3b79266e973b94542241f79166b9",
+    "PER2": "038d0a50d8a70e2769566d7e88a55db124f11ffbe77ef18b6092d561f0cc28bd",
+    "PER3": "d54d64c044785a1e24965d42c81ef77b34d271c286808c827ccd2faec5cf58f6"
+  },
+  "excluded_clock_values": {
+    "": 3,
+    "0000": 8,
+    "0001": 5272,
+    "000?": 1,
+    "0060": 1,
+    "040": 1,
+    "1190": 1,
+    "1201": 437,
+    "1280": 1,
+    "1601": 2419,
+    "1960": 1,
+    "1|60": 1,
+    "2400": 149,
+    "2430": 1,
+    "2445": 1,
+    "2620": 1,
+    "2920": 1,
+    "3160": 1,
+    "6017": 1,
+    "730": 3,
+    "8277": 1,
+    "9000": 1
+  },
+  "incident_keys_with_positive_loss_counts": {
+    "L": 183,
+    "N": 15,
+    "P": 15783
+  },
+  "incidents_with_detail": {
+    "damage": 16242,
+    "forces": 11904,
+    "messages": 21334
+  },
+  "rows": {
+    "damage": 24395,
+    "forces": 12001,
+    "incidents": 21489,
+    "messages": 21394
+  },
+  "start_clock_status": {
+    "end_of_day_boundary": 149,
+    "invalid": 18,
+    "missing": 3,
+    "patterned_or_boundary": 8136,
+    "usable_minute": 13183
+  },
+  "start_date_max": "1975-04-21",
+  "start_date_min": "1973-01-26",
+  "start_dates_represented": 816,
+  "unique_incident_keys": 21489
+}

@@ -1,5 +1,9 @@
 # Research log
 
+## Vietnam INCDA acquisition
+
+Retrieved all four NARA INCDA tables in both ASCII formats and the online technical documentation. Built linked CSVs with 21,489 unique incident rows and audited timing, side coverage, and damage. See the [INCDA data and methods](vietnam-incda.md).
+
 ## El Salvador CEDOC transcription
 
 Transcribed 188 observations, including 80 attack candidates, and matched sample events against Salvadoran university, UN and press records. The [El Salvador dataset and coverage audit](subdaily/el-salvador/README.md) document four place-days with independently clocked actions by both sides in the CEDOC narrative and the later-war reporting leads.
