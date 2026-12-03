@@ -1,0 +1,17 @@
+observation_id,date,clock,clock_basis,observation_type,actor_as_reported,recipient_as_reported,grid_as_reported,source_pdf,pdf_page,related_observation_id,notes
+J19690117-01,1969-01-17,12:50,message_clock,explicit_quiet,1/35 observer,,950662,69-01-11-20.pdf,75,,Landing zone reported cold. The grid is supplied by the location entry on the following page.
+J19690117-02,1969-01-17,14:30,ongoing_at_report,ground_to_air_fire,Ground fire source unidentified,Aircraft,,69-01-11-20.pdf,76,,CSM reports incoming fire east of perimeter. Onset is unknown.
+J19690117-03,1969-01-17,14:55,ongoing_at_report,gunship_activity,Gunships,,,69-01-11-20.pdf,76,J19690117-02,Gunships reported working in the area of the ground-to-air fire. The entry does not state a discharge.
+J19690117-04,1969-01-17,16:15,completed_by_report,airstrike,Supporting aircraft,Enemy as described by CSM,960626,69-01-11-20.pdf,77,,CSM reports an airstrike had just been carried out. Its exact execution time is unknown.
+J19690121-01,1969-01-21,10:25,message_clock,small_arms_fire,D Company,Individual then present,YA939685,S_01_69.pdf,33,,Clock dates the report. Grid is the company's approximate position during this contact. The summary describes return fire immediately afterward.
+J19690121-02,1969-01-21,10:25,relative_order_only,return_fire,Enemy force of unknown size,D Company,YA939685,S_01_69.pdf,33,J19690121-01,The preceding message clock is retained as a reference. The summary supplies relative order and no distinct clock for return fire.
+J19690121-03,1969-01-21,10:45,occurrence_recalled,contact_broken,D Company,Enemy force of unknown size,,S_01_69.pdf,34,J19690121-01,Reported at 10:50.
+J19690121-04,1969-01-21,10:47,occurrence_recalled,contact_regained,D Company,Enemy force of unknown size,,S_01_69.pdf,34,J19690121-03,Reported at 10:50.
+J19690121-05,1969-01-21,13:30,summary_occurrence,unit_position,D Company,,937683,S_01_69.pdf,37,,D Company position. Used as the spatial reference for the VNDBA audit.
+J19690121-06,1969-01-21,13:50,ongoing_at_report,mortar_fire,Enemy as described by D Company,D Company,,S_01_69.pdf,34,,The narrative summary on p. 37 gives 13:55 for onset. Page 33 gives 13:40 for a report also mentioning mortars. The entries do not resolve the onset.
+J19690121-07,1969-01-21,14:20,decision_report,fire_request_declined,1/35 Battalion Commander,Suspected enemy location,926693,S_01_69.pdf,35,,Brigade requested immediate artillery fire and the battalion declined. This documents the decision on this request.
+J19690121-08,1969-01-21,17:50,ongoing_at_report,mortar_fire,Enemy as described by D Company,D Company,,S_01_69.pdf,35,,D Company requested gunships.
+J19690121-09,1969-01-21,18:03,ongoing_at_report,mortar_fire,Enemy as described by the companies,A and D Companies,925695,S_01_69.pdf,35,J19690121-08,Grid is a suspected firing origin. The entries do not establish separate attacks.
+J19690121-10,1969-01-21,18:15,completed_by_report,mortar_fire_ceased,Enemy as described by D Company,D Company,,S_01_69.pdf,35,J19690121-09,Clock dates the report that mortars had ceased.
+J19690121-11,1969-01-21,18:16,ongoing_at_report,airstrike,Elliot 14,Suspected enemy location,925695,S_01_69.pdf,35,J19690121-09,Message says Elliot 14 is putting in an air strike. No damage count is assigned.
+J19690121-12,1969-01-21,18:30,summary_occurrence,gunship_fire,Gunships,Suspected enemy mortar positions,,S_01_69.pdf,37,J19690121-09,Summary specifically describes gunships firing. Relationship to the 18:16 airstrike is unresolved.

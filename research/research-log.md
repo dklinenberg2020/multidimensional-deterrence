@@ -1,5 +1,9 @@
 # Research log
 
+## Vietnam 1969 staff journals
+
+Acquired 34 PDFs and cross-checked a 16-observation transcription from two journal days against the native VNDBA extract. The pilot documents clocked actions, ongoing reports, and an explicit decision to decline artillery. The 1969 attack and damage audit quantifies what remains missing for response-curve estimation. See the [journal study and provenance](subdaily/vietnam-1969/README.md).
+
 ## Vietnam INCDA acquisition
 
 Retrieved all four NARA INCDA tables in both ASCII formats and the online technical documentation. Built linked CSVs with 21,489 unique incident rows and audited timing, side coverage, and damage. See the [INCDA data and methods](vietnam-incda.md).

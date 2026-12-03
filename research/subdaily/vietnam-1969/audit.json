@@ -1,0 +1,88 @@
+{
+  "pdfs": 34,
+  "pages": 3012,
+  "pdfs_by_kind": {
+    "daily_journal_part": 24,
+    "separate_attachment": 3,
+    "monthly_summary": 7
+  },
+  "daily_journal_pages": 2592,
+  "daily_journal_pages_with_at_least_35_letter_tokens": 1139,
+  "reviewed_observations": 16,
+  "native_vndba_rows_within_10_km_of_YA937683_on_or_spanning_1969_01_21": [
+    {
+      "source_row_id": "VNDBA:285146",
+      "sitrep_number": "A9022055E",
+      "grid": "YA908686",
+      "distance_km": 2.915,
+      "start_date": "1969-01-21",
+      "start_time": "04:20",
+      "completion_date": "1969-01-21",
+      "completion_time": "04:20",
+      "initiating_side": "Enemy"
+    }
+  ],
+  "baseline_pairs": 758,
+  "incident_attacks_by_source_and_side": [
+    {
+      "series": "CONGA",
+      "side": "Friendly",
+      "attacks": 674
+    },
+    {
+      "series": "VNDBA",
+      "side": "Enemy",
+      "attacks": 17013
+    }
+  ],
+  "comparisons": [
+    {
+      "radius_km": 5,
+      "maximum_gap_minutes": 60,
+      "pairs": 39,
+      "distinct_dates": 31,
+      "distinct_provinces": 16,
+      "earlier_side_counts": {
+        "Enemy": 20,
+        "Friendly": 19
+      },
+      "earlier_positive_human": 21,
+      "earlier_positive_material": 0,
+      "earlier_positive_human_and_material": 0,
+      "earlier_positive_duration_ends_before_later_start": 0,
+      "both_endpoints_in_incident_attack_file": 0
+    },
+    {
+      "radius_km": 5,
+      "maximum_gap_minutes": 30,
+      "pairs": 27,
+      "distinct_dates": 22,
+      "distinct_provinces": 12,
+      "earlier_side_counts": {
+        "Enemy": 13,
+        "Friendly": 14
+      },
+      "earlier_positive_human": 16,
+      "earlier_positive_material": 0,
+      "earlier_positive_human_and_material": 0,
+      "earlier_positive_duration_ends_before_later_start": 0,
+      "both_endpoints_in_incident_attack_file": 0
+    },
+    {
+      "radius_km": 1,
+      "maximum_gap_minutes": 60,
+      "pairs": 16,
+      "distinct_dates": 13,
+      "distinct_provinces": 10,
+      "earlier_side_counts": {
+        "Friendly": 11,
+        "Enemy": 5
+      },
+      "earlier_positive_human": 13,
+      "earlier_positive_material": 0,
+      "earlier_positive_human_and_material": 0,
+      "earlier_positive_duration_ends_before_later_start": 0,
+      "both_endpoints_in_incident_attack_file": 0
+    }
+  ]
+}
