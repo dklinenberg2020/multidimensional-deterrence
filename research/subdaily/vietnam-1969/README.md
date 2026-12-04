@@ -1,5 +1,7 @@
 # Vietnam 1969 battalion journal pilot
 
+The [four-week follow-up](four-week/README.md) audits consecutive days, captures additional infrastructure and movement records, and tests the scale decision.
+
 The 1st Battalion, 35th Infantry Regiment journals add timed U.S. actions, opposing fire as reported by the battalion, and some explicit observations of quiet or decisions to withhold fire. They support local historical chronology. The available pilot gives no basis for a Vietnam-wide response curve or a separate estimate of how infrastructure damage changes deterrence.
 
 ## Acquired records and hand transcription

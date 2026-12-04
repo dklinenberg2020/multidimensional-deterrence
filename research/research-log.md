@@ -1,5 +1,9 @@
 # Research log
 
+## Vietnam four-week journal feasibility test
+
+Reviewed two consecutive 14-day blocks and saved 109 source observations with day coverage and a reproducible timing audit. Original scans confirm a bridge demolition and village cordons. The sample yields 11 occurrence-clock or ongoing firing episodes per side. See the [results and source links](subdaily/vietnam-1969/four-week/README.md).
+
 ## Vietnam 1969 staff journals
 
 Acquired 34 PDFs and cross-checked a 16-observation transcription from two journal days against the native VNDBA extract. The pilot documents clocked actions, ongoing reports, and an explicit decision to decline artillery. The 1969 attack and damage audit quantifies what remains missing for response-curve estimation. See the [journal study and provenance](subdaily/vietnam-1969/README.md).

@@ -1,0 +1,544 @@
+{
+  "combined": {
+    "days": 28,
+    "dated_battalion_digest_days": 27,
+    "reviewed_source_observations": 109,
+    "observation_clock_bases": {
+      "context_clock": 9,
+      "none": 11,
+      "ongoing_report": 31,
+      "status_clock": 16,
+      "completed_by_report": 33,
+      "decision_report": 1,
+      "occurrence": 4,
+      "discovery_clock": 1,
+      "conflicting_report_clocks": 2,
+      "occurrence_end": 1
+    },
+    "original_scan_cross_checks": 19,
+    "observations_transcribed_directly_from_original": 4,
+    "active_fire_episodes_by_side": {
+      "allied": 11,
+      "opposing": 11
+    },
+    "fire_episodes_including_bounds_by_side": {
+      "allied": 26,
+      "opposing": 24
+    },
+    "both_sides_active_on_same_day": 5,
+    "both_sides_including_bounds_on_same_day": 12,
+    "days_without_reviewed_attributable_fire_even_with_bounds": 12,
+    "days_summary_no_significant_activity": 11,
+    "days_summary_no_significant_activity_but_message_fire_or_contact": [
+      "1969-01-05",
+      "1969-01-11",
+      "1969-01-12",
+      "1969-02-03",
+      "1969-02-04",
+      "1969-02-05"
+    ],
+    "explicit_quiet_location_observations": 9,
+    "explicit_no_action_observations": 1,
+    "by_day": {
+      "1969-01-01": {
+        "coverage_scope": "battalion_digest",
+        "reviewed_observations": 0,
+        "active_fire_episodes": {
+          "allied": 0,
+          "opposing": 0
+        },
+        "fire_episodes_including_bounds": {
+          "allied": 0,
+          "opposing": 0
+        },
+        "summary_no_significant_activity": false,
+        "message_fire_report": false
+      },
+      "1969-01-02": {
+        "coverage_scope": "battalion_digest",
+        "reviewed_observations": 2,
+        "active_fire_episodes": {
+          "allied": 0,
+          "opposing": 0
+        },
+        "fire_episodes_including_bounds": {
+          "allied": 1,
+          "opposing": 0
+        },
+        "summary_no_significant_activity": false,
+        "message_fire_report": true
+      },
+      "1969-01-03": {
+        "coverage_scope": "battalion_digest",
+        "reviewed_observations": 1,
+        "active_fire_episodes": {
+          "allied": 0,
+          "opposing": 0
+        },
+        "fire_episodes_including_bounds": {
+          "allied": 0,
+          "opposing": 0
+        },
+        "summary_no_significant_activity": true,
+        "message_fire_report": false
+      },
+      "1969-01-04": {
+        "coverage_scope": "battalion_digest",
+        "reviewed_observations": 2,
+        "active_fire_episodes": {
+          "allied": 0,
+          "opposing": 0
+        },
+        "fire_episodes_including_bounds": {
+          "allied": 0,
+          "opposing": 0
+        },
+        "summary_no_significant_activity": false,
+        "message_fire_report": true
+      },
+      "1969-01-05": {
+        "coverage_scope": "battalion_digest",
+        "reviewed_observations": 2,
+        "active_fire_episodes": {
+          "allied": 0,
+          "opposing": 1
+        },
+        "fire_episodes_including_bounds": {
+          "allied": 0,
+          "opposing": 1
+        },
+        "summary_no_significant_activity": true,
+        "message_fire_report": true
+      },
+      "1969-01-06": {
+        "coverage_scope": "battalion_digest",
+        "reviewed_observations": 1,
+        "active_fire_episodes": {
+          "allied": 0,
+          "opposing": 0
+        },
+        "fire_episodes_including_bounds": {
+          "allied": 0,
+          "opposing": 0
+        },
+        "summary_no_significant_activity": true,
+        "message_fire_report": false
+      },
+      "1969-01-07": {
+        "coverage_scope": "battalion_digest",
+        "reviewed_observations": 1,
+        "active_fire_episodes": {
+          "allied": 0,
+          "opposing": 0
+        },
+        "fire_episodes_including_bounds": {
+          "allied": 0,
+          "opposing": 0
+        },
+        "summary_no_significant_activity": true,
+        "message_fire_report": false
+      },
+      "1969-01-08": {
+        "coverage_scope": "battalion_digest",
+        "reviewed_observations": 7,
+        "active_fire_episodes": {
+          "allied": 0,
+          "opposing": 0
+        },
+        "fire_episodes_including_bounds": {
+          "allied": 0,
+          "opposing": 0
+        },
+        "summary_no_significant_activity": false,
+        "message_fire_report": true
+      },
+      "1969-01-09": {
+        "coverage_scope": "battalion_digest",
+        "reviewed_observations": 5,
+        "active_fire_episodes": {
+          "allied": 1,
+          "opposing": 1
+        },
+        "fire_episodes_including_bounds": {
+          "allied": 2,
+          "opposing": 1
+        },
+        "summary_no_significant_activity": false,
+        "message_fire_report": true
+      },
+      "1969-01-10": {
+        "coverage_scope": "battalion_digest",
+        "reviewed_observations": 1,
+        "active_fire_episodes": {
+          "allied": 0,
+          "opposing": 0
+        },
+        "fire_episodes_including_bounds": {
+          "allied": 0,
+          "opposing": 0
+        },
+        "summary_no_significant_activity": true,
+        "message_fire_report": false
+      },
+      "1969-01-11": {
+        "coverage_scope": "battalion_digest",
+        "reviewed_observations": 5,
+        "active_fire_episodes": {
+          "allied": 1,
+          "opposing": 0
+        },
+        "fire_episodes_including_bounds": {
+          "allied": 2,
+          "opposing": 1
+        },
+        "summary_no_significant_activity": true,
+        "message_fire_report": true
+      },
+      "1969-01-12": {
+        "coverage_scope": "battalion_digest",
+        "reviewed_observations": 2,
+        "active_fire_episodes": {
+          "allied": 0,
+          "opposing": 0
+        },
+        "fire_episodes_including_bounds": {
+          "allied": 0,
+          "opposing": 0
+        },
+        "summary_no_significant_activity": true,
+        "message_fire_report": true
+      },
+      "1969-01-13": {
+        "coverage_scope": "battalion_digest",
+        "reviewed_observations": 0,
+        "active_fire_episodes": {
+          "allied": 0,
+          "opposing": 0
+        },
+        "fire_episodes_including_bounds": {
+          "allied": 0,
+          "opposing": 0
+        },
+        "summary_no_significant_activity": false,
+        "message_fire_report": false
+      },
+      "1969-01-14": {
+        "coverage_scope": "battalion_digest",
+        "reviewed_observations": 1,
+        "active_fire_episodes": {
+          "allied": 0,
+          "opposing": 0
+        },
+        "fire_episodes_including_bounds": {
+          "allied": 0,
+          "opposing": 0
+        },
+        "summary_no_significant_activity": true,
+        "message_fire_report": false
+      },
+      "1969-02-01": {
+        "coverage_scope": "battalion_digest",
+        "reviewed_observations": 14,
+        "active_fire_episodes": {
+          "allied": 1,
+          "opposing": 3
+        },
+        "fire_episodes_including_bounds": {
+          "allied": 3,
+          "opposing": 4
+        },
+        "summary_no_significant_activity": false,
+        "message_fire_report": true
+      },
+      "1969-02-02": {
+        "coverage_scope": "battalion_digest",
+        "reviewed_observations": 2,
+        "active_fire_episodes": {
+          "allied": 1,
+          "opposing": 0
+        },
+        "fire_episodes_including_bounds": {
+          "allied": 1,
+          "opposing": 0
+        },
+        "summary_no_significant_activity": false,
+        "message_fire_report": true
+      },
+      "1969-02-03": {
+        "coverage_scope": "battalion_digest",
+        "reviewed_observations": 4,
+        "active_fire_episodes": {
+          "allied": 1,
+          "opposing": 0
+        },
+        "fire_episodes_including_bounds": {
+          "allied": 1,
+          "opposing": 1
+        },
+        "summary_no_significant_activity": true,
+        "message_fire_report": true
+      },
+      "1969-02-04": {
+        "coverage_scope": "battalion_digest",
+        "reviewed_observations": 6,
+        "active_fire_episodes": {
+          "allied": 0,
+          "opposing": 0
+        },
+        "fire_episodes_including_bounds": {
+          "allied": 1,
+          "opposing": 2
+        },
+        "summary_no_significant_activity": true,
+        "message_fire_report": true
+      },
+      "1969-02-05": {
+        "coverage_scope": "battalion_digest",
+        "reviewed_observations": 4,
+        "active_fire_episodes": {
+          "allied": 0,
+          "opposing": 0
+        },
+        "fire_episodes_including_bounds": {
+          "allied": 0,
+          "opposing": 0
+        },
+        "summary_no_significant_activity": true,
+        "message_fire_report": true
+      },
+      "1969-02-06": {
+        "coverage_scope": "battalion_digest",
+        "reviewed_observations": 5,
+        "active_fire_episodes": {
+          "allied": 1,
+          "opposing": 1
+        },
+        "fire_episodes_including_bounds": {
+          "allied": 1,
+          "opposing": 1
+        },
+        "summary_no_significant_activity": false,
+        "message_fire_report": true
+      },
+      "1969-02-07": {
+        "coverage_scope": "battalion_digest",
+        "reviewed_observations": 5,
+        "active_fire_episodes": {
+          "allied": 1,
+          "opposing": 0
+        },
+        "fire_episodes_including_bounds": {
+          "allied": 2,
+          "opposing": 2
+        },
+        "summary_no_significant_activity": false,
+        "message_fire_report": true
+      },
+      "1969-02-08": {
+        "coverage_scope": "battalion_digest",
+        "reviewed_observations": 0,
+        "active_fire_episodes": {
+          "allied": 0,
+          "opposing": 0
+        },
+        "fire_episodes_including_bounds": {
+          "allied": 0,
+          "opposing": 0
+        },
+        "summary_no_significant_activity": false,
+        "message_fire_report": false
+      },
+      "1969-02-09": {
+        "coverage_scope": "attached_company_digest_only",
+        "reviewed_observations": 2,
+        "active_fire_episodes": {
+          "allied": 0,
+          "opposing": 0
+        },
+        "fire_episodes_including_bounds": {
+          "allied": 1,
+          "opposing": 1
+        },
+        "summary_no_significant_activity": false,
+        "message_fire_report": true
+      },
+      "1969-02-10": {
+        "coverage_scope": "battalion_digest",
+        "reviewed_observations": 7,
+        "active_fire_episodes": {
+          "allied": 1,
+          "opposing": 0
+        },
+        "fire_episodes_including_bounds": {
+          "allied": 2,
+          "opposing": 2
+        },
+        "summary_no_significant_activity": false,
+        "message_fire_report": true
+      },
+      "1969-02-11": {
+        "coverage_scope": "battalion_digest",
+        "reviewed_observations": 5,
+        "active_fire_episodes": {
+          "allied": 1,
+          "opposing": 1
+        },
+        "fire_episodes_including_bounds": {
+          "allied": 3,
+          "opposing": 1
+        },
+        "summary_no_significant_activity": false,
+        "message_fire_report": true
+      },
+      "1969-02-12": {
+        "coverage_scope": "battalion_digest",
+        "reviewed_observations": 3,
+        "active_fire_episodes": {
+          "allied": 1,
+          "opposing": 0
+        },
+        "fire_episodes_including_bounds": {
+          "allied": 1,
+          "opposing": 0
+        },
+        "summary_no_significant_activity": false,
+        "message_fire_report": true
+      },
+      "1969-02-13": {
+        "coverage_scope": "battalion_digest",
+        "reviewed_observations": 4,
+        "active_fire_episodes": {
+          "allied": 0,
+          "opposing": 1
+        },
+        "fire_episodes_including_bounds": {
+          "allied": 2,
+          "opposing": 1
+        },
+        "summary_no_significant_activity": false,
+        "message_fire_report": true
+      },
+      "1969-02-14": {
+        "coverage_scope": "battalion_digest",
+        "reviewed_observations": 18,
+        "active_fire_episodes": {
+          "allied": 1,
+          "opposing": 3
+        },
+        "fire_episodes_including_bounds": {
+          "allied": 3,
+          "opposing": 6
+        },
+        "summary_no_significant_activity": false,
+        "message_fire_report": true
+      }
+    }
+  },
+  "monthly_blocks": {
+    "01": {
+      "days": 14,
+      "dated_battalion_digest_days": 14,
+      "reviewed_source_observations": 30,
+      "observation_clock_bases": {
+        "context_clock": 3,
+        "none": 8,
+        "ongoing_report": 8,
+        "status_clock": 3,
+        "completed_by_report": 6,
+        "decision_report": 1,
+        "occurrence": 1
+      },
+      "original_scan_cross_checks": 7,
+      "observations_transcribed_directly_from_original": 3,
+      "active_fire_episodes_by_side": {
+        "allied": 2,
+        "opposing": 2
+      },
+      "fire_episodes_including_bounds_by_side": {
+        "allied": 5,
+        "opposing": 3
+      },
+      "both_sides_active_on_same_day": 1,
+      "both_sides_including_bounds_on_same_day": 2,
+      "days_without_reviewed_attributable_fire_even_with_bounds": 10,
+      "days_summary_no_significant_activity": 8,
+      "days_summary_no_significant_activity_but_message_fire_or_contact": [
+        "1969-01-05",
+        "1969-01-11",
+        "1969-01-12"
+      ],
+      "explicit_quiet_location_observations": 3,
+      "explicit_no_action_observations": 0
+    },
+    "02": {
+      "days": 14,
+      "dated_battalion_digest_days": 13,
+      "reviewed_source_observations": 79,
+      "observation_clock_bases": {
+        "ongoing_report": 23,
+        "status_clock": 13,
+        "completed_by_report": 27,
+        "none": 3,
+        "context_clock": 6,
+        "occurrence": 3,
+        "discovery_clock": 1,
+        "conflicting_report_clocks": 2,
+        "occurrence_end": 1
+      },
+      "original_scan_cross_checks": 12,
+      "observations_transcribed_directly_from_original": 1,
+      "active_fire_episodes_by_side": {
+        "allied": 9,
+        "opposing": 9
+      },
+      "fire_episodes_including_bounds_by_side": {
+        "allied": 21,
+        "opposing": 21
+      },
+      "both_sides_active_on_same_day": 4,
+      "both_sides_including_bounds_on_same_day": 10,
+      "days_without_reviewed_attributable_fire_even_with_bounds": 2,
+      "days_summary_no_significant_activity": 3,
+      "days_summary_no_significant_activity_but_message_fire_or_contact": [
+        "1969-02-03",
+        "1969-02-04",
+        "1969-02-05"
+      ],
+      "explicit_quiet_location_observations": 6,
+      "explicit_no_action_observations": 1
+    }
+  },
+  "illustrative_filename_span_projection": {
+    "calendar_days_from_daily_pdf_filenames": 242,
+    "active_rate_projection_by_side": {
+      "allied": 95.1,
+      "opposing": 95.1
+    },
+    "inclusive_rate_projection_by_side": {
+      "allied": 224.7,
+      "opposing": 207.4
+    }
+  },
+  "tirsa": {
+    "input_rows_all_years": 62273,
+    "province_window_source_rows": 34,
+    "numeric_clocks_00_00_through_23_59": 31,
+    "source_rows_with_damaged_or_destroyed_action_code": [
+      {
+        "incident_id": "6902080080",
+        "date": "1969-02-05",
+        "province": "Pleiku",
+        "time_of_day": "13:45",
+        "utm_coordinates": "AR852138",
+        "near_indicator": "nearest_population_center",
+        "enemy_objective_code": "Civ./Private Vehicle",
+        "enemy_action_code": "Damaged",
+        "count_of_killed_wounded_damaged_or_destroyed": "001",
+        "enemy_objective_code2": "",
+        "enemy_action_code2": "",
+        "count_of_killed_wounded_damaged_or_destroyed2": "204"
+      }
+    ],
+    "duplicate_rows_by_date_province_clock_grid_and_primary_codes": 1
+  }
+}
