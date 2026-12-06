@@ -2,6 +2,8 @@
 
 These requests are prepared for review. Neither has been sent.
 
+**December 6, 2026:** The NARA request below is superseded. All four INCDA tables and the documentation were downloaded from NARA's public file units ([INCDA data and methods](../../vietnam-incda.md)). The Sri Lanka text is carried forward into [next-steps/02-access-requests.md](../../next-steps/02-access-requests.md).
+
 ## Vietnam · NARA Electronic Records Reference Branch
 
 **To** — cer@nara.gov

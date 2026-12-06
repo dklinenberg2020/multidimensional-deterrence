@@ -14,6 +14,8 @@ Research repository for extending empirical deterrence response curves to multip
 - [Acquired source inventory and SHA-256 checksums](research/sources.csv)
 - [Source and incident audits](research/audits/)
 - [Tasks requiring collaborator involvement](research/collaborator-tasks.md)
+- [Next steps from the December 2026 review](research/next-steps/README.md)
+- [Checksums for files kept outside the repository](research/external-files.csv)
 
 ## Reproduce the historical incident extracts
 
@@ -26,6 +28,8 @@ python -m pip install -r requirements.txt
 python scripts/acquire.py ../deterrence-source-files
 python scripts/standardize.py ../deterrence-source-files ../deterrence-incidents
 ```
+
+Raw sources and large derived tables are kept outside Git. To check a backup or restore missing files from their publishers, run `python scripts/verify_external_files.py <root> [--download]`. It covers every file listed in [`research/external-files.csv`](research/external-files.csv).
 
 Use `--verify-only` with the acquisition script to check an existing source directory. Both scripts accept repeated `--country` flags. Some publishers serve changing files from the same address. The acquisition script verifies the pinned SHA-256 checksums and rejects a changed snapshot.
 

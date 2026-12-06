@@ -1,5 +1,9 @@
 # Research log
 
+## Repository review and status corrections
+
+Corrected status pages that still described the 1973–75 INCDA files as outstanding and withdrew the unneeded NARA request. Re-ranked conflicts to add Afghanistan and the El Salvador transcription, and paused scouting of new conflicts in favor of three active slots. Consolidated 111 checksummed external files into one manifest with a verify-and-restore script, and tested restoration from publishers. See the [next steps](next-steps/README.md).
+
 ## Vietnam four-week journal feasibility test
 
 Reviewed two consecutive 14-day blocks and saved 109 source observations with day coverage and a reproducible timing audit. Original scans confirm a bridge demolition and village cordons. The sample yields 11 occurrence-clock or ongoing firing episodes per side. See the [results and source links](subdaily/vietnam-1969/four-week/README.md).

@@ -1,0 +1,112 @@
+register,file,sha256,status
+sources.csv,vietwar_ground_combat.rds,02372b4a134b1f39ec9c6575db7d257d6f353a77fe5855c1fb699c28511dd038,present
+sources.csv,vietwar_sitra.rds,0e70947247c6318e71dd8b3d4293f01f9e67e3700bcaf1cf807bb69f10bded17,present
+sources.csv,vietwar_vndba.rds,6afb82129f32d0b8f5f0310ce20451b3c36322c374755e8752b4d29c2348fe27,present
+sources.csv,vietwar_tirsa.rds,be68da78edb6a5fbca0eb512ab475ff26f7531e8bab6af831ce7907af9a3e32e,present
+sources.csv,vietwar_vciia.rds,0db9ecd240bed2323d52cb7cae3d0c98d0fbe5251f94a3d38a0ceb781efc2818,present
+sources.csv,sitra-guide.pdf,1fcdd583a4479d5a1fc5e49a7f21881834ce733e4da19a72d571c4a84a2ebfee,present
+sources.csv,vndba-guide.pdf,6e56c0b67bba8ccccd6402d154f17e81820ee84b5366e30be6d0c5016e8dc1c8,present
+sources.csv,tirsa-guide.pdf,92e143242ba4b161799e3ed1c482aa2655b022d6367b198f4b0d132aa1d84aaf,present
+sources.csv,vciia-guide.pdf,511b23dad50f1d156215d5205ccefdb19ea6cc5fb567e76eb266cfe1f01d52ef,present
+sources.csv,opsanal-users-manual.pdf,19a40aa2aa7d28380b9aaaaee3f2477708771a68591bcbc1fd1553fd61ba09e1,present
+sources.csv,nara-electronic-data-files.html,ae9e729f6ae35b8bedb7a28e35e26b51456e9f8faf0b452ff20692d79d27cb9e,publisher file changed (checksum mismatch)
+sources.csv,IQ_SIGACTs.csv,9b0d3c6c5f9fc3585117e3be7ab02528c954531a09006714b2d8ad6eac4b679c,present
+sources.csv,dataverse-metadata.json,50bf7db4e5424c9af63a69a9c7fd28a06dbb973f4308ad8d4aaa018bef8f9f4d,present
+sources.csv,disorganized-political-violence.pdf,6c2d84766d375786bfb4fe00a3e1a6bdce9330eaa5da0ce94cda6ab0a93cbc25,present
+sources.csv,victimas-se.xlsx,b763afa2c4e5eb9a853a16b742b1faabe9d4774db856358c47aa93b09d1609ea,publisher file changed (checksum mismatch)
+sources.csv,victimas-danos-bienes-civiles.xlsx,1bbe5421e32b7ba8f528206f6c6c437fc189fa6e6c96a41c36d7b234fd2ccbad,publisher file changed (checksum mismatch)
+sources.csv,victimas-ataques-poblaciones.xlsx,ca9116918bb734383034ef958558d14afd97f3cc26c8496f78d7ea904d5ac112,publisher file changed (checksum mismatch)
+sources.csv,victimas-acciones-belicas.xlsx,4d859441cc9c061fe64a9b96d73febd732d5e3b4c8eaab0e783330ffc9eb9d10,publisher file changed (checksum mismatch)
+sources.csv,casos-se.xlsx,271cf4860062f69eee3f072cc4c728f6418f5e61b53a80f814e8eec47a471291,publisher file changed (checksum mismatch)
+sources.csv,casos-danos-bienes-civiles.xlsx,13413e1156bcb0122541c67f4c7305961960e8b6065a69c8f8adcbde54ef1ced,publisher file changed (checksum mismatch)
+sources.csv,casos-ataques-poblaciones.xlsx,be709216b1dcb68b1d22f0f0489483389f851976fb41f74d6b731ec0f3d9cab8,publisher file changed (checksum mismatch)
+sources.csv,casos-acciones-belicas.xlsx,db27026dc4602e9acde35c05f83ff9006b2b9cb73df8c273d03e88c8f8f36e31,publisher file changed (checksum mismatch)
+sources.csv,metodologia.html,35d7b6608091666344f8646fd091242a10ac91cea81e306ff3b3b5b8c4870c53,publisher file changed (checksum mismatch)
+sources.csv,air-raids-2015-2026.csv,054933cf2f59f216c22fc09e774a437cf9d0e0200e6096017aab357c19b4f578,present
+sources.csv,methodology.html,f28c934b0c4cdd398ef917ebbab72733b0eb81357de49b3fbaeb17bce2eec990,present
+sources.csv,data-page.html,a5605cca5c63f736b34a19f4008f8dcec1b53e4601bbde4095fc6a4c929008bb,present
+sources.csv,smith-2025-beyond-body-counts.pdf,e8f7f534a88ba11c2fac9e8dd47022eef7e82213bd48a32865113baa9b74e8bb,present
+sources.csv,vietwar_conga.rds,6a0531a974b41daf3ac7d45ff1c109e5d7ca5d8931463ab1f9a3fecbaaea7e8a,present
+sources.csv,conga-guide.pdf,83e9e3c9265d0bfb853b5ceb5c49c247885202c801e3739ed470f2201c79aa02,present
+subdaily/vietnam-1969/source-register.csv,69-01-1-10.pdf,e075306008e17b8570f1c8dd5b5fb2b55b7d516035b19b2d448ed1f4be5e7f90,present
+subdaily/vietnam-1969/source-register.csv,69-01-11-20.pdf,75fbdd7a366c0a3e62f3a50d5da7bd2c9d81ff8e94f6471304430b3b2b2d3fee,present
+subdaily/vietnam-1969/source-register.csv,69-01-21-31.pdf,bded41af0d28cf145d47305d73055f8362cacc976c5b98dfd91c1825a6e3209e,present
+subdaily/vietnam-1969/source-register.csv,69-01-25-30_lz_tommie.pdf,95231ba7b979c3ffdb14c1082cd275c97e9eaa4710e930da3e66b6d6a6b4c1d3,present
+subdaily/vietnam-1969/source-register.csv,S_01_69.pdf,6564cf49b3b93392336e07f4b5c81301155cc72a9701d90b39bfc2f47496cd1d,present
+subdaily/vietnam-1969/source-register.csv,69-02-01-10.pdf,f41ef8447259193072c06f9de032a9b997cfd087b3531be472cc62e49d812496,present
+subdaily/vietnam-1969/source-register.csv,69-02-11-20.pdf,64968aba7e34e9ba168a4e410ad987c29a50ac81b9337d7ecb2ed5b6412f52a1,present
+subdaily/vietnam-1969/source-register.csv,69-02-21-28.pdf,a46278d4322914acdf35b7ced2e5637a97edd49e5a7f9003ee3047919fe19569,present
+subdaily/vietnam-1969/source-register.csv,69-02-b_w_2-8_mech-2-10.pdf,856689a532818b3a8e3abc81452dd863cfb0f0875dad2cfbdd6b92447ddf5cf5,present
+subdaily/vietnam-1969/source-register.csv,S_02_69.pdf,f32c0c8d4b2cab83deb336550abfe008ce66fa2391a0f14bc250d721cef57c46,present
+subdaily/vietnam-1969/source-register.csv,69-03-01-10.pdf,69de317ca3be60d19658e974dde7fdeb3a1884729425b03aafe9b55d7e13cdc4,present
+subdaily/vietnam-1969/source-register.csv,69-03-11-20.pdf,617ae65719629bb98aea70c888f257f3886b22ea25060b1e492bb31c31c7c3c6,present
+subdaily/vietnam-1969/source-register.csv,69-03-21-31.pdf,5a6ddc7054d9a6b9ca7850845178686825c46c468a477f5500f902bcfdad8b18,present
+subdaily/vietnam-1969/source-register.csv,69-03-b-w-1-69_arm-4-7.pdf,203b54e1303472b85eabc2b69342b031f25e1c2a0762d60ba7a3923949646ccc,present
+subdaily/vietnam-1969/source-register.csv,S_03_69.pdf,5d696e208ca7ee8bdd9c5a29f07088619343934444ecaaf3fcf858f0eb678f37,present
+subdaily/vietnam-1969/source-register.csv,69-04-01-10.pdf,cdf54be080a2b31a7ab7d4a1383a5e71d927fb2a7e6b745be7b6f07f4cde07b1,present
+subdaily/vietnam-1969/source-register.csv,69-04-11-20.pdf,17ef0ff92689cc375a74437f1408bee6d9c800c1dcc2b4283868204db3696adb,present
+subdaily/vietnam-1969/source-register.csv,69-04-21-30.pdf,0ce798e140a2ece970a56ab589fc9149b6aee1d10d1c6b13c1111cdead1208aa,present
+subdaily/vietnam-1969/source-register.csv,S_04_69.pdf,49de03ac662f9b45f46e2ee771b4139cf21ff63025e4d90c6ae1e2eda237412b,present
+subdaily/vietnam-1969/source-register.csv,69-05-01-10.pdf,80687e9089e7f335e0776cc6815fb84df0c90e1500060f222a663fba2ac6c17c,present
+subdaily/vietnam-1969/source-register.csv,69-05-11-20.pdf,e41ed98e8615570fa24bddd709336f17582b7735db2966ccfadb0729f28633a8,present
+subdaily/vietnam-1969/source-register.csv,69-05-21-31.pdf,3559dc5ff00f1d5d043d5298a940969bfbb5f7b3e231bbbb9b847ca826ab8310,present
+subdaily/vietnam-1969/source-register.csv,S_05_69.pdf,c90dad436e9e00872043ff05c5781568d26a7e222a371961d7b05dd0c2b40657,present
+subdaily/vietnam-1969/source-register.csv,69-06-01-10.pdf,920d65fff0a50abc63c955f7587ad4eb25152417271e7cad45695ce3b93a6d35,present
+subdaily/vietnam-1969/source-register.csv,69-06-11-20.pdf,983b404c9d372fbcd63c102d1a38af3a39af5a379cc2cb236627d9ee03b7c0ab,present
+subdaily/vietnam-1969/source-register.csv,69-06-21-30.pdf,e753eddd71d4833e08392a59cac797fb3492089801a2827ed414f2e7716ea78b,present
+subdaily/vietnam-1969/source-register.csv,S_06_69.pdf,77fee526577cd6c45f40d9a03b6fdadc82601265a2238821906addf225366f4d,present
+subdaily/vietnam-1969/source-register.csv,69-07-01-11.pdf,bbc2743896af572c1a4e324befd3b76daa4ae9879b949085bc3c2684645081a5,present
+subdaily/vietnam-1969/source-register.csv,69-07-11-20.pdf,af16d833ba8b44127dac08a34a4c83af212ba90bbe2f5c35a93f428b2bd2ff52,present
+subdaily/vietnam-1969/source-register.csv,69-07-21-31.pdf,48d43c79ea4de88c752ccff65513773e5f40a5c52128224fc50d8f8ccf03304b,present
+subdaily/vietnam-1969/source-register.csv,S_07_69.pdf,eac56a45ad10d313fce16fd9e2afde70595dadba928c146e1b7c90257070489a,present
+subdaily/vietnam-1969/source-register.csv,69-09-01-10.pdf,cf60ada6b1cb3cd903a43fe8e9992a565defb2351d2d1bc8f541cad3dc1218b8,present
+subdaily/vietnam-1969/source-register.csv,69-09-11-20.pdf,e6966bb057b1e74fbd47a177b448afd00830db24be39aa6de4468b3633011996,present
+subdaily/vietnam-1969/source-register.csv,69-09-21-30.pdf,2d74ac4fb3fd0a79d51db29d31b9ed977e8143168b9d4a9aec9e8c2621c2b21d,present
+subdaily/vietnam-1969/four-week/supplementary-sources.csv,division-through-january.pdf,e4075a10fc67faa0099986ded1761e57ff6f0461696ad46be79c2a00c8a4e254,present
+subdaily/vietnam-1969/four-week/supplementary-sources.csv,division-february-april.pdf,0565fe01edf951b8b5a18819b46eafb0e668cb1845901f4b4716d448ced22c6c,present
+subdaily/vietnam-1969/four-week/supplementary-sources.csv,division-artillery-february-april.pdf,cc9d6ea04d8e4434e876d1d0651df9921389acaa46b52e476709b5f0331aab28,present
+subdaily/el-salvador/source-register.csv,elsalvador-cedoc-01.pdf,413026290bc9873a849dd3e1b8beed4b4a5a7f7804ca394d1bfd3d57295ba4cd,no direct download (landing page only)
+subdaily/el-salvador/source-register.csv,elsalvador-cedoc-02.pdf,c1b084c3332c0c7fce8aeaea0ea1e24607b3f46d3025cef765ec0189103004e9,no direct download (landing page only)
+subdaily/el-salvador/source-register.csv,elsalvador-cedoc-03.pdf,9edc22b8294fec1228e351826734b0f9f1627714ec2e5be7e0bf6ea40504615a,no direct download (landing page only)
+subdaily/el-salvador/source-register.csv,elsalvador-cedoc-04.pdf,65713bddf59e6e4f6efa3454c343f411182de13564c3e68d3644c6fb87bcdba5,no direct download (landing page only)
+subdaily/el-salvador/source-register.csv,elsalvador-cedoc-05.pdf,7c27ac16666a291163e8211e81eacdfdd9d09f88057db7d76eefc80cf7b80dbd,no direct download (landing page only)
+subdaily/el-salvador/source-register.csv,elsalvador-cedoc-06.pdf,5664e1b434269dc05c7a93be1d3e8ca6d11e8e8018230af75e589f430a3e5c64,no direct download (landing page only)
+subdaily/el-salvador/source-register.csv,elsalvador-cedoc-07.pdf,ec20de9994fcd16c584223635e57c492749097329e626dae14811f27867c95d9,no direct download (landing page only)
+subdaily/el-salvador/source-register.csv,elsalvador-cedoc-09.pdf,2070eba4f123b3b7220892c75da27975d6a57019b1face5e6f3289954ea9d556,no direct download (landing page only)
+subdaily/el-salvador/source-register.csv,elsalvador-cedema-8238-1.pdf,b49d53c0f0ff017f2ff5d83e23ab71c9697ad1040a859328c4394e398ec0961f,no direct download (landing page only)
+subdaily/el-salvador/source-register.csv,elsalvador-cedema-8242-1.pdf,d8bafafe0d11f76ccfb74dab8261892239c848c73ed28cf6b7a71d7ade8ce250,no direct download (landing page only)
+subdaily/el-salvador/source-register.csv,elsalvador-cedema-8247-1.pdf,08de3f521d16499f24c34b4675f82a5f95ede632f9f0c538f7ecf95c006c123f,no direct download (landing page only)
+subdaily/el-salvador/source-register.csv,elsalvador-cedema-8252-1.pdf,5707d7fafd2addc72910e061902d754f7ceaedbee3edad263b47f055d77122ec,no direct download (landing page only)
+subdaily/el-salvador/source-register.csv,elsalvador-cedema-8270-1.pdf,122cc03fbd53e9dc33a3f0c72378a024349d571c4860dc2a09ecbdc091067bb5,no direct download (landing page only)
+subdaily/el-salvador/source-register.csv,elsalvador-un-1983.pdf,4cbd43e3c6c0e5c2924f0195a5f30dc19007d84a852c723ae90cf27e19ea08a7,present
+subdaily/el-salvador/source-register.csv,elsalvador-un-1984.pdf,37f44c9d82b0227b6ddc6b079fafe4ff781b1da80e27d97776591b380d82d5fb,present
+subdaily/el-salvador/source-register.csv,elsalvador-uca-1983-11-16-30.pdf,aac1cd8a3ee1c68106914ad531307ce35f8e625d16588f034564af3059aea0d4,present
+subdaily/el-salvador/source-register.csv,elsalvador-eca-1989-nov-dec.pdf,9faae279674a82309a01ae0759309d113a8d3a61c7bff790047f8da65db2db84,present
+subdaily/el-salvador/source-register.csv,elsalvador-eca-1990-nov-dec.pdf,4dde09ff17237601dc6bde5c2e7a29879048d1b5db2636cbeb9813c96f29a61e,present
+subdaily/el-salvador/source-register.csv,elsalvador-eca-7429.pdf,a509989b571ef3a3215fcac4b2551ddbe08260cd4344768b60c473ded15e4a94,present
+subdaily/sarajevo/multilingual-source-files.csv,perisic-p00067-bcs.pdf,795de3d7a701ad8e5044dc9241808b06d12ceec61c9d98bfcd1fb9bcd004937a,present
+subdaily/sarajevo/multilingual-source-files.csv,mladic-judgement-bcs.pdf,e2c1c03d476f8969dcc27e690d7b9b84579da92d51d6bdb72cd2356b60c8a5a5,present
+subdaily/sarajevo/multilingual-source-files.csv,unsa-sarajevo-map.kml,70a20e4e4451e321fe4d5502392497c9e21d4e64f0b60b6d1bb9bd2d9429a05f,publisher file changed (checksum mismatch)
+subdaily/sarajevo/multilingual-source-files.csv,france-batinf.html,01eeab429f2ca5b2013fc991f4b9617cd03a42c36182156d1312ce9383101852,publisher file changed (checksum mismatch)
+subdaily/sarajevo/multilingual-source-files.csv,sarajevo-serbian-studies.download,6c07c77fffb19851111d9218afd5609f42a02e979da582aa1cbe46bc9b3f44e3,download failed: curl: (22) The requested URL returned error: 403
+subdaily/sarajevo/downloaded-reports-2026-11-30.csv,p00006-bcs.pdf,5218ae520198e56efb09812cc55aa20424dbb7ca5355834718ccf8b20fdda1d6,present
+subdaily/sarajevo/downloaded-reports-2026-11-30.csv,p00019-english.pdf,31c5c518216561202736a82c8e8d2eec23344388d582413cf3bda7a0e5b96f25,present
+subdaily/sarajevo/downloaded-reports-2026-11-30.csv,p00019-unprofor-weekly-july-1995.pdf,a5b00dd72e28cbb53cc9a707d500a7339d08890ad3107543d6e68f53c911ee33,present
+subdaily/sarajevo/downloaded-reports-2026-11-30.csv,p00067-unprofor-markale-1995.pdf,22e20072ffb831bcab5ebedfd61dc055389dddc381ca49f444aafec21dbc0af0,restored
+subdaily/sarajevo/downloaded-reports-2026-11-30.csv,p00224-unprofor-hrasnica-1995.pdf,f2135b73afb804e77368765325d6e4f65e8c5bd773fc81fdb00c710ff27a60dc,present
+subdaily/sarajevo/downloaded-reports-2026-11-30.csv,p00611-unmo-sniping-1994.pdf,281ad657897f8e94dc08e35f1b6e8742ed7df15b0e73fcfc120d12b12aa7d567,present
+subdaily/sarajevo/downloaded-reports-2026-11-30.csv,p00882-unprofor-weekly-may-1995.pdf,96548e5c39816bcbd3e68a41844b6e54143b52cfa2007e71c2a5fa064a08bc89,present
+subdaily/sarajevo/downloaded-reports-2026-11-30.csv,p02319-un-sniper-1994.pdf,a36acd5bf097bce9ea9bb642c98dda83c94170c32b6f70c2e0b6ed82f59d7475,present
+subdaily/sarajevo/downloaded-reports-2026-11-30.csv,p1675-unmo-sniping-1993.pdf,ad2378dabb8355886d757ce557b122e9adbacf16bc6aacb7d5ca8ae22dceb08e,present
+subdaily/sarajevo/downloaded-reports-2026-11-30.csv,canadian-unprofor-mirror.pdf,90847073f3bca23da1bb92239833a504023e0c75eda51198fed61c23bacfb7c0,present
+subdaily/sarajevo/downloaded-reports-2026-11-30.csv,canadian-unprofor-selected-pages.pdf,ddcb0f74ca0931ab1ed8d7f13935c8e7e9e6689ef7143ec234b2299c3098d64a,present
+subdaily/sarajevo/exhibit-manifest.csv,09_P00019_1995-02-27_Perisic_BCS.pdf,3e59b32a13d2b02b4483d5a04df3c05feef9746b78b3bde285f11505d94ec8d5,present
+subdaily/sarajevo/exhibit-manifest.csv,11_P2365_1994-02-17_Galic_BCS.pdf,7e1e3263d43c466f6f6870227acc783e4232420b24c2a0f270429a039efdf41c,restored
+subdaily/sarajevo/exhibit-manifest.csv,11_P2366_1994-02-17-Spisak_Zrtava_Galic_BCS.pdf,852192f1a8148efce141c549bbde84cfe960822f90ed72e03639811389a23756,present
+subdaily/sarajevo/exhibit-manifest.csv,P01970.pdf,3a87bd05261bca8371c47ff46cf115f670715ff7c3071a6440b821e9d5fae896,present
+subdaily/sarajevo/exhibit-manifest.csv,P01973_1994-02-08_Mladic_BCS.pdf,883594e0a61b2dacb67a8aaa7067e69d6e1df7926cd44ebcebab94309a1b18c6,present
+audits/vietnam-incda.json,INCDA.AR.FIX,72d16afa092e9592c35cfb5fbc4cb59419683f9c145ed4bf9116b8161aecc3e7,no direct download (landing page only)
+audits/vietnam-incda.json,INCDA.AR.PER1,3dd1aa8eeddab87fd805ff4d702ef30f187d3b79266e973b94542241f79166b9,no direct download (landing page only)
+audits/vietnam-incda.json,INCDA.AR.PER2,038d0a50d8a70e2769566d7e88a55db124f11ffbe77ef18b6092d561f0cc28bd,no direct download (landing page only)
+audits/vietnam-incda.json,INCDA.AR.PER3,d54d64c044785a1e24965d42c81ef77b34d271c286808c827ccd2faec5cf58f6,no direct download (landing page only)
+long-conflict-screen.md,Afghan War Diary 7z archive,3d0655b173ea99ccb90c56aff8c344e0336d851101f3068d011344b193737402,no direct download (landing page only)

@@ -8,7 +8,7 @@ Built the 1969 VNDBA action pilot from the existing pinned releases. It has **2,
 
 The joined table retains source clocks, completion fields, both sides' killed and wounded fields, and materials lost. **15** rows report positive structure loss and **36** report at least one positive structure, vehicle, food or fuel loss. Including weapons yields **396** positive material-loss rows. These counts describe reported losses. Sparse physical damage and reporting coverage constrain estimation. [Field audit](../../audits/vndba-1969-pilot-audit.json) · [Original VNDBA technical guide](https://gl-smith.github.io/VietnamWarData/guides/vndba-guide.pdf)
 
-The 1969 CSV is in the cloud workspace at `deterrence-subdaily-sources/vietnam/clock-review/vndba-1969-action-pilot.csv`. The separate original 1973–75 INCDA files and codebook remain outstanding. [NARA series](https://catalog.archives.gov/id/601815)
+The 1969 CSV is in the cloud workspace at `deterrence-subdaily-sources/vietnam/clock-review/vndba-1969-action-pilot.csv`. At the time, the separate original 1973–75 INCDA files and codebook remained outstanding. They have since been acquired; see [INCDA data and methods](../../vietnam-incda.md). [NARA series](https://catalog.archives.gov/id/601815)
 
 ### Colombia
 
