@@ -1,8 +1,6 @@
-# 2. Send the two access requests
+# Archived access request drafts
 
-Rule 4 of the [switching rules](../subdaily/priority-conflicts/README.md#when-to-keep-going-or-switch) gives an access request 30 days from submission. No request has been sent, so no clock is running. The NARA INCDA request is withdrawn because the files were downloaded publicly.
-
-Send both requests from the project lead's institutional address, fill in the name and affiliation, and record the dates in the log below.
+**Status.** These drafts are retained as historical reference. The [active research plan](README.md) limits new collection and outreach to Vietnam, Afghanistan, and Sarajevo.
 
 | Request | Sent | Reply | 30-day decision date | Outcome |
 | --- | --- | --- | --- | --- |

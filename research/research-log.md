@@ -1,5 +1,9 @@
 # Research log
 
+## Active research scope
+
+The project lead confirmed Vietnam, Afghanistan, and Sarajevo as the three active options. Sarajevo transcription depends on access to consecutive daily observer logs. The [active plan](next-steps/README.md) and stopping rules reflect this scope.
+
 ## Claude review integration and Afghanistan sample
 
 Verified the current workspace against the expanded restoration manifest and preserved the eight exact CNMH workbooks in a separate private backup package. The restore script now preserves existing destinations. The Vietnam pilot is limited to timing validation until observation coverage is established. For Afghanistan, drew a reproducible 200-record sample from Helmand and Kunar and reviewed the first 16 narratives for clock role. See the [preservation notes](next-steps/01-preserve-workspace.md) and [matched-window screen](subdaily/afghanistan/README.md).

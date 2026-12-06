@@ -8,7 +8,7 @@
 2. **Afghanistan:** the War Diary.
 3. **Sarajevo:** conditional on the daily Sector Sarajevo logs.
 
-Other conflicts keep their documented status and reopen only if records arrive from a pending request or a collaborator. The [next-step plans](next-steps/README.md) set out the work for each slot.
+The remaining rankings are historical reference. Starting or resuming work outside the three options requires a new project scope decision. The [active research plan](next-steps/README.md) sets out the work for each option.
 
 **November 29, 2026.** Priority reflects what can be built from records in hand, what is known about missing sources, and how well a stronger dataset could serve the research design. Pilot ratings refer to useful subdaily ordering evidence, including testing reported clocks. Sustained ratings refer to repeatable two-sided coverage with occurrence times, human damage, another damage or coercion measure, and interpretable reporting gaps. Ratings are qualitative. A conditional assessment depends on obtaining and checking the listed source.
 
