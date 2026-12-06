@@ -2,6 +2,8 @@
 
 **Why.** The Afghan War Diary is the only newly screened source with multi-year scale on both sides. Of its reports, 26,449 Enemy Action and 13,238 Friendly Action reports carry a clock other than midnight ([screen](../long-conflict-screen.md), [audit](../audits/afghan-war-diary-screen.json)). The 24-report exploratory read found narrative clocks that differ from the structured timestamp and mixed clock conventions. Rule 3 calls for a 200-record representative audit before any bulk work.
 
+**Progress.** Fixed the July–September 2009 Helmand and Kunar windows and drew 200 reports. The [matched-window screen](../subdaily/afghanistan/README.md) records the strata and the first 16 context checks. The remaining adjudication and coverage gate are pending.
+
 **Protocol**
 
 1. **Choose two windows.** Pick two province–season windows in 2008–2009, when Friendly Action volume and attack-category reporting are highest. Use one in the south (Helmand or Kandahar) and one in the east (Kunar or Paktika). Fix the windows before reading any narrative.

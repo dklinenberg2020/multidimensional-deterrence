@@ -5,12 +5,13 @@ not depend on the original directory layout. With --download, files that are
 missing are fetched from their recorded URL into
 <root>/<suggested_location>/<file> and kept only if the checksum matches.
 Publishers can change or remove files, so a failed download is reported rather
-than accepted.
+than accepted. An occupied destination is preserved.
 """
 import argparse
 import csv
 import hashlib
 from collections import Counter
+from os import link
 from pathlib import Path
 import subprocess
 from tempfile import NamedTemporaryFile
@@ -37,6 +38,8 @@ def download(row, root):
     if not url or row.get("url_kind") != "file":
         return "no direct download (landing page only)"
     target = root / row["suggested_location"] / name
+    if target.exists() or target.is_symlink():
+        return "destination occupied: existing file preserved"
     target.parent.mkdir(parents=True, exist_ok=True)
     with NamedTemporaryFile(dir=target.parent, delete=False) as handle:
         temporary = Path(handle.name)
@@ -50,7 +53,10 @@ def download(row, root):
             return f"download failed: {result.stderr.strip()[:120]}"
         if sha256(temporary) != row["sha256"]:
             return "publisher file changed (checksum mismatch)"
-        temporary.replace(target)
+        try:
+            link(temporary, target)
+        except FileExistsError:
+            return "destination occupied: existing file preserved"
         return "restored"
     finally:
         temporary.unlink(missing_ok=True)

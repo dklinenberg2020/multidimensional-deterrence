@@ -1,0 +1,201 @@
+province,report_type,category_group,source_row,report_key,reported_timestamp,category,midnight_minute,positive_structured_casualty,narrative_clock_candidates
+Helmand,Enemy Action,narrow attack,60695,6BB7214E-A99B-4BAA-9D8D-B5DF8E89F957,2009-07-25 12:12:00,Indirect Fire,False,False,3
+Helmand,Enemy Action,narrow attack,58672,05DD7F6B-456A-45AC-B2B1-652E9C68FEDB,2009-07-04 13:27:00,Direct Fire,False,False,2
+Helmand,Enemy Action,narrow attack,67107,58F001CA-65B4-4A70-86A7-C4B15EC43191,2009-09-19 15:44:00,Direct Fire,False,False,3
+Helmand,Enemy Action,narrow attack,60700,B2B7E907-CD63-CA3F-9D45D26206EA3E20,2009-07-25 13:13:00,Direct Fire,False,True,6
+Helmand,Enemy Action,narrow attack,59183,AADCA2A3-AFEC-4C40-B02F-A806E5944885,2009-07-09 15:01:00,Direct Fire,False,True,4
+Helmand,Enemy Action,narrow attack,63949,0378DD70-1816-4048-B71B-3221B06615D3,2009-08-21 13:39:00,Direct Fire,False,False,4
+Helmand,Enemy Action,narrow attack,58941,123F6A95-780E-4E8B-AC36-D8A279B45329,2009-07-07 04:55:00,Indirect Fire,False,False,5
+Helmand,Enemy Action,narrow attack,60463,A708D0EF-D69C-B047-4DA064F1992754C8,2009-07-23 06:00:00,Indirect Fire,False,True,3
+Helmand,Enemy Action,narrow attack,64734,1FFB8805-59FE-48C5-853E-8359704300BC,2009-08-29 09:34:00,Direct Fire,False,True,6
+Helmand,Enemy Action,narrow attack,67651,7C5B8773-83BF-4C74-9BF6-9A18D542E3E4,2009-09-26 07:17:00,Direct Fire,False,False,1
+Helmand,Enemy Action,narrow attack,65291,7E3D779F-01FE-90AB-C6AC95933B310588,2009-09-03 04:50:00,Direct Fire,False,False,2
+Helmand,Enemy Action,narrow attack,64186,12038387-FC87-4585-9FDB-5F00E0DE5704,2009-08-24 03:30:00,Direct Fire,False,True,7
+Helmand,Enemy Action,narrow attack,67579,F0ECEE35-91AE-CAC0-59B6397301A130A5,2009-09-25 11:10:00,Direct Fire,False,False,4
+Helmand,Enemy Action,narrow attack,59129,3DDF3ACC-EF02-4DCF-B669-9D581FEB07CF,2009-07-09 05:50:00,Direct Fire,False,True,2
+Helmand,Enemy Action,narrow attack,61449,D3BFFD38-378E-481A-AA3C-4C3F4F642BA3,2009-08-01 17:51:00,Indirect Fire,False,False,2
+Helmand,Enemy Action,narrow attack,67563,09D320AC-650F-4356-BE96-4C0DCEC3F200,2009-09-25 07:04:00,Direct Fire,False,False,2
+Helmand,Enemy Action,narrow attack,58319,5972AFE4-18BD-43D0-B63B-FED4C2E012F9,2009-07-01 06:55:00,Direct Fire,False,False,2
+Helmand,Enemy Action,narrow attack,64026,41A8C58C-D2AF-3FF8-50305C1D7906ACAC,2009-08-22 10:17:00,Attack,False,False,2
+Helmand,Enemy Action,narrow attack,67604,38231498-7436-4278-9461-C128CEEEFA7B,2009-09-25 16:50:00,Direct Fire,False,False,1
+Helmand,Enemy Action,narrow attack,63326,1388C340-952E-4D7B-922D-5B63EF8582A8,2009-08-19 06:45:00,Direct Fire,False,False,6
+Helmand,Enemy Action,narrow attack,67214,F59C3B5E-0378-4764-BAFD-BE21F917B986,2009-09-21 05:52:00,Direct Fire,False,True,10
+Helmand,Enemy Action,narrow attack,66458,4A7C8CE6-852F-45BF-9763-E10CFFEDCB44,2009-09-13 05:30:00,Direct Fire,False,False,2
+Helmand,Enemy Action,narrow attack,64102,33507167-2046-49A1-82B5-9838EEFC68C3,2009-08-23 07:25:00,Direct Fire,False,False,1
+Helmand,Enemy Action,narrow attack,61318,D0DF95F7-C3E3-E474-FF14F691FF636E18,2009-07-31 12:41:00,Direct Fire,False,False,3
+Helmand,Enemy Action,narrow attack,60088,221C505A-54C5-4EB6-8637-142D26BF9535,2009-07-19 04:04:00,Direct Fire,False,False,2
+Helmand,Enemy Action,other,61883,7CEDA0E4-1E84-4DCF-A056-A4146E00FCB9,2009-08-06 03:30:00,Raid,False,True,1
+Helmand,Enemy Action,other,61671,EB52537F-1372-51C0-599890BE76C6094B,2009-08-03 23:28:00,SAFIRE,False,False,2
+Helmand,Enemy Action,other,61862,EE469BEF-D5E2-6CE2-DC87784D884D220A,2009-08-05 15:00:00,Surveillance,False,False,0
+Helmand,Enemy Action,other,65694,9227BCBA-E6DE-13AF-56E7E1C69B399D13,2009-09-06 13:50:00,Surveillance,False,False,1
+Helmand,Enemy Action,other,66489,575E0D5A-434C-4579-A924-07DD0DC858A2,2009-09-13 09:31:00,Sniper Ops,False,False,2
+Helmand,Enemy Action,other,67204,E4FE023C-1372-51C0-596437FA7750C264,2009-09-21 02:30:00,SAFIRE,False,False,1
+Helmand,Enemy Action,other,64465,58A605F0-CD9F-7DDA-BCC26E988F8D0404,2009-08-26 21:42:00,Surveillance,False,False,1
+Helmand,Enemy Action,other,61926,EF154499-FE5F-61A4-41342F235B18579C,2009-08-06 09:37:00,Surveillance,False,False,2
+Helmand,Enemy Action,other,58894,57884785-1372-51C0-595FB3739DFE2F72,2009-07-06 16:05:00,SAFIRE,False,False,1
+Helmand,Enemy Action,other,63045,2EEC9E8C-1372-51C0-592C8A9516FC661A,2009-08-17 16:00:00,SAFIRE,False,False,1
+Helmand,Enemy Action,other,67639,FC175DEF-1372-51C0-59358329008806D2,2009-09-26 05:21:00,SAFIRE,False,False,2
+Helmand,Enemy Action,other,66063,A4EB31DF-1372-51C0-5901EF2F490D48DD,2009-09-09 23:00:00,SAFIRE,False,False,1
+Helmand,Enemy Action,other,63820,3E13E121-1372-51C0-594486F2EC8FFB09,2009-08-20 14:40:00,SAFIRE,False,False,1
+Helmand,Enemy Action,other,61763,EC19624C-1372-51C0-597BC6E5AD36AC36,2009-08-04 15:57:00,SAFIRE,False,False,1
+Helmand,Enemy Action,other,64480,CDF2312B-E3F6-4ADC-97C6-1CDD4DD5A978,2009-08-27 01:18:00,Surveillance,False,True,1
+Helmand,Enemy Action,other,67352,E66DFFC6-EBA8-11E6-1C69D4FD387DEBC2,2009-09-23 04:29:00,Surveillance,False,False,1
+Helmand,Enemy Action,other,65029,FC37985B-1166-413B-A184-92947CF0DE89,2009-09-01 03:42:00,SAFIRE,False,False,2
+Helmand,Enemy Action,other,67461,64D617A9-A0A3-4AB2-AE46-D09305CFCA27,2009-09-24 06:36:00,Surveillance,False,False,2
+Helmand,Enemy Action,other,66709,BE738B73-06FC-98E4-4C5D7F1CD7F62C70,2009-09-15 15:45:00,Surveillance,False,False,1
+Helmand,Enemy Action,other,65406,885FA58D-1372-51C0-590AD3FCC25EBCBD,2009-09-04 04:20:00,SAFIRE,False,False,1
+Helmand,Enemy Action,other,62796,26C3A449-1372-51C0-595D5C73B2F3F66B,2009-08-15 21:10:00,SAFIRE,False,False,1
+Helmand,Enemy Action,other,58892,578B6075-1372-51C0-5936ED83A09308D7,2009-07-06 15:15:00,SAFIRE,False,False,2
+Helmand,Enemy Action,other,64862,6AEE5C23-E907-BC4D-9907178E97836E80,2009-08-30 10:15:00,Surveillance,False,False,1
+Helmand,Enemy Action,other,64714,670A8F26-1372-51C0-594F8AB1E73F5A25,2009-08-29 06:00:00,SAFIRE,False,False,1
+Helmand,Enemy Action,other,66544,B55A1912-EA20-64F7-98B38BAF0E075625,2009-09-13 21:37:00,SAFIRE,False,False,1
+Helmand,Friendly Action,narrow attack,59745,36EBE9B7-530D-401D-B0D4-9C59B4CA62ED,2009-07-15 11:10:00,Attack,False,False,2
+Helmand,Friendly Action,narrow attack,64463,B23E4E61-00FA-4EA9-8D8A-87E46B08E377,2009-08-26 14:35:00,Attack,False,False,0
+Helmand,Friendly Action,narrow attack,58650,5EFEDA51-9E0F-4DF8-A85E-99D062380ACC,2009-07-04 08:55:00,Attack,False,True,3
+Helmand,Friendly Action,narrow attack,63261,309CE728-F15B-E2D3-0B14880C25A7939C,2009-08-19 02:17:00,Attack,False,False,1
+Helmand,Friendly Action,narrow attack,59284,243DBE8F-D3A4-4FA6-910D-B1B6769BC47F,2009-07-10 15:10:00,Attack,False,False,1
+Helmand,Friendly Action,narrow attack,62896,A37C6563-BCC0-48EF-BD02-C6461A444AC9,2009-08-16 16:55:00,Attack,False,False,2
+Helmand,Friendly Action,narrow attack,64280,97355093-2F0E-4DDC-9902-2DDBE17BE3E3,2009-08-24 16:40:00,Attack,False,False,2
+Helmand,Friendly Action,narrow attack,64863,2D2AF9D0-22DE-4800-950D-37D0E07D6022,2009-08-30 10:37:00,Attack,False,True,2
+Helmand,Friendly Action,narrow attack,64613,A353A725-7D5D-4E0F-BECA-8991C4704274,2009-08-28 04:46:00,Attack,False,True,2
+Helmand,Friendly Action,narrow attack,58399,2838F437-ABD5-4FCD-8662-81CCD6DC1054,2009-07-02 02:50:00,Attack,False,False,4
+Helmand,Friendly Action,narrow attack,61910,D559E1A1-67AB-4E1A-AB10-C1F202710F95,2009-08-06 07:30:00,Attack,False,False,9
+Helmand,Friendly Action,narrow attack,58842,FF183EBB-B297-4579-B16E-824E045ABF5A,2009-07-06 06:52:00,Attack,False,False,1
+Helmand,Friendly Action,narrow attack,61700,3462A416-A571-4E39-9984-5C8826D07723,2009-08-04 05:19:00,Attack,False,False,1
+Helmand,Friendly Action,narrow attack,58698,98E5A91B-4EF4-4262-AF81-03E1D413B63E,2009-07-05 03:11:00,Attack,False,False,0
+Helmand,Friendly Action,narrow attack,67877,579876DD-D53F-4B3E-A1CE-72FF9AA7395B,2009-09-28 10:14:00,Attack,False,False,1
+Helmand,Friendly Action,narrow attack,60758,4DE941ED-6055-4911-BDEA-63EB540CA3AB,2009-07-26 05:56:00,Attack,False,True,9
+Helmand,Friendly Action,narrow attack,64724,65651C38-D7C4-263C-B4CD2191D45E98AB,2009-08-29 07:30:00,Attack,False,True,1
+Helmand,Friendly Action,narrow attack,65046,50956D83-7FBE-40BE-B37B-FF37CE93FDCF,2009-09-01 06:05:00,Attack,False,True,2
+Helmand,Friendly Action,narrow attack,58771,B6EED66A-6360-49C2-BDED-00472B59228B,2009-07-05 12:30:00,Attack,False,False,1
+Helmand,Friendly Action,narrow attack,61149,8C8884BC-74B3-4DC2-BA08-AC71B1D4AA69,2009-07-29 17:00:00,Attack,False,False,0
+Helmand,Friendly Action,narrow attack,62588,B6A0D163-7186-461C-9DEA-0EBAECA21971,2009-08-14 04:30:00,Attack,False,False,0
+Helmand,Friendly Action,narrow attack,59110,D03CE990-315F-45F2-A0DB-3B57B7F71B63,2009-07-09 03:05:00,Attack,False,False,3
+Helmand,Friendly Action,narrow attack,64971,43ACD902-B538-4E22-BB61-4E47FB945289,2009-08-31 09:10:00,Attack,False,False,2
+Helmand,Friendly Action,narrow attack,64003,B52B7E40-A21D-443D-8C54-5EC46018A601,2009-08-22 05:30:00,Attack,False,False,1
+Helmand,Friendly Action,narrow attack,63937,E69FB581-31A1-4F3A-979E-BBF248745C0A,2009-08-21 12:15:00,Attack,False,False,0
+Helmand,Friendly Action,other,64679,3F51C078-60A6-4C50-8D54-35D6D42C7DA9,2009-08-29 01:55:00,Escalation of Force,False,False,1
+Helmand,Friendly Action,other,63520,36BDDA77-9F65-7FF1-043AED456AFB1CF2,2009-08-20 03:20:00,UAV,False,True,1
+Helmand,Friendly Action,other,62685,B7FEFB90-76F0-49CD-9209-C3E1532BDC27,2009-08-14 20:36:00,Escalation of Force,False,False,0
+Helmand,Friendly Action,other,59542,AEAA1488-54B4-4F8C-B80D-4F7C1D5FC2A2,2009-07-13 11:58:00,Escalation of Force,False,False,2
+Helmand,Friendly Action,other,58356,A532BA2E-7C7C-4D5C-BC76-F21F1C46EAC8,2009-07-01 14:15:00,Escalation of Force,False,False,0
+Helmand,Friendly Action,other,63599,38B0114E-BE89-49A4-AB34-C5558A8552EE,2009-08-20 05:02:00,Escalation of Force,False,False,0
+Helmand,Friendly Action,other,63606,7F9C760F-1BE6-4C9F-95DE-EFC45F077F9A,2009-08-20 05:06:00,Escalation of Force,False,False,0
+Helmand,Friendly Action,other,65823,CA3C94F8-BB8E-44F1-BA7F-36FC24F02699,2009-09-07 16:05:00,Escalation of Force,False,False,2
+Helmand,Friendly Action,other,65974,9CFFA02B-9AC0-D280-0095FE2C41009C10,2009-09-09 02:45:00,Escalation of Force,False,False,1
+Helmand,Friendly Action,other,62748,1E2CA2AB-D301-22B5-133E2D0EBED922EF,2009-08-15 09:55:00,CAS,False,False,1
+Helmand,Friendly Action,other,59370,03D8F7ED-B6F4-4E62-B46E-15FF5A532BC2,2009-07-11 15:08:00,Escalation of Force,False,False,2
+Helmand,Friendly Action,other,67534,44C9AEF9-D55B-4A16-8DB5-35991133A706,2009-09-24 23:28:00,Escalation of Force,False,False,2
+Helmand,Friendly Action,other,61041,C44E2588-1372-51C0-596F21826A7CDEDF,2009-07-29 01:00:00,Cache Found/Cleared,False,False,1
+Helmand,Friendly Action,other,63972,DB4372F1-F384-4A1E-9AC9-87A063240D42,2009-08-21 23:30:00,Escalation of Force,False,False,2
+Helmand,Friendly Action,other,61220,AC3DC499-047A-4078-9063-253CABA066D7,2009-07-30 10:40:00,Escalation of Force,False,False,2
+Helmand,Friendly Action,other,67318,E070306D-DEB3-4E90-852D-290C8F8879BA,2009-09-22 12:43:00,CAS,False,False,5
+Helmand,Friendly Action,other,60000,8D3EB6D0-1517-911C-C5E222D1EFF69F7C,2009-07-18 05:30:00,Cache Found/Cleared,False,False,0
+Helmand,Friendly Action,other,60786,125AC396-DC75-414F-9F4E-1D667CE3C983,2009-07-26 12:25:00,Escalation of Force,False,False,2
+Helmand,Friendly Action,other,58548,684681FC-71F5-49FC-A4AA-5F0E33ABC990,2009-07-03 08:17:00,Escalation of Force,False,False,2
+Helmand,Friendly Action,other,65700,90602E99-0925-E94E-BC38FCE6BED6AC04,2009-09-06 15:30:00,Small Unit Actions,False,False,1
+Helmand,Friendly Action,other,65024,E9489B05-1763-4DA5-AB70-CFA3D30B9DEB,2009-09-01 02:28:00,Escalation of Force,False,False,4
+Helmand,Friendly Action,other,58686,4C245CD0-1517-911C-C533EDAF4D22CCA0,2009-07-04 18:30:00,Cache Found/Cleared,False,False,0
+Helmand,Friendly Action,other,65268,271A9DD7-C70E-44AC-9D3A-F36562B1DF6F,2009-09-03 17:51:00,Escalation of Force,False,False,2
+Helmand,Friendly Action,other,60929,23C7D56A-AC39-4E2B-8DE3-9BAE860707D2,2009-07-28 02:15:00,Escalation of Force,False,False,2
+Helmand,Friendly Action,other,62226,7B09988A-A47C-4704-8B7C-EEB63E2ADF41,2009-08-09 19:00:00,Surveillance,False,False,1
+Kunar,Enemy Action,narrow attack,62768,0x080e000001231375d787160d6b31f826,2009-08-15 13:10:26,Direct Fire,False,False,8
+Kunar,Enemy Action,narrow attack,60291,0x080e0000012297c9005a160d6b31c2e2,2009-07-21 07:08:46,Direct Fire,False,False,6
+Kunar,Enemy Action,narrow attack,62562,0x080e00000123095b84ad16d8684cd1fc,2009-08-13 20:45:06,Direct Fire,False,False,5
+Kunar,Enemy Action,narrow attack,60047,92D6BB3F-1517-911C-C57C209347EF3E54,2009-07-18 15:18:00,Direct Fire,False,False,0
+Kunar,Enemy Action,narrow attack,63653,0x080e000001233501130b160d6b31a072,2009-08-20 05:52:23,Direct Fire,False,False,10
+Kunar,Enemy Action,narrow attack,58994,59ADD640-1517-911C-C5DB99768D20C31F,2009-07-07 17:25:00,Direct Fire,False,False,22
+Kunar,Enemy Action,narrow attack,61228,0x080e00000122bdc6086616dbe248472f,2009-07-30 12:38:46,Direct Fire,False,False,7
+Kunar,Enemy Action,narrow attack,63699,0x080e000001233501130b160d6b31a5df,2009-08-20 07:07:03,Direct Fire,False,False,11
+Kunar,Enemy Action,narrow attack,66964,CE70D44F-1517-911C-C5447E39CEE8015C,2009-09-18 06:33:00,Attack,False,False,14
+Kunar,Enemy Action,narrow attack,60821,0x080e00000122b9b201b9160d6b3188ac,2009-07-27 01:42:26,Indirect Fire,False,False,4
+Kunar,Enemy Action,narrow attack,59946,8C760E96-1517-911C-C5CCCE212C16D86E,2009-07-17 17:20:00,Direct Fire,False,False,5
+Kunar,Enemy Action,narrow attack,60822,BFEBC02A-1517-911C-C52DFDD9E6A91E46,2009-07-27 01:46:00,Direct Fire,False,False,6
+Kunar,Enemy Action,narrow attack,65718,9350D2DE-1517-911C-C5039E31D1B7FACE,2009-09-06 20:41:00,Direct Fire,False,True,9
+Kunar,Enemy Action,narrow attack,67569,0x080e00000123e8dd57be160d6b31f23f,2009-09-25 08:08:22,Direct Fire,False,False,7
+Kunar,Enemy Action,narrow attack,64541,0x080e00000123595ccf19160d6b31a22d,2009-08-27 09:30:18,Direct Fire,False,False,9
+Kunar,Enemy Action,narrow attack,58695,0x080e0000012243c98be4160d6b31db86,2009-07-04 18:42:58,Direct Fire,False,False,16
+Kunar,Enemy Action,narrow attack,59182,60174884-1517-911C-C5D157D4CA53F761,2009-07-09 14:58:00,Direct Fire,False,False,0
+Kunar,Enemy Action,narrow attack,65649,934A0E43-1517-911C-C51895244C566F83,2009-09-06 05:50:00,Direct Fire,False,False,5
+Kunar,Enemy Action,narrow attack,65040,0x080e000001237181e95516dbe2488a72,2009-09-01 04:43:26,Direct Fire,False,False,4
+Kunar,Enemy Action,narrow attack,62957,0x080e000001232390ee8c16dbe248a600,2009-08-17 06:46:58,Direct Fire,False,False,4
+Kunar,Enemy Action,narrow attack,59685,0x080e0000012273a44d2b160d6b3106d4,2009-07-14 23:30:19,Direct Fire,False,True,42
+Kunar,Enemy Action,narrow attack,58563,0x080e000001223c34d5e1160d6b31cc22,2009-07-03 11:56:58,Indirect Fire,False,False,11
+Kunar,Enemy Action,narrow attack,65062,0x080e0000012367fa0e78160d6b317ab3,2009-09-01 06:54:00,Direct Fire,False,False,6
+Kunar,Enemy Action,narrow attack,62673,21DEA300-1517-911C-C5629DC242547628,2009-08-14 16:20:00,Direct Fire,False,False,8
+Kunar,Enemy Action,narrow attack,61718,0x080e00000122d4291ddc16dbe24845f3,2009-08-04 07:50:06,Direct Fire,False,False,19
+Kunar,Enemy Action,other,58765,7A2E5DBB-1517-911C-C5AF79CE10E4D3F9,2009-07-05 10:45:00,SAFIRE,False,False,16
+Kunar,Enemy Action,other,65382,8CAFC7FF-0A14-2AE8-ED3DA18F8E21CD1C,2009-09-03 20:18:00,SAFIRE,False,True,4
+Kunar,Enemy Action,other,64807,755F04F1-1517-911C-C52297B4743AB60F,2009-08-30 04:27:00,Sniper Ops,False,False,18
+Kunar,Enemy Action,other,67433,0x080e00000123e6edb3ea16d86817a6eb,2009-09-24 00:55:02,Surveillance,False,False,4
+Kunar,Enemy Action,other,66192,B51F5D0F-9315-6869-F9C57B861F4538A8,2009-09-10 17:30:00,SAFIRE,False,False,2
+Kunar,Enemy Action,other,67644,04D0395C-0AF3-4D6D-2D22B34B02C2123E,2009-09-26 05:56:00,SAFIRE,False,False,2
+Kunar,Enemy Action,other,61670,F6068E12-1517-911C-C59183740E2D4FB4,2009-08-03 22:35:00,SAFIRE,False,False,4
+Kunar,Enemy Action,other,59725,8894D9F7-1517-911C-C569EDD018D5D44A,2009-07-15 07:30:00,SAFIRE,False,False,2
+Kunar,Enemy Action,other,66119,B5606551-A80F-E0D8-430557C61B3979EF,2009-09-10 08:00:00,SAFIRE,False,True,5
+Kunar,Enemy Action,other,67093,D96F5B2B-1517-911C-C5ABCBA0D12DCBF4,2009-09-19 09:00:00,SAFIRE,False,False,0
+Kunar,Enemy Action,other,61800,F60B5045-1517-911C-C57432BEDA3A06C4,2009-08-05 03:30:00,SAFIRE,False,False,1
+Kunar,Enemy Action,other,62116,B521C4E8-E100-3E73-4A95B5E932766E18,2009-09-10 16:30:00,SAFIRE,False,False,4
+Kunar,Enemy Action,other,64815,FF04C9C7-05F1-D32E-61D2C1016B7BA1B6,2009-08-30 05:06:00,SAFIRE,False,False,14
+Kunar,Enemy Action,other,59692,889A428C-1517-911C-C56FED2EDC807126,2009-07-15 02:05:00,SAFIRE,False,False,2
+Kunar,Enemy Action,other,62979,45BB550E-1517-911C-C5C273E4F4703AA3,2009-08-20 12:00:00,SAFIRE,False,False,4
+Kunar,Enemy Action,other,59920,9E5D438D-1517-911C-C5D43F78AB9EB8BA,2009-07-17 07:46:00,SAFIRE,False,False,19
+Kunar,Enemy Action,other,60600,B4CD7940-1517-911C-C5ED03468AC6D1B0,2009-07-24 12:00:00,SAFIRE,False,False,3
+Kunar,Enemy Action,other,67159,D9B59EB8-1517-911C-C52ADA783C5EAAFC,2009-09-20 04:20:00,SAFIRE,False,False,5
+Kunar,Enemy Action,other,65963,A60C271D-1517-911C-C5E6763D30F444FF,2009-09-08 21:05:00,SAFIRE,False,False,2
+Kunar,Enemy Action,other,59517,83A84857-1517-911C-C592642989CACCD4,2009-07-13 06:20:00,SAFIRE,False,False,3
+Kunar,Enemy Action,other,65849,B3B3DD75-1517-911C-C56A852D61116D75,2009-09-08 01:42:00,SAFIRE,False,True,0
+Kunar,Enemy Action,other,61943,F86385A7-1517-911C-C51B27DD129A1B33,2009-08-06 12:30:00,SAFIRE,False,False,2
+Kunar,Enemy Action,other,65929,B3B654CE-1517-911C-C5F449D4DC3FFD1B,2009-09-08 12:05:00,SAFIRE,False,False,18
+Kunar,Enemy Action,other,59816,9DBECA37-1517-911C-C5446B338213E893,2009-07-16 06:08:00,SAFIRE,False,False,4
+Kunar,Enemy Action,other,63544,3FA99049-C472-86DB-0A65A3CE849999F5,2009-08-20 08:30:00,SAFIRE,False,False,2
+Kunar,Friendly Action,narrow attack,59623,0x080e0000012273a44d2b160d6b31d7c1,2009-07-14 08:04:59,Attack,False,False,6
+Kunar,Friendly Action,narrow attack,67266,0E77FB23-1517-911C-C5B706B55460CC2D,2009-09-21 17:48:00,Attack,False,False,11
+Kunar,Friendly Action,narrow attack,60466,0x080e000001229853283716d8684cd33c,2009-07-23 06:29:26,Attack,False,False,1
+Kunar,Friendly Action,narrow attack,59045,5A526469-1517-911C-C50AC0C22DE17BB9,2009-07-08 08:40:00,Attack,False,False,5
+Kunar,Friendly Action,narrow attack,63625,3CB270E6-1517-911C-C536979E34399D93,2009-08-20 05:26:00,Attack,False,False,0
+Kunar,Friendly Action,narrow attack,61018,0x080e00000122ba3e3c1716d8684cc592,2009-07-28 16:24:26,Attack,False,False,6
+Kunar,Friendly Action,narrow attack,65928,0x080e00000123967932c616d86817a176,2009-09-08 12:04:22,Attack,False,False,5
+Kunar,Friendly Action,narrow attack,59088,5DC950C7-1517-911C-C5463F0B84651161,2009-07-08 17:36:00,Attack,False,False,5
+Kunar,Friendly Action,narrow attack,62636,0x080e000001231375d787160d6b31b6af,2009-08-14 10:56:26,Attack,False,True,16
+Kunar,Friendly Action,narrow attack,67160,0x080e00000123cb966cf6160d6b31d8e4,2009-09-20 04:23:42,Attack,False,False,7
+Kunar,Friendly Action,other,61541,0x080e00000122ba3e3c1716d8684c6adb,2009-08-02 17:01:06,IDF Interdiction,False,False,6
+Kunar,Friendly Action,other,66273,C24D9BB3-1517-911C-C51B13FE81062AC9,2009-09-11 11:05:00,Cache Found/Cleared,False,False,6
+Kunar,Friendly Action,other,64388,0x080e00000123448ae92c160d24638d3f,2009-08-26 04:04:43,Medevac,False,False,6
+Kunar,Friendly Action,other,62495,1778EB86-1517-911C-C54E6DF4C89F23E9,2009-08-13 07:30:00,Arrest,False,False,4
+Kunar,Friendly Action,other,67533,0F99573F-1517-911C-C51CAFCF98F01DE5,2009-09-24 22:30:00,Other Offensive,False,False,3
+Kunar,Friendly Action,other,58484,0x080e00000122363019e716d8684ce469,2009-07-02 16:55:58,IDF Interdiction,False,False,13
+Kunar,Friendly Action,other,64750,0x080e00000123598fcae316dbe248d84b,2009-08-29 11:30:38,Medevac,False,False,7
+Kunar,Friendly Action,other,67202,0x080e00000123d7fce4ea160d2fab8c07,2009-09-21 00:11:02,Medevac,False,False,9
+Kunar,Friendly Action,other,61884,0x080e00000122e73a36c116dbe248b112,2009-08-06 03:34:46,Medevac,False,False,2
+Kunar,Friendly Action,other,65845,0x080e000001238c961d0d160d6b316758,2009-09-08 00:24:42,Medevac,False,False,7
+Kunar,Friendly Action,other,62550,18D063CF-1517-911C-C5200E6C802D9FF0,2009-08-13 16:47:00,Arrest,False,False,4
+Kunar,Friendly Action,other,61864,F00BE001-1517-911C-C5410F13E93FB5B4,2009-08-05 15:30:00,Surveillance,False,False,7
+Kunar,Friendly Action,other,62070,0x080e00000122f82a8671160d2fab8638,2009-08-08 07:23:26,Medevac,False,False,1
+Kunar,Friendly Action,other,62974,28E316AA-1517-911C-C5E9A5E52541F120,2009-08-17 08:25:00,Arrest,False,False,2
+Kunar,Friendly Action,other,67238,0x080e00000123c704d6eb16d868171a2f,2009-09-21 09:53:02,IDF Interdiction,False,False,14
+Kunar,Friendly Action,other,58790,0x080e0000012243c98be4160d6b313726,2009-07-05 15:42:58,IDF Interdiction,False,False,3
+Kunar,Friendly Action,other,58788,0x080e00000122363019e716d8684c471b,2009-07-05 17:23:58,Medevac,False,False,4
+Kunar,Friendly Action,other,66183,A9BE4DF5-1517-911C-C525AFC1730D4F45,2009-09-11 08:10:00,Cache Found/Cleared,False,False,0
+Kunar,Friendly Action,other,60160,98756A97-1517-911C-C56E4720FA39A2D2,2009-07-20 03:38:00,IDF Interdiction,False,False,5
+Kunar,Friendly Action,other,58895,0x080e000001224f79c432160d6b31919e,2009-07-06 16:13:18,IDF Interdiction,False,False,5
+Kunar,Friendly Action,other,66332,0x080e00000123a13e3383160d6b316824,2009-09-12 03:37:22,Medevac,False,False,10
+Kunar,Friendly Action,other,59679,81D8013C-1517-911C-C5A9A35BB80EC4DB,2009-07-14 20:20:00,Other Offensive,False,True,41
+Kunar,Friendly Action,other,60489,0x080e00000122a5978edd160d6b31aa8b,2009-07-23 11:02:46,IDF Interdiction,False,False,3
+Kunar,Friendly Action,other,67799,0x080e00000123fa3f447d16dbe243887c,2009-09-27 16:37:42,Medevac,False,False,8
+Kunar,Friendly Action,other,68011,0x080e0000012405e8542b160d2a7a830d,2009-09-29 14:06:53,Medevac,False,False,4
+Kunar,Friendly Action,other,66942,0x080e00000123cb43bb3d160d2d04808a,2009-09-18 03:53:22,Medevac,False,False,1
+Kunar,Friendly Action,other,64139,4FA08F0A-1517-911C-C5B4CD27ADAFA33B,2009-08-23 12:48:00,Cache Found/Cleared,False,False,3
+Kunar,Friendly Action,other,59659,0x080e000001227779ab01160d2fab8df7,2009-07-14 13:41:19,Medevac,False,False,1
+Kunar,Friendly Action,other,60775,0x080e00000122a808cd67160d6b314d71,2009-07-26 09:27:26,IDF Interdiction,False,False,5
+Kunar,Friendly Action,other,66363,0x080e00000123967932c616d86817711a,2009-09-12 08:44:02,Medevac,False,False,0
+Kunar,Friendly Action,other,60132,0x080e000001228a5ff92b160d6b311525,2009-07-19 14:04:26,IDF Interdiction,False,False,4
+Kunar,Friendly Action,other,61109,0x080e00000122b9b201b9160d6b311df2,2009-07-29 09:29:26,Medevac,False,False,6
+Kunar,Friendly Action,other,66849,0x080e00000123c307889a160d2d049403,2009-09-17 06:24:22,Medevac,False,False,2
+Kunar,Friendly Action,other,60094,0x080e000001228bd0ed7e16dbe248c088,2009-07-19 04:50:00,Medevac,False,False,3
+Kunar,Friendly Action,other,63918,420F2967-1517-911C-C53C0D8F0663C27A,2009-08-21 09:33:00,Surveillance,False,False,29
+Kunar,Friendly Action,other,60666,B174ED7E-1517-911C-C54B14318212AD58,2009-07-25 05:53:00,Surveillance,False,False,4
+Kunar,Friendly Action,other,67273,0x080e00000123dcea3f4916dbe24382ef,2009-09-21 20:23:00,Medevac,False,False,10
+Kunar,Friendly Action,other,65874,0x080e000001238c961d0d160d6b317700,2009-09-08 05:52:02,Medevac,False,False,11
+Kunar,Friendly Action,other,68148,0x080e000001240c4fc5a216d8681786b5,2009-09-30 21:54:53,IDF Interdiction,False,True,8
+Kunar,Friendly Action,other,58569,410CF5CA-1517-911C-C58815BD9AC3AFE4,2009-07-03 12:40:00,IDF Interdiction,False,False,6

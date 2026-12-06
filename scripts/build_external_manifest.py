@@ -1,4 +1,4 @@
-"""Combine every committed checksum register into one manifest of files kept outside Git.
+"""Combine the listed checksum registers into one manifest of files kept outside Git.
 
 Raw publisher files, scans and large derived tables live outside the repository.
 Their SHA-256 fingerprints are scattered across several registers. This script
@@ -32,6 +32,7 @@ REGISTERS = [
     ("subdaily/sarajevo/exhibit-manifest.csv", "local_file", "source_url", None,
      "deterrence-subdaily-sources/bosnia", "file"),
 ]
+INCDA = "https://catalog.archives.gov/medialz/electronic-records/rg-218/INCDA/"
 
 FIELDS = [
     "register", "file", "suggested_location", "source_url", "url_kind", "bytes", "sha256", "note",
@@ -63,23 +64,30 @@ def audit_rows():
         yield {
             "register": "audits/vietnam-incda.json",
             "file": f"INCDA.AR.{table}",
-            "suggested_location": "deterrence-source-files/vietnam/incda",
-            "source_url": "https://catalog.archives.gov/id/601815",
-            "url_kind": "landing_page",
+            "suggested_location": "deterrence-subdaily-sources/vietnam/incda",
+            "source_url": INCDA + f"INCDA.AR.{table}",
+            "url_kind": "file",
             "bytes": "",
             "sha256": digest.lower(),
-            "note": "Comma-delimited NARA table used by build_vietnam_incda.py; URL is the series page",
+            "note": "Fixed-width NARA table used by build_vietnam_incda.py",
         }
     yield {
         "register": "long-conflict-screen.md",
-        "file": "Afghan War Diary 7z archive",
-        "suggested_location": "deterrence-source-files/afghanistan",
-        "source_url": "https://archive.org/details/WikileaksWarDiaryCsv",
-        "url_kind": "landing_page",
-        "bytes": "",
+        "file": "afg-war-diary.csv.7z",
+        "suggested_location": "deterrence-subdaily-sources/long-conflict-screen",
+        "source_url": "https://archive.org/download/WikileaksWarDiaryCsv/afg-war-diary.csv.7z",
+        "url_kind": "file",
+        "bytes": "16076742",
         "sha256": "3d0655b173ea99ccb90c56aff8c344e0336d851101f3068d011344b193737402",
         "note": "Publisher SHA-1 d6b82f955a7beb9589f92e9487c74669d1912a34",
     }
+
+
+def preserved_rows():
+    path = "subdaily/preserved-sources.csv"
+    with (RESEARCH / path).open(newline="", encoding="utf-8") as handle:
+        for row in csv.DictReader(handle):
+            yield {"register": path, **row}
 
 
 def main():
@@ -88,7 +96,7 @@ def main():
     args = parser.parse_args()
     seen = set()
     rows = []
-    for row in [*register_rows(), *audit_rows()]:
+    for row in [*register_rows(), *audit_rows(), *preserved_rows()]:
         key = (row["sha256"], row["file"])
         if key in seen:
             continue

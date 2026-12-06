@@ -1,5 +1,9 @@
 # Research log
 
+## Claude review integration and Afghanistan sample
+
+Verified the current workspace against the expanded restoration manifest and preserved the eight exact CNMH workbooks in a separate private backup package. The restore script now preserves existing destinations. The Vietnam pilot is limited to timing validation until observation coverage is established. For Afghanistan, drew a reproducible 200-record sample from Helmand and Kunar and reviewed the first 16 narratives for clock role. See the [preservation notes](next-steps/01-preserve-workspace.md) and [matched-window screen](subdaily/afghanistan/README.md).
+
 ## Repository review and status corrections
 
 Corrected status pages that still described the 1973–75 INCDA files as outstanding and withdrew the unneeded NARA request. Re-ranked conflicts to add Afghanistan and the El Salvador transcription, and paused scouting of new conflicts in favor of three active slots. Consolidated 111 checksummed external files into one manifest with a verify-and-restore script, and tested restoration from publishers. See the [next steps](next-steps/README.md).

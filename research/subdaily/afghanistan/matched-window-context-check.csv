@@ -1,0 +1,17 @@
+source_row,clock_interpretation,affected_dimension,qualification
+58672,report or closure clocks,explicit no casualties or damage,Opening reports incoming fire without a separate stated onset. Next-day update and closure are explicitly dated.
+58765,mixed header and event clocks,physical outcome unresolved,Header gives a date-time group and timeline separately records a later coalition action. The structured timestamp alone does not locate every action.
+59623,header differs from dated action,harm assessment unavailable,Structured clock follows an explicitly dated coalition action. Earlier report concerns suspected opposing fire without visual confirmation.
+59745,closure and contact-end clocks,explicit no casualties or damage,Coalition action is reported in the narrative. The explicit clocks date later status and closure.
+60291,shared-minute firing report,damage outcome uncertain,Incoming fire and supporting fire appear in a single minute. Their occurrence times cannot be independently separated.
+60695,later update and closure,explicit no casualties or damage initially,Opening account reports incoming fire. A later local-time update describes another event and closure follows.
+61541,distinct report and action clocks,reported no observed opposing movement after firing,The structured clock is near the initial receipt. The timeline gives a later separate coalition action clock.
+61671,occurrence clocks,explicit no injuries or damage,Structured clock matches the first observed fire. Another observation follows four minutes later.
+61883,closure clock,human harm and equipment loss,Report gives two deaths and stolen equipment. The closure clock does not date the assault.
+62768,receipt and firing clocks,damage outcome unresolved,The report gives receipt and coalition fire in the same minute with additional fire later. Receipt is not onset of opposing fire.
+63520,local date-time group conflicts with structured clock,human harm and vehicle loss,The narrative contains a different local clock and a duplicate-report note. Clock conventions and duplicate handling need review.
+64463,only a structured clock,explicit no casualties or damage,The narrative describes a coalition engagement without a separate numeric time.
+64679,closure clock,localized vehicle stop,The record describes a brief stop and release. The only explicit narrative time dates closure.
+65382,occurrence clock within a longer timeline,harm requires full outcome adjudication,The timeline describes a flash and bang at the same minute as the structured clock. Other clocks date aviation phases.
+66273,movement and report clocks,localized cordon with uncertain duration,An initial device report was revised to a weapons cache. No clock dates the underlying placement.
+67266,firing and report clocks,weapons loss reported later,An explicit firing clock precedes the structured clock. A later damage update is separate from reported fire.

@@ -11,9 +11,9 @@ From an empty directory, `scripts/verify_external_files.py --download` tried to 
 
 ## Consequences
 
-- **The Colombia CNMH snapshot that every Colombia count in this repository depends on can no longer be downloaded.** It survives only in the earlier workspace or a backup. Until a copy is recovered, Colombia results cannot be reproduced. Re-auditing a fresh CNMH release would produce different counts.
-- The El Salvador PDFs and INCDA tables can probably be re-fetched by hand. Record the direct file URLs in their registers so the verifier can restore them. INCDA file-unit links are in [vietnam-incda.md](../vietnam-incda.md).
+- The eight publisher downloads in this run differed from the pinned CNMH files. A separate check located all eight original workbooks in the current workspace and matched their hashes. Use those copies to reproduce the existing Colombia results.
+- The original drill lacked direct URLs for the El Salvador PDFs and INCDA tables. The current manifest adds the direct INCDA table URLs. El Salvador item pages remain documented in the source register.
 - The changed HTML pages are documentation. Their content should be re-checked, but nothing is built from them.
-- The Afghan War Diary is available from the archive.org page. Add the exact file name and direct URL to a register.
+- The current manifest adds the exact Afghan War Diary filename and download URL.
 
 Downloads used the session's network proxy. A file that failed from here may work from another network.

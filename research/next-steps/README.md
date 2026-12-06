@@ -10,9 +10,9 @@ Recommendations from the December 6, 2026 repository review, in priority order. 
 | 4 | [Vietnam second damage dimension and a damage gate](04-vietnam-damage-dimension.md) | Research assistant or Claude | Whether Vietnam can support a multidimensional estimate |
 | 5 | [Common observation schema](05-common-observation-schema.md) | Research assistant or Claude | Pooling hand-coded tables and an automated gate count |
 | 6 | [Independent double coding](06-double-coding.md) | A second coder | Credibility of every hand-transcribed series |
-| 7 | [Collaborator handoff](07-collaborator-handoff.md) | Collaborator | Gaza benchmark comparison and the Northern Ireland measurement table |
+| 7 | [Collaborator handoff](07-collaborator-handoff.md) | Collaborator | Northern Ireland measurement audit and manuscript reconciliation |
 | 8 | [Pilot response-curve estimate](08-pilot-estimate.md) | Project lead with Claude | Which measures and timing precision are worth collecting |
 | 9 | [Reproducibility hardening](09-reproducibility.md) | Claude | Confidence that committed audits match their scripts |
 | 10 | [Sarajevo daily logs](10-sarajevo-logs.md) | Project lead (archive contact) | Third active slot |
 
-Steps 1 and 2 need a person to act. Steps 3–5 and 9 can begin as soon as the workspace is restored.
+The source files are available for Steps 3–5 and 9. Step 1 needs a durable private destination. Step 2 requires confirmation to send the requests. The estimation step is conditional on a documented observation window.

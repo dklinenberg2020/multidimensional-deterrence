@@ -1,0 +1,108 @@
+{
+  "window_start": "2009-07-01",
+  "window_end": "2009-09-30",
+  "province_geometry": "geoBoundaries gbOpen Afghanistan ADM1, represented boundary year 2007",
+  "source_sha256": "4e64cef9bab6c8fec63e28495fe9b66d375e3720e9624377652785380f429100",
+  "boundary_sha256": "bcffb6a439a1ce21af573c9110e0f17c70d9026d6498d459a3897a3dba68c5e7",
+  "sample_seed": 12062026,
+  "reports_sampled": 200,
+  "source_action_reports_with_invalid_coordinate_during_window_all_regions": 6,
+  "strata": [
+    {
+      "province": "Helmand",
+      "report_type": "Enemy Action",
+      "category_group": "narrow attack",
+      "reports_in_window": 1295,
+      "source_report_days_any_category": 92,
+      "sampled": 25,
+      "sample_non_midnight_minutes": 25,
+      "sample_with_clock_candidates": 25,
+      "sample_with_two_or_more_clock_candidates": 22,
+      "sample_with_positive_structured_casualty": 7
+    },
+    {
+      "province": "Helmand",
+      "report_type": "Enemy Action",
+      "category_group": "other",
+      "reports_in_window": 107,
+      "source_report_days_any_category": 92,
+      "sampled": 25,
+      "sample_non_midnight_minutes": 25,
+      "sample_with_clock_candidates": 24,
+      "sample_with_two_or_more_clock_candidates": 7,
+      "sample_with_positive_structured_casualty": 2
+    },
+    {
+      "province": "Helmand",
+      "report_type": "Friendly Action",
+      "category_group": "narrow attack",
+      "reports_in_window": 60,
+      "source_report_days_any_category": 91,
+      "sampled": 25,
+      "sample_non_midnight_minutes": 25,
+      "sample_with_clock_candidates": 20,
+      "sample_with_two_or_more_clock_candidates": 12,
+      "sample_with_positive_structured_casualty": 6
+    },
+    {
+      "province": "Helmand",
+      "report_type": "Friendly Action",
+      "category_group": "other",
+      "reports_in_window": 480,
+      "source_report_days_any_category": 91,
+      "sampled": 25,
+      "sample_non_midnight_minutes": 25,
+      "sample_with_clock_candidates": 19,
+      "sample_with_two_or_more_clock_candidates": 12,
+      "sample_with_positive_structured_casualty": 1
+    },
+    {
+      "province": "Kunar",
+      "report_type": "Enemy Action",
+      "category_group": "narrow attack",
+      "reports_in_window": 648,
+      "source_report_days_any_category": 90,
+      "sampled": 25,
+      "sample_non_midnight_minutes": 25,
+      "sample_with_clock_candidates": 23,
+      "sample_with_two_or_more_clock_candidates": 23,
+      "sample_with_positive_structured_casualty": 2
+    },
+    {
+      "province": "Kunar",
+      "report_type": "Enemy Action",
+      "category_group": "other",
+      "reports_in_window": 69,
+      "source_report_days_any_category": 90,
+      "sampled": 25,
+      "sample_non_midnight_minutes": 25,
+      "sample_with_clock_candidates": 23,
+      "sample_with_two_or_more_clock_candidates": 22,
+      "sample_with_positive_structured_casualty": 3
+    },
+    {
+      "province": "Kunar",
+      "report_type": "Friendly Action",
+      "category_group": "narrow attack",
+      "reports_in_window": 10,
+      "source_report_days_any_category": 44,
+      "sampled": 10,
+      "sample_non_midnight_minutes": 10,
+      "sample_with_clock_candidates": 9,
+      "sample_with_two_or_more_clock_candidates": 8,
+      "sample_with_positive_structured_casualty": 1
+    },
+    {
+      "province": "Kunar",
+      "report_type": "Friendly Action",
+      "category_group": "other",
+      "reports_in_window": 51,
+      "source_report_days_any_category": 44,
+      "sampled": 40,
+      "sample_non_midnight_minutes": 40,
+      "sample_with_clock_candidates": 38,
+      "sample_with_two_or_more_clock_candidates": 35,
+      "sample_with_positive_structured_casualty": 2
+    }
+  ]
+}

@@ -8,7 +8,7 @@
 | [`sri-lanka-ucdp-dated-fatal-events.csv.gz`](../../../data/sri-lanka-ucdp-dated-fatal-events.csv.gz) | 4,159 fatal events | Daily frequency, geography and fatality outcomes by dyad and violence type |
 | `sri-lanka-reviewed-observations.csv` | 26 source observations | Selected within-day histories, including 22 with occurrence clocks or intervals |
 
-The analysis files are in `/workspace/deterrence-subdaily-sources/analysis-datasets` on the cloud workspace. That workspace is not durable and was unavailable on December 6, 2026. Rebuild the files with the steps below, then follow [next-steps/01-preserve-workspace.md](../../next-steps/01-preserve-workspace.md). The repository contains the Sri Lanka daily extract, the new hand-coded observations, the builders and the [audit](../../audits/priority-analysis-datasets.json). Consult the [pilot write-up](datasets.md) for earlier snapshots and the original field conventions for the narrative tables.
+The analysis files are in `/workspace/deterrence-subdaily-sources/analysis-datasets` on the cloud workspace. Use the steps below to rebuild if needed, and follow [next-steps/01-preserve-workspace.md](../../next-steps/01-preserve-workspace.md). The repository contains the Sri Lanka daily extract, the new hand-coded observations, the builders and the [audit](../../audits/priority-analysis-datasets.json). Consult the [pilot write-up](datasets.md) for earlier snapshots and the original field conventions for the narrative tables.
 
 ## Vietnam
 
