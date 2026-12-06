@@ -1,5 +1,9 @@
 # Research log
 
+## Three active options, December 6, 2026
+
+Audited Vietnam’s close pairs by loss field and screened TIRSA against both endpoints for all 39 of the 1969 pairs. No TIRSA candidate fell within 10 km and two hours. Screened clock cues across all 200 Afghanistan sample reports, expanded contextual review to 24, and acquired the UNAMA 2009 annual report for an independent source check. Downloaded two Sarajevo court exhibits from SENSE and prepared access drafts for the consecutive observer logs. [Vietnam audit](vietnam-sarajevo-follow-up.md) · [Afghanistan audit](subdaily/afghanistan/README.md) · [Sarajevo acquisition](next-steps/10-sarajevo-logs.md)
+
 ## Active research scope
 
 The project lead confirmed Vietnam, Afghanistan, and Sarajevo as the three active options. Sarajevo transcription depends on access to consecutive daily observer logs. The [active plan](next-steps/README.md) and stopping rules reflect this scope.

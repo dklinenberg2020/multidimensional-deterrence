@@ -1,0 +1,7 @@
+{
+  "tirsa_1969_rows": 10515,
+  "tirsa_1969_rows_with_province_grid_coordinates_and_clock": 7269,
+  "same_province_day_candidate_edges": 20,
+  "endpoints_with_same_province_day_candidate": 14,
+  "minimum_distance_km_among_edges_within_two_hours": 15.568
+}

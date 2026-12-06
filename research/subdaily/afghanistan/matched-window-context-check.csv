@@ -15,3 +15,11 @@ source_row,clock_interpretation,affected_dimension,qualification
 65382,occurrence clock within a longer timeline,harm requires full outcome adjudication,The timeline describes a flash and bang at the same minute as the structured clock. Other clocks date aviation phases.
 66273,movement and report clocks,localized cordon with uncertain duration,An initial device report was revised to a weapons cache. No clock dates the underlying placement.
 67266,firing and report clocks,weapons loss reported later,An explicit firing clock precedes the structured clock. A later damage update is separate from reported fire.
+58356,only a structured clock,motorcyclist stopped,The narrative gives warning shot before the stop without a separate clock for either action.
+58994,impact and subsequent coalition fire-mission clocks,fuel and vehicle exposure with initial no injuries,The impact clock precedes two coalition fire-mission entries. The fuel figure describes the fire or its exposure and is not a verified quantity lost.
+59542,update and closure clocks,explicit no casualties or damage,The narrative says coalition troops fired warning shots. The numeric clocks date update and closure.
+61862,only a structured clock,detention,The narrative reports detention of two people after several days of observation. It supplies no independent detention clock.
+62896,update and closure clocks,explicit no casualties or damage,The recorded engagement is followed by separately clocked update and closure entries.
+63599,only a structured clock,explicit no casualties or damage,The narrative describes warning fire and supplies no separate occurrence clock.
+66489,update and closure clocks,explicit no observed battle damage,Possible sniper fire is described before a later no-return-fire update. The opening account gives no separate numeric occurrence clock.
+67107,contact-end and subsequent show-of-force clocks,explicit no observed battle damage,The initial exchange is unclocked within the narrative. A dot-separated clock dates a later show of force and requires manual reading.

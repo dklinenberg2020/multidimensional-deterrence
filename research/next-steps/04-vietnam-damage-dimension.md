@@ -4,6 +4,8 @@
 
 **Proposed amendment to the switching rules.** Add a fifth rule: *Before bulk collection or estimation, at least 20% of qualifying actions on each side, or 300 actions per side, whichever is smaller, must carry a non-missing measure on a second damage or coercion dimension. That measure must come from the same record or from a linked record verified at the action level.* The thresholds are a starting proposal for the project lead to set.
 
+**Progress.** Completed the field-level counts, weapons sensitivity, and TIRSA proximity screen for the close-pair sample. The broadest linkage window produced no candidates. Vietnam remains a candidate for chronology, with a second credible damage measure and reporting coverage still to be established. [Results and reproducible audit](../vietnam-sarajevo-follow-up.md#tirsa-proximity-and-weapons-loss-sensitivity)
+
 **Tasks**
 
 1. **Measure coverage.** For VNDBA 1964 and 1969, tabulate how often each loss field is non-missing and positive among actions in adjacent opposing pairs, not across all rows. Report zero and missing separately.

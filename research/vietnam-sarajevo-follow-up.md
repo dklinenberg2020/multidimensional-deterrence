@@ -20,6 +20,19 @@ The 5 km and 60 minute sample has 146 pairs. Both endpoints have populated numer
 
 Forty-three of the 146 pairs have identical recorded coordinates. Matching coordinates could indicate a shared location or a location-coding convention. Removing those pairs leaves 103 and retains the same two dual-damage examples. For six of the 146 pairs, the earlier action's reported completion falls on or after the later start. No pair in that subset has a positive recorded duration ending strictly before the later start. The audit therefore measures **start order**. Material losses are incident totals and may have been realized after the later start. Populated source-coded zeros and reporting omissions remain a measurement issue. [Vietnam action build and source definitions](subdaily/priority-conflicts/analysis-datasets.md#vietnam) · [Pair coverage table](audits/vndba-pair-coverage.csv)
 
+### TIRSA proximity and weapons-loss sensitivity
+
+Of 10,515 TIRSA rows dated 1969, 7,269 have a province, parseable numeric clock, grid and mapped coordinates. Same-province-day matching against the 39 close VNDBA pairs yielded 20 combinations across 14 of 78 endpoints. Among combinations within two hours, the minimum separation was 15.568 km. Zero combinations fall within 10 km and two hours, including the narrower 5 km and 60 minute screen. We included grids flagged as nearest population centers and repeated the screen with referenced hamlets only. Grid precision can exceed incident-location accuracy. The match uses the recorded calendar day and province, so it may miss records that disagree on those fields. The audit yields no verified links or candidates for a manual false-match assessment. [Proximity table](audits/vndba-tirsa-proximity.csv) · [Match diagnostics](audits/vndba-tirsa-proximity-diagnostics.json)
+
+| Earlier action | Paired actions | Positive nonweapon material loss | Positive weapons loss |
+| --- | ---: | ---: | ---: |
+| 1964 Enemy | 61 | 3 | 22 |
+| 1964 Friendly | 46 | 0 | 24 |
+| 1969 Enemy | 20 | 0 | 3 |
+| 1969 Friendly | 19 | 0 | 4 |
+
+Weapons losses appear more often and measure military equipment. Their relevance as a separate response dimension would require a specifically military-capacity interpretation. The field-level audit includes both endpoints and splits missing, zero, positive, and negative codes by side and year. A source-coded zero may include reporting omissions. [Field counts](audits/vndba-pair-damage-fields.csv)
+
 ## Sarajevo
 
 We screened all 224 numbered paragraphs under the 28 February 1994 date headings of the UN Commission of Experts' retrospective chronology. The text screen flagged 40 paragraphs with clock or daypart language. We reviewed those contexts and checked the unnumbered military summaries for additional timing and duplicate accounts. We also checked reports of utility damage and aid access. The screening unit is a chronology paragraph. The 224 paragraphs do not constitute a sample of 200 original reports or 224 distinct actions. [UN chronology](https://phdn.org/archives/www.ess.uwe.ac.uk/comexpert/ANX/VI-10.htm#II.W)
@@ -42,6 +55,10 @@ Run from the repository root in the cloud workspace.
 python scripts/audit_vndba_pair_coverage.py \
   ../deterrence-subdaily-sources/analysis-datasets/vietnam-vndba-actions.csv.gz \
   ../deterrence-follow-up
+python scripts/audit_vietnam_damage_linkage.py \
+  ../deterrence-subdaily-sources/analysis-datasets/vietnam-vndba-actions.csv.gz \
+  ../deterrence-source-files/vietnam/vietwar_tirsa.rds \
+  research/audits
 python scripts/screen_sarajevo_chronology.py \
   ../deterrence-subdaily-sources/bosnia/un-chronology/VI-10.htm \
   ../deterrence-follow-up/sarajevo-chronology-screen.csv
