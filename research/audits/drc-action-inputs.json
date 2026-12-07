@@ -1,0 +1,90 @@
+{
+  "vietnam": {
+    "attack_catalog_by_year": {
+      "1963": {
+        "VNDBA": 3722,
+        "CONGA": 0
+      },
+      "1964": {
+        "VNDBA": 9536,
+        "CONGA": 0
+      },
+      "1965": {
+        "VNDBA": 6,
+        "CONGA": 0
+      },
+      "1966": {
+        "VNDBA": 7,
+        "CONGA": 2554
+      },
+      "1967": {
+        "VNDBA": 3,
+        "CONGA": 4968
+      },
+      "1968": {
+        "VNDBA": 5,
+        "CONGA": 1430
+      },
+      "1969": {
+        "VNDBA": 17013,
+        "CONGA": 674
+      }
+    },
+    "1969_provinces_seen_in_both_sources": 20,
+    "1969_province_days_in_both_sources_using_derived_naval_local_date": 205,
+    "1969_attacks_in_shared_province_days_ground": 750,
+    "1969_attacks_in_shared_province_days_naval": 364,
+    "1969_naval_consecutive_unique_start_different_province_same_ordnance_profile": {
+      "within_60_minutes": 2,
+      "within_120_minutes": 6,
+      "exactly_120_minutes": 0
+    }
+  },
+  "afghanistan": {
+    "sample_reports": 200,
+    "manually_reviewed_reports": 24,
+    "reports_in_window": [
+      {
+        "province": "Helmand",
+        "report_label": "Enemy Action",
+        "total": 1402,
+        "narrow_attack": 1295
+      },
+      {
+        "province": "Helmand",
+        "report_label": "Friendly Action",
+        "total": 540,
+        "narrow_attack": 60
+      },
+      {
+        "province": "Kunar",
+        "report_label": "Enemy Action",
+        "total": 717,
+        "narrow_attack": 648
+      },
+      {
+        "province": "Kunar",
+        "report_label": "Friendly Action",
+        "total": 61,
+        "narrow_attack": 10
+      }
+    ]
+  },
+  "sarajevo": {
+    "observations": 38,
+    "occurrence_clock_observations": 10,
+    "daypart_observations": 7,
+    "provisionally_eligible_observations_by_side_and_clock_role": [
+      {
+        "observation_id": "sar-004",
+        "side": "ARBiH",
+        "clock_role": "daypart"
+      },
+      {
+        "observation_id": "sar-012",
+        "side": "VRS",
+        "clock_role": "daypart"
+      }
+    ]
+  }
+}

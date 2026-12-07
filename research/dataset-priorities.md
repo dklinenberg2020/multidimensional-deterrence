@@ -1,5 +1,7 @@
 # Project-wide conflict dataset ranking
 
+The [DRC action-readiness audit](drc-action-readiness.md) reassesses the holdings under the two-hour hybrid rule. The table below documents the earlier source ranking.
+
 **Update, December 6, 2026.** The table now reflects the 1973–75 INCDA acquisition, the Afghan War Diary screen and the El Salvador CEDOC transcription, all completed after the November 29 ranking. Afghanistan enters at rank 2 and later ranks shift down by one.
 
 **Active focus.** Scouting of new conflicts is paused. Active collection is limited to three slots:

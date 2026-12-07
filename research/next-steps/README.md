@@ -1,6 +1,6 @@
 # Active research plan
 
-Active research is limited to **Vietnam, Afghanistan, and Sarajevo**. Apply the [sample and coverage rules](../subdaily/priority-conflicts/README.md) within these three options.
+Active research is limited to **Vietnam, Afghanistan, and Sarajevo**. Apply the [sample and coverage rules](../subdaily/priority-conflicts/README.md) within these three options. The [DRC action-readiness audit](../drc-action-readiness.md) specifies the two-hour cross-area rule and the evidence each conflict still needs.
 
 | Option | Next work | Decision |
 | --- | --- | --- |

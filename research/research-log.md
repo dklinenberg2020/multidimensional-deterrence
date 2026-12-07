@@ -1,5 +1,9 @@
 # Research log
 
+## DRC action construction and two-hour rule
+
+Set the hybrid cross-area cutoff at two hours and reassessed holdings using attack and action as separate units. The [readiness review](drc-action-readiness.md) includes a reproducible Vietnam naval sensitivity check, Afghanistan report counts, and a Sarajevo attack-only screen.
+
 ## Three active options, December 6, 2026
 
 Audited Vietnam’s close pairs by loss field and screened TIRSA against both endpoints for all 39 of the 1969 pairs. No TIRSA candidate fell within 10 km and two hours. Screened clock cues across all 200 Afghanistan sample reports, expanded contextual review to 24, and acquired the UNAMA 2009 annual report for an independent source check. Downloaded two Sarajevo court exhibits from SENSE and prepared access drafts for the consecutive observer logs. [Vietnam audit](vietnam-sarajevo-follow-up.md) · [Afghanistan audit](subdaily/afghanistan/README.md) · [Sarajevo acquisition](next-steps/10-sarajevo-logs.md)
