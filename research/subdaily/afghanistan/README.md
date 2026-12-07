@@ -1,5 +1,7 @@
 # Afghan War Diary matched-window screen
 
+The [Helmand consecutive-window pilot](helmand-july-pilot.md) adds an all-category inventory, the remaining 176 excerpt dispositions, and selected clocked attack observations.
+
 The July–September 2009 windows in Helmand and Kunar were selected before reading the sampled narratives. The first is a southern province and the second an eastern province. The screen assigns source report coordinates to simplified 2007 administrative boundaries and retains the original report type. A source coordinate may represent a reporting location. The regional assignment is a sampling definition. [War Diary archive](https://archive.org/details/WikileaksWarDiaryCsv) · [geoBoundaries metadata](https://www.geoboundaries.org/api/current/gbOpen/AFG/ADM1/)
 
 | Province | Opposing-labeled reports | Coalition-labeled reports | Opposing / coalition narrow attack-category reports | Sampled reports |
@@ -13,7 +15,7 @@ All 200 sampled rows had a structured clock outside midnight, and 181 narratives
 
 The context review now covers 24 reports. The first 16 follow the preselected draw order, and eight further examples were chosen to examine clock and outcome contrasts. In one Kunar report, a timed impact precedes separately timed coalition fire-mission entries. The report gives an initial absence of injuries and describes a fuel fire and exposed vehicles, but it leaves the final quantities lost unresolved. A Helmand report gives an unclocked initial exchange and a subsequent, separately clocked show of force. The automated screen misses the latter clock because it uses a period between the hour and minute. Other manual reviews distinguish warning fire, stops, and detention from receipt, update, or closure. [Context checks](matched-window-context-check.csv)
 
-**Decision.** Keep Afghanistan in validation. The 2,720 source reports across both provinces have yet to establish 2,000 distinct qualifying actions in a common region or 500 on each side. The other 176 sampled reports still need contextual review. Duplicate reconciliation and an independent assessment of harm or observation coverage are also needed before estimating yield.
+**Decision.** Keep Afghanistan in validation. The 2,720 source reports across both provinces have yet to establish 2,000 distinct qualifying actions in a common region or 500 on each side. An excerpt triage covers the other 176 sampled reports. Full occurrence and outcome coding remains outstanding for those excerpts. Duplicate reconciliation and an independent assessment of harm or observation coverage are also needed before estimating yield.
 
 ### UNAMA source check
 

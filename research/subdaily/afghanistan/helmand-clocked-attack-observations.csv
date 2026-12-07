@@ -1,0 +1,19 @@
+observation_id,source_row,reported_date,reported_clock,clock_suffix,clock_role,actor_side,action_type,human_harm,physical_damage,qualification
+h01,58390,2009-07-02,13:55,D,occurrence,opposing,fire,unknown,unknown,Explicit onset in update. Separate coalition fire follows without its own clock. The blocked route precedes this attack.
+h02,58399,2009-07-02,08:40,D,occurrence,opposing,fire,unknown,unknown,Explicit occurrence after the opening account. Coalition fire is described next without a separate occurrence clock.
+h03,58500,2009-07-03,03:52,Z,occurrence,opposing,fire,none_reported,none_reported,Attack on an existing cordon. Later time describes the contact ending.
+h04,58536,2009-07-03,07:10,Z,occurrence,unresolved,fire,unknown,unknown,Crew reports fire in direct time context. The source leaves attribution and exact start of all fire uncertain.
+h05,58541,2009-07-03,16:00,D,occurrence,opposing,fire,unknown,unknown,Second attack in the report with a separately clocked onset. Coalition return fire has no stated onset clock.
+h06,58541,2009-07-03,20:05,D,occurrence,opposing,fire,unknown,unknown,Reported renewed attack after a break in the contact. A later assessment describes building damage from coalition fire.
+h07,58641,2009-07-04,12:30,D,occurrence,opposing,fire,unknown,unknown,Separate occurrence after opening narrative. Coalition return fire is relative only.
+h08,58641,2009-07-04,16:40,D,occurrence,opposing,fire,unknown,unknown,Separate contact after device discovery. Later rewritten account covers other contacts and revised outcomes.
+h09,58641,2009-07-04,17:20,D,occurrence,opposing,fire,reported_positive,reported_positive,Rewritten account gives explicit date-time for contact and reports human and vehicle harm. Later blast is a separate observation.
+h10,58786,2009-07-05,19:38,D,occurrence,opposing,fire,none_reported,none_reported,Explicit dated attack in update. Coalition deployment is reported without a separate attack.
+h11,58816,2009-07-06,08:35,D,occurrence,opposing,fire,unknown,unknown,Separate renewed fire. The subsequent coalition firing has no separately stated occurrence clock.
+h12,58839,2009-07-06,13:01,D,occurrence,coalition,fire,reported_positive,unknown,Explicit dated coalition firing in a later block.
+h13,58839,2009-07-06,13:52,D,sequence_bound,coalition,fire,unknown,unknown,Clock dates observed person before coalition firing. Opposition fire then follows without an exact occurrence clock.
+h14,58909,2009-07-06,11:00,Z,notification,unresolved,possible_fire,unknown,none_reported,Time dates notification of suspected fire and accompanying observation. Attribution and firing onset are unknown.
+h15,58921,2009-07-07,10:55,D,occurrence,opposing,fire,unknown,unknown,Explicit occurrence in an appended combined narrative. Keep separate from the opening blast and later assessment.
+h16,58921,2009-07-07,12:40,D,occurrence,opposing,fire,unknown,unknown,Separate incoming fire in an appended combined narrative. Check against the parent report before aggregating.
+h17,58924,2009-07-07,08:36,D,occurrence,opposing,fire,reported_positive,unknown,Later attack in a report labelled Friendly Action. Earlier warning fire has no independent occurrence time.
+h18,58940,2009-07-07,09:45,D,occurrence,opposing,fire,unknown,unknown,Update gives occurrence clock. More incoming fire and subsequent return fire have no independent onset times.

@@ -2,7 +2,7 @@
 
 **Why.** The Afghan War Diary is the only newly screened source with multi-year scale on both sides. Of its reports, 26,449 Enemy Action and 13,238 Friendly Action reports carry a clock other than midnight ([screen](../long-conflict-screen.md), [audit](../audits/afghan-war-diary-screen.json)). The 24-report exploratory read found narrative clocks that differ from the structured timestamp and mixed clock conventions. Rule 3 calls for a 200-record representative audit before any bulk work.
 
-**Progress.** Fixed the July–September 2009 Helmand and Kunar windows and drew 200 reports. Completed a reproducible clock-context screen across the sample and manually reviewed 24 matched-window reports. Retrieved the UNAMA 2009 annual report and checked one likely incident overlap outside the sample. The remaining 176 sample adjudications, duplicate review and coverage gate are pending. [Matched-window screen](../subdaily/afghanistan/README.md)
+**Progress.** Fixed the July–September 2009 Helmand and Kunar windows and drew 200 reports. Completed the clock-context screen, with full-context notes for 24 reports and excerpt dispositions for the other 176. The consecutive Helmand pilot covers 312 reports across all categories, with full context review of the first structured report day and 18 selected clock observations. The remaining occurrence adjudication, duplicate reconciliation and coverage gate are pending. [Matched-window screen](../subdaily/afghanistan/README.md) · [Consecutive pilot](../subdaily/afghanistan/helmand-july-pilot.md)
 
 **Protocol**
 

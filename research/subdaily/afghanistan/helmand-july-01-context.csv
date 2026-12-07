@@ -1,0 +1,31 @@
+source_row,report_type,category,evidence,attack_sides,clock_status,human_harm,physical_damage,movement_or_access,qualification
+58295,Explosive Hazard,IED Found/Cleared,hazard_only,,occurrence_candidate,none_reported,none_reported,,Separate find clock. The narrative gives no placement time.
+58298,Explosive Hazard,IED Explosion,attack,unresolved,later_status_only,none_reported,reported_positive,,Unattributed blast with vehicle loss. Explicit clocks describe recovery and closure.
+58300,Explosive Hazard,IED Suspected,hazard_only,,later_status_only,none_reported,none_reported,site_avoided,Suspected device. Later times describe status and closure.
+58307,Explosive Hazard,IED Explosion,attack,unresolved,opening_unclocked,none_reported,none_reported,,Police report an observed blast on a civilian convoy. No separate clock or actor.
+58312,Enemy Action,Direct Fire,attack,both,later_status_only,reported_positive,none_reported,,Incoming and return fire with reported engagement duration. Update times do not date either onset independently.
+58314,Explosive Hazard,IED Suspected,hazard_only,,later_status_only,none_reported,none_reported,cordon_reported,Suspected device and reported cordon. No separate cordon onset.
+58318,Explosive Hazard,IED Explosion,attack,unresolved,later_status_only,none_reported,reported_positive,,Vehicle damaged. Explicit clock dates recovery.
+58319,Enemy Action,Direct Fire,attack,both,later_status_only,none_reported,none_reported,,Narrative orders incoming and return fire. Clocked update dates status.
+58320,Explosive Hazard,IED Found/Cleared,hazard_only,,opening_unclocked,none_reported,none_reported,cordon_reported,Two finds in one report. No placement time.
+58322,Enemy Action,Direct Fire,attack,both,later_status_only,reported_positive,unknown,,Ongoing return fire in opening report. Later clocks date contact status and care updates.
+58323,Enemy Action,Direct Fire,attack,both,occurrence_candidate,reported_unconfirmed,none_reported,,A clocked update describes later coalition firing with uncertain onset. Subsequent correction separates a different engagement.
+58332,Explosive Hazard,IED Suspected,hazard_only,,later_status_only,none_reported,none_reported,,Suspected device. Only closure clock.
+58335,Enemy Action,Direct Fire,attack,both,later_status_only,reported_positive,reported_positive,,Incoming fire and airstrike are ordered within the report. Later clocks date assessments and closure.
+58336,Explosive Hazard,IED Explosion,attack,unresolved,later_status_only,reported_positive,unknown,,Casualty figures updated and potentially overlapping. Explicit time dates closure.
+58340,Enemy Action,Direct Fire,attack,both,opening_unclocked,unknown,unknown,,Narrative orders incoming and return fire without separate clocks.
+58346,Explosive Hazard,IED Found/Cleared,hazard_only,,occurrence_candidate,none_reported,none_reported,,An explicit clock dates controlled disposal.
+58349,Enemy Action,Direct Fire,attack,opposing,occurrence_candidate,none_reported,none_reported,,Clocked update may describe a second exposure or restate the initial fire. No return fire reported.
+58352,Explosive Hazard,IED Found/Cleared,hazard_only,,occurrence_candidate,none_reported,none_reported,,Separate times refer to discovery and controlled disposal.
+58355,Friendly Action,Escalation of Force,warning_fire,,later_status_only,none_reported,none_reported,,Coalition warning shot and subsequent movement. Explicit clocks date status and closure.
+58356,Friendly Action,Escalation of Force,warning_fire,,opening_unclocked,unknown,unknown,stop_reported,Warning fire precedes a stop. No separate time for either.
+58361,Explosive Hazard,IED Explosion,attack,unresolved,delayed_report,reported_positive,reported_positive,cordon_reported,Marked delayed. Later attachments revise both human and physical outcomes.
+58363,Friendly Action,Escalation of Force,warning_fire,,later_status_only,none_reported,none_reported,,Warning fire repeated in an update. No separately dated occurrence.
+58367,Explosive Hazard,IED Explosion,attack,unresolved,later_status_only,reported_positive,unknown,cordon_reported,Clocked damage assessment revises initial absence of reported casualties.
+58371,Explosive Hazard,IED Explosion,attack,unresolved,later_status_only,none_reported,reported_positive,,Explicit times date return and closure. No perpetrator observed.
+58375,Explosive Hazard,Unexploded Ordnance,hazard_only,,occurrence_candidate,none_reported,none_reported,cordon_reported,Clocked marking activity follows find. No hostile launch observed.
+58378,Explosive Hazard,IED Explosion,attack,unresolved,later_status_only,reported_positive,reported_positive,,Casualty and vehicle damage reported. Only closure time.
+58380,Friendly Action,Escalation of Force,warning_fire,,later_status_only,none_reported,none_reported,,Afghan government personnel report warning fire. Explicit times date update and closure.
+58381,Explosive Hazard,IED Found/Cleared,hazard_only,,opening_unclocked,unknown,unknown,cordon_reported,Reported discovery and cordon without occurrence clocks.
+58382,Explosive Hazard,IED Explosion,attack,unresolved,later_status_only,unknown,reported_positive,,Vehicle damage reported. Only closure clock.
+58384,Enemy Action,SAFIRE,attack,opposing,later_status_only,none_reported,none_reported,,Possible opposing fire directed at an aircraft. Closure is explicit.

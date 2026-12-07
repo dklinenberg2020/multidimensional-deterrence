@@ -20,6 +20,8 @@ The two-hour cutoff applies to cross-area grouping in the hybrid specification. 
 
 A reproducible Vietnam sensitivity check took adjacent CONGA missions in 1969, ordered on their original UTC start clock. It required unique starts, distinct recorded provinces and identical sets of recorded ordnance type and caliber with positive expenditure. The screen found **2 candidate adjacencies within 60 minutes and 6 within 120 minutes**. This narrow test counts possible links between naval missions. It leaves the intervening-opponent and shared-observation checks open, and it can omit candidate links separated by unrelated missions. The totals do not represent finalized aggregations or counts of responses. [Audit output](audits/drc-action-inputs.json)
 
+The [consecutive Helmand pilot](subdaily/afghanistan/helmand-july-pilot.md) extends the Afghanistan checks to all report types. Six reports on the fully reviewed first day describe attacks by both sides. The archive sometimes describes coalition return fire without a separate occurrence clock. The 312-report weekly inventory has not established action-level coverage or yielded a defensible scale estimate.
+
 ## Other holdings and previously screened leads
 
 This review uses the existing files and documented handoffs. New collection remains focused on the three options above.

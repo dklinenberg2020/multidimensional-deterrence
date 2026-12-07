@@ -1,0 +1,202 @@
+{
+  "source_sha256": "4e64cef9bab6c8fec63e28495fe9b66d375e3720e9624377652785380f429100",
+  "boundary_sha256": "bcffb6a439a1ce21af573c9110e0f17c70d9026d6498d459a3897a3dba68c5e7",
+  "window_first_structured_date": "2009-07-01",
+  "window_last_structured_date": "2009-07-07",
+  "report_coordinate_assignment": "Helmand",
+  "reports_by_structured_date": {
+    "2009-07-01": 30,
+    "2009-07-02": 52,
+    "2009-07-03": 47,
+    "2009-07-04": 45,
+    "2009-07-05": 50,
+    "2009-07-06": 47,
+    "2009-07-07": 41
+  },
+  "week_total": 312,
+  "matched_window_sample_review": {
+    "sample_reports": 200,
+    "prior_full_context_reviews": 24,
+    "new_excerpt_reviews": 176,
+    "excerpt_dispositions": {
+      "ambiguous_or_mixed_role": 17,
+      "header_or_template_clock": 74,
+      "no_relevant_clock_in_excerpt": 13,
+      "occurrence_candidate": 18,
+      "status_or_reporting_context": 54
+    },
+    "manually_flagged_shared_narratives": [
+      {
+        "source_rows": [
+          59679,
+          59685
+        ],
+        "different_structured_clocks": true,
+        "different_report_types": true,
+        "narrative_token_similarity": 0.9912
+      },
+      {
+        "source_rows": [
+          67433,
+          67533
+        ],
+        "different_structured_clocks": true,
+        "different_report_types": true,
+        "narrative_token_similarity": 0.9571
+      }
+    ]
+  },
+  "week_reports_by_type": {
+    "Enemy Action": 141,
+    "Explosive Hazard": 125,
+    "Friendly Action": 44,
+    "Friendly Fire": 1,
+    "Suspicious Incident": 1
+  },
+  "week_reports_by_type_and_category": [
+    {
+      "type": "Enemy Action",
+      "category": "Attack",
+      "reports": 1
+    },
+    {
+      "type": "Enemy Action",
+      "category": "Direct Fire",
+      "reports": 115
+    },
+    {
+      "type": "Enemy Action",
+      "category": "Indirect Fire",
+      "reports": 15
+    },
+    {
+      "type": "Enemy Action",
+      "category": "SAFIRE",
+      "reports": 10
+    },
+    {
+      "type": "Explosive Hazard",
+      "category": "IED Ambush",
+      "reports": 1
+    },
+    {
+      "type": "Explosive Hazard",
+      "category": "IED Explosion",
+      "reports": 36
+    },
+    {
+      "type": "Explosive Hazard",
+      "category": "IED False",
+      "reports": 4
+    },
+    {
+      "type": "Explosive Hazard",
+      "category": "IED Found/Cleared",
+      "reports": 46
+    },
+    {
+      "type": "Explosive Hazard",
+      "category": "IED Suspected",
+      "reports": 21
+    },
+    {
+      "type": "Explosive Hazard",
+      "category": "Interdiction",
+      "reports": 8
+    },
+    {
+      "type": "Explosive Hazard",
+      "category": "Turn In",
+      "reports": 1
+    },
+    {
+      "type": "Explosive Hazard",
+      "category": "Unexploded Ordnance",
+      "reports": 4
+    },
+    {
+      "type": "Explosive Hazard",
+      "category": "Unknown Explosion",
+      "reports": 4
+    },
+    {
+      "type": "Friendly Action",
+      "category": "Attack",
+      "reports": 7
+    },
+    {
+      "type": "Friendly Action",
+      "category": "CAS",
+      "reports": 1
+    },
+    {
+      "type": "Friendly Action",
+      "category": "Cache Found/Cleared",
+      "reports": 8
+    },
+    {
+      "type": "Friendly Action",
+      "category": "Counter Narcotic",
+      "reports": 1
+    },
+    {
+      "type": "Friendly Action",
+      "category": "Detain",
+      "reports": 2
+    },
+    {
+      "type": "Friendly Action",
+      "category": "Escalation of Force",
+      "reports": 24
+    },
+    {
+      "type": "Friendly Action",
+      "category": "IDF Interdiction",
+      "reports": 1
+    },
+    {
+      "type": "Friendly Fire",
+      "category": "Green-Blue",
+      "reports": 1
+    },
+    {
+      "type": "Suspicious Incident",
+      "category": "Other",
+      "reports": 1
+    }
+  ],
+  "week_reports_with_action_clock_cue": 13,
+  "selected_clock_contexts_transcribed": 18,
+  "selected_occurrence_clock_observations_by_side": {
+    "coalition": 1,
+    "opposing": 14,
+    "unresolved": 1
+  },
+  "week_narrow_attack_labels_by_type": {
+    "Enemy Action": 131,
+    "Friendly Action": 7
+  },
+  "helmand_full_quarter_reports_all_types": 3285,
+  "helmand_full_quarter_explosive_hazard_reports": 1308,
+  "helmand_full_quarter_ied_explosion_reports": 409,
+  "week_repeated_nonblank_tracking_numbers": 0,
+  "week_repeated_nonblank_normalized_narratives": 0,
+  "complete_day_context_review": {
+    "structured_date": "2009-07-01",
+    "reviewed_reports": 30,
+    "reports_by_evidence_type": {
+      "attack": 17,
+      "hazard_only": 9,
+      "warning_fire": 4
+    },
+    "reports_with_attack_evidence_outside_enemy_friendly_report_types": 9,
+    "reports_describing_attacks_by_both_sides": 6,
+    "attack_reports_by_clock_status": {
+      "delayed_report": 1,
+      "later_status_only": 12,
+      "occurrence_candidate": 2,
+      "opening_unclocked": 2
+    },
+    "attack_reports_with_positive_physical_damage": 7
+  }
+}

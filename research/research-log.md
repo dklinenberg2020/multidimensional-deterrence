@@ -1,5 +1,9 @@
 # Research log
 
+## Afghan War Diary consecutive Helmand pilot
+
+Inventoried all 312 reports in the first seven structured report dates, reviewed all 30 first-day narratives, and transcribed selected occurrence clocks. Triaged the remaining 176 matched-window excerpts and found two cross-label narrative overlaps. The [pilot audit](subdaily/afghanistan/helmand-july-pilot.md) records why the scale gate is pending.
+
 ## DRC action construction and two-hour rule
 
 Set the hybrid cross-area cutoff at two hours and reassessed holdings using attack and action as separate units. The [readiness review](drc-action-readiness.md) includes a reproducible Vietnam naval sensitivity check, Afghanistan report counts, and a Sarajevo attack-only screen.
