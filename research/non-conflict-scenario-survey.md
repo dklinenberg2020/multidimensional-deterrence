@@ -25,3 +25,42 @@ The inspected archive has 27,395,110 bytes and SHA-256 `8849cbd5403f78d093c70929
 Use one month in a set of small local markets with identified independent pricing decision-makers. Remove republications of unchanged prices and organize genuine same-station, same-clock changes into a vector. Detect synchronized chain-wide changes before counting rival actions. Preserve ties and use explicit opening and observed feed coverage to define eligible response opportunities.
 
 Compare within-fuel and cross-fuel responses and check overlap with stockouts before treating availability as a response dimension. For a model of economic harm, establish a quantity or margin measure separately. Common wholesale, demand, and time-of-day shocks must be addressed before interpreting a sequence as strategic response. Use the observed frequency of repricing and the coverage diagnostics to select and test market-specific time windows. The conflict benchmark's two-hour rule can be a sensitivity check. It has no assumed economic interpretation here.
+
+## Multilingual expansion
+
+The original-language search produced a stronger economic candidate and a nonmarket setting with directly observable reversals.
+
+### Iberian electricity orders
+
+Downloaded OMIE's January 2024 continuous intraday order archive. The ZIP has 31 daily files and **1,110,804 submitted-order records**, 585,823 marked sale and 524,981 marked purchase. Every counted row has a contract, bidding zone, agent code, unit code, price, quantity, side, and submission time to the second. The month contains 111 distinct agent codes, 662 unit codes, and two bidding zones. The header also distinguishes the report issue time from the actual submission field.
+
+Grouping by delivery contract, bidding zone and buy/sell side gives 3,043 groups. Of these, 608 have exactly two observed agent codes in the file. That count establishes a tractable set for auditing pairwise activity. The codes can share ownership, compete with agents in connected zones, and differ from the orders visible to traders at the time. There are 41,100 contract–zone–side–second groups containing more than one agent, so time ties matter. Sort by submission time and preserve ties. File order alone can invert chronology.
+
+One research question is whether a cheaper rival offer elicits a price change, a quantity adjustment, or both. Rival suppliers compete on the same side of the book. Buy and sell orders can instead be paired to study bargaining around the spread, with a different interpretation. Before defining nonresponse, check which orders entered the visible book, cancellations, market opening and closing, execution terms, and who controls the codes. The public archive describes orders sent to XBID and does not establish complete book visibility. Scheduled delivery and common market shocks can generate parallel changes.
+
+The ZIP has 8,894,463 bytes and SHA-256 `0a77bbd77ef7ae46ff5b059802d72efd2852f7e2eff829823b6a0cb668610780`. A local copy is at `deterrence-follow-up/non-conflict/omie-orders-2024-01.zip`. Counts use the date-bearing semicolon-delimited records following each file's header. [OMIE Spanish file directory](https://www.omie.es/es/file-access-list) · [January 2024 ZIP](https://www.omie.es/es/file-download?parents=orders&filename=orders_202401.zip)
+
+### Wikipedia edit disputes
+
+The same 2022 World Cup article was screened in nine languages from December 14–20, 2022. The revision API returned **1,020 visible revisions with timestamps**. Sixty-four returned to an earlier content hash within the window, excluding consecutive identical hashes. Those are exact-content restorations, which can also come from corrections, moderation, or self-reverts. They are not a count of disputes.
+
+| Edition | Visible revisions | Exact-content restorations |
+| --- | ---: | ---: |
+| Arabic | 70 | 2 |
+| Chinese | 160 | 10 |
+| Indonesian | 41 | 2 |
+| Japanese | 87 | 3 |
+| Korean | 73 | 0 |
+| Portuguese | 116 | 10 |
+| Russian | 121 | 7 |
+| Spanish | 283 | 24 |
+| Turkish | 69 | 6 |
+
+A research design could track reversals over specific claims or sections, measuring how much text or sourcing is restored and how long a version remains visible. Additions and removals of similar length require actual diffs. Treat page protections and administrative interventions separately. Editors can have multiple accounts or edit without an account, and time between edits does not establish that an opponent saw an edit or was available. Major public events also induce unrelated edits across editions. The comparison uses page-local UTC revision time and within-page content hashes. No account identifiers were retained. [MediaWiki revision API](https://www.mediawiki.org/wiki/API:Revisions) · [Arabic article history](https://ar.wikipedia.org/w/index.php?title=%D9%83%D8%A3%D8%B3_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85_2022&action=history) · [Spanish article history](https://es.wikipedia.org/w/index.php?title=Copa_Mundial_de_F%C3%BAtbol_de_2022&action=history)
+
+### Other source checks
+
+- **Brazilian electronic reverse auctions.** A Portuguese-language Comprasnet search returned 71 Federal District electronic auction references for November 13–17, 2023. Five attempted minutes downloads led to human-verification prompts, so the bid sequences remain unverified. The open procurement API indexes tenders, items and award results. The inspected specification did not expose the successive bids. The candidate question is how bidders undercut and exit, or whether supplier concessions shift between price and other terms when the auction permits such changes. [Public minutes index](https://www.comprasnet.gov.br/livre/Pregao/ata0.asp) · [Brazilian procurement open-data API](https://dadosabertos.compras.gov.br/swagger-ui/index.html)
+- **Japanese shogi.** Japanese tournament and game-record pages expose player identities and game records. Two professional game pages reported total clock use, and the record format supports per-move elapsed time. That timing field was not verified for a substantial game collection. Piece losses, board position and clock pressure give observable or computable outcomes. Turn order is imposed by the rules. [Shogi Association game-record guidelines](https://www.shogi.or.jp/kifuguideline/) · [Japanese shogi archive](https://shogidb2.com/) · [CSA record format](https://www.computer-shogi.org/protocol/record_v22.html)
+- **Power-market alternatives.** Japanese JEPX, Korean KPX, the Polish TGE and the Italian GME public displays were checked in their original languages. The checks found spot-market series, bid-volume statistics, or market results. No comparable trader-coded revision history was acquired from these pages. [JEPX](https://www.jepx.jp/electricpower/market-data/spot/) · [KPX](https://epsis.kpx.or.kr/epsisnew/) · [TGE](https://tge.pl/energia-elektryczna-rdn) · [GME](https://www.mercatoelettrico.org/)
+- **Chinese judicial auctions.** Checked the Mandarin Alibaba judicial-auction portal. The endpoint could not be reached from the workspace. Bid histories, timestamp availability and bidder continuity remain unverified. [Judicial auction portal](https://sf.taobao.com/)
