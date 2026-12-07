@@ -1,0 +1,132 @@
+{
+  "2023_archive_sha256": "940c1439c1f50fbc606fa31732d65db7a7edc670eca35de280c6e184a0031d0c",
+  "2024_archive_sha256": "8849cbd5403f78d093c7092966414cc07ed61fec90f4bc896eeb46185044c347",
+  "input_rows_and_dispositions": {
+    "2023_archive_invalid_stockout_intervals": 1,
+    "2023_archive_unusable_source_price_clocks": 4177,
+    "2024_archive_invalid_stockout_intervals": 9,
+    "2024_archive_unusable_source_price_clocks": 4573,
+    "december_source_price_rows": 397261,
+    "january_conflicting_station_fuel_clocks": 6,
+    "january_first_or_unanchored_prices": 1488,
+    "january_price_changes": 185533,
+    "january_source_price_rows": 384605,
+    "january_unchanged_posts": 197572
+  },
+  "reported_january_station_fuel_clocks": 384599,
+  "stations_with_january_price_posts": 8988,
+  "national_station_time_batches_with_price_change": 105512,
+  "national_multigrade_change_batches": 52414,
+  "national_price_changes_by_grade": {
+    "E10": 49536,
+    "E85": 8042,
+    "GPLc": 461,
+    "Gazole": 67823,
+    "SP95": 14441,
+    "SP98": 45230
+  },
+  "national_price_changes_at_least_0_25_eur_in_magnitude": 352,
+  "national_stockout_intervals_overlapping_month": 34707,
+  "pilot_pairs": 113,
+  "pilot_station_batches_all_grades": 3947,
+  "pilot_price_change_rows_all_grades": 7818,
+  "pilot_stockouts_all_grades": 526,
+  "pilot_whole_month_focal_grade_batches": 3481,
+  "pilot_whole_month_same_second_pair_clocks": 245,
+  "pilot_provisional_station_turns": 2173,
+  "pilot_turns_by_pair_position": {
+    "station_a": 1104,
+    "station_b": 1069
+  },
+  "pilot_turns_changing_both_focal_grades": 1409,
+  "pilot_two_focal_grade_trigger_batches": 3294,
+  "pilot_same_second_between_neighbours": 468,
+  "pilot_untied_trigger_batches": 2826,
+  "pilot_trigger_batches_with_next_neighbour_by_minutes": {
+    "30": 208,
+    "120": 403,
+    "360": 634,
+    "1440": 1599
+  },
+  "two_hour_one_grade_trigger_with_other_grade_at_next_neighbour_batch": 182,
+  "single_grade_cut_diagnostics": {
+    "diesel": {
+      "single_focal_grade_cut_triggers": 364,
+      "neighbour_followup_in_two_hours": 63,
+      "other_grade_changed_in_first_followup": 34,
+      "other_grade_cut_in_first_followup": 23
+    },
+    "e10": {
+      "single_focal_grade_cut_triggers": 240,
+      "neighbour_followup_in_two_hours": 48,
+      "other_grade_changed_in_first_followup": 37,
+      "other_grade_cut_in_first_followup": 28
+    }
+  },
+  "matched_placebo_untied_trigger_batches": 1900,
+  "matched_actual_followups": {
+    "30": 147,
+    "120": 277,
+    "360": 406,
+    "1440": 975
+  },
+  "matched_seven_day_shift_followups": {
+    "30": 80,
+    "120": 219,
+    "360": 338,
+    "1440": 997
+  },
+  "later_station_label_screen": {
+    "reference_sha256": "4a09611b75b0d59cac3da6be401970dfecf2fcb7f12849507d3ac434b715282a",
+    "by_reference_label_comparison": {
+      "different_reference_labels": {
+        "pairs": 52,
+        "matched_triggers": 993,
+        "actual_followups": {
+          "30": 45,
+          "120": 111,
+          "360": 193,
+          "1440": 489
+        },
+        "seven_day_shift_followups": {
+          "30": 33,
+          "120": 91,
+          "360": 176,
+          "1440": 505
+        }
+      },
+      "one_or_both_labels_unresolved": {
+        "pairs": 43,
+        "matched_triggers": 789,
+        "actual_followups": {
+          "30": 66,
+          "120": 121,
+          "360": 161,
+          "1440": 416
+        },
+        "seven_day_shift_followups": {
+          "30": 37,
+          "120": 105,
+          "360": 135,
+          "1440": 426
+        }
+      },
+      "same_reference_label": {
+        "pairs": 18,
+        "matched_triggers": 118,
+        "actual_followups": {
+          "30": 36,
+          "120": 45,
+          "360": 52,
+          "1440": 70
+        },
+        "seven_day_shift_followups": {
+          "30": 10,
+          "120": 23,
+          "360": 27,
+          "1440": 66
+        }
+      }
+    }
+  }
+}

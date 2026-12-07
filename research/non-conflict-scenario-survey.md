@@ -1,5 +1,7 @@
 # Non-conflict settings for multidimensional response curves
 
+The [January 2024 French fuel pilot](non-conflict/france-fuel-january-2024/README.md) now provides a month of posted changes and provisional station turns for 113 geographically selected pairs.
+
 Retail fuel pricing is the strongest economic setting in this screen. France makes a historical test possible with data already downloaded. Germany documents a longer-established historical change feed and requires archive access through its provider. Electricity is the strongest alternative for jointly observed price and quantity choices, subject to whether the records establish when an offer first changed. Sports offer a useful check on how the estimators behave with a known action sequence.
 
 ## Evidence and tradeoffs
