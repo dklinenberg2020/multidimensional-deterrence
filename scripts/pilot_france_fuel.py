@@ -131,7 +131,11 @@ def distance(left, right):
 
 
 def dyads(stations, post_days):
-    active = {station for station, _ in post_days} & stations.keys()
+    return dyads_from_coverage(stations, {key: len(days) for key, days in post_days.items()})
+
+
+def dyads_from_coverage(stations, posted_day_counts):
+    active = {station for station, _ in posted_day_counts} & stations.keys()
     buckets = defaultdict(list)
     closest = {}
     for station in sorted(active):
@@ -160,12 +164,12 @@ def dyads(stations, post_days):
             continue
         if any(len(closest[s]) > 1 and closest[s][1][0] < km + 1 for s in (station, other)):
             continue
-        if any(len(post_days.get((s, grade), ())) < 10 for s, grade in product((station, other), FOCAL)):
+        if any(posted_day_counts.get((s, grade), 0) < 10 for s, grade in product((station, other), FOCAL)):
             continue
         pairs.append({
             "pair_id": len(pairs) + 1, "station_a": station, "station_b": other,
             "distance_km": round(km, 4), "postcode_a": stations[station][2], "postcode_b": stations[other][2],
-            **{f"{side}_{grade}_posted_days": len(post_days[id_, grade])
+            **{f"{side}_{grade}_posted_days": posted_day_counts[id_, grade]
                for side, id_ in (("a", station), ("b", other)) for grade in FOCAL},
         })
     return pairs
@@ -187,18 +191,18 @@ def focal_batches(grouped):
     return focal
 
 
-def neighbour_screen(pairs, focal):
+def neighbour_screen(pairs, focal, *, end=END):
     output = []
     for pair in pairs:
         for station, other in ((pair["station_a"], pair["station_b"]), (pair["station_b"], pair["station_a"])):
             targets = sorted(focal[other])
             for at, changes in sorted(focal[station].items()):
-                if at >= END - DAY:
+                if at >= end - DAY:
                     continue
                 minutes, tied = next_change(at, targets)
                 placebo_at = at + 7 * DAY
                 placebo_minutes, placebo_tied = (None, None)
-                if placebo_at < END - DAY:
+                if placebo_at < end - DAY:
                     placebo_minutes, placebo_tied = next_change(placebo_at, targets)
                 outcome = {}
                 if minutes is not None and minutes <= 1440:

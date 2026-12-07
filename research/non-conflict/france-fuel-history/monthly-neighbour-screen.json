@@ -1,0 +1,5386 @@
+{
+  "2007-01": {
+    "pairs": 0
+  },
+  "2007-02": {
+    "pairs": 0
+  },
+  "2007-03": {
+    "pairs": 0
+  },
+  "2007-04": {
+    "pairs": 0
+  },
+  "2007-05": {
+    "pairs": 0
+  },
+  "2007-06": {
+    "pairs": 0
+  },
+  "2007-07": {
+    "pairs": 0
+  },
+  "2007-08": {
+    "pairs": 0
+  },
+  "2007-09": {
+    "pairs": 0
+  },
+  "2007-10": {
+    "pairs": 0
+  },
+  "2007-11": {
+    "pairs": 0
+  },
+  "2007-12": {
+    "pairs": 0
+  },
+  "2008-01": {
+    "pairs": 0
+  },
+  "2008-02": {
+    "pairs": 0
+  },
+  "2008-03": {
+    "pairs": 0
+  },
+  "2008-04": {
+    "pairs": 0
+  },
+  "2008-05": {
+    "pairs": 0
+  },
+  "2008-06": {
+    "pairs": 0
+  },
+  "2008-07": {
+    "pairs": 0
+  },
+  "2008-08": {
+    "pairs": 0
+  },
+  "2008-09": {
+    "pairs": 0
+  },
+  "2008-10": {
+    "pairs": 0
+  },
+  "2008-11": {
+    "pairs": 0
+  },
+  "2008-12": {
+    "pairs": 0
+  },
+  "2009-01": {
+    "pairs": 0
+  },
+  "2009-02": {
+    "pairs": 0
+  },
+  "2009-03": {
+    "pairs": 0
+  },
+  "2009-04": {
+    "pairs": 4,
+    "station_turns": 38,
+    "same_clock_pair_times": 1,
+    "untied_triggers": 47,
+    "untied_trigger_followups": {
+      "30": 2,
+      "120": 2,
+      "360": 5,
+      "1440": 6
+    },
+    "calendar_comparison_triggers": 31,
+    "calendar_actual": {
+      "30": 1,
+      "120": 1,
+      "360": 4,
+      "1440": 5
+    },
+    "calendar_shift": {
+      "30": 1,
+      "120": 5,
+      "360": 6,
+      "1440": 8
+    }
+  },
+  "2009-05": {
+    "pairs": 5,
+    "station_turns": 51,
+    "same_clock_pair_times": 2,
+    "untied_triggers": 75,
+    "untied_trigger_followups": {
+      "30": 4,
+      "120": 12,
+      "360": 14,
+      "1440": 25
+    },
+    "calendar_comparison_triggers": 62,
+    "calendar_actual": {
+      "30": 4,
+      "120": 10,
+      "360": 12,
+      "1440": 20
+    },
+    "calendar_shift": {
+      "30": 1,
+      "120": 6,
+      "360": 7,
+      "1440": 16
+    }
+  },
+  "2009-06": {
+    "pairs": 7,
+    "station_turns": 113,
+    "same_clock_pair_times": 7,
+    "untied_triggers": 160,
+    "untied_trigger_followups": {
+      "30": 8,
+      "120": 24,
+      "360": 37,
+      "1440": 73
+    },
+    "calendar_comparison_triggers": 132,
+    "calendar_actual": {
+      "30": 8,
+      "120": 21,
+      "360": 33,
+      "1440": 61
+    },
+    "calendar_shift": {
+      "30": 2,
+      "120": 14,
+      "360": 18,
+      "1440": 47
+    }
+  },
+  "2009-07": {
+    "pairs": 4,
+    "station_turns": 36,
+    "same_clock_pair_times": 1,
+    "untied_triggers": 54,
+    "untied_trigger_followups": {
+      "30": 6,
+      "120": 6,
+      "360": 7,
+      "1440": 10
+    },
+    "calendar_comparison_triggers": 46,
+    "calendar_actual": {
+      "30": 6,
+      "120": 6,
+      "360": 7,
+      "1440": 10
+    },
+    "calendar_shift": {
+      "30": 3,
+      "120": 4,
+      "360": 4,
+      "1440": 7
+    }
+  },
+  "2009-08": {
+    "pairs": 5,
+    "station_turns": 62,
+    "same_clock_pair_times": 2,
+    "untied_triggers": 99,
+    "untied_trigger_followups": {
+      "30": 18,
+      "120": 21,
+      "360": 22,
+      "1440": 38
+    },
+    "calendar_comparison_triggers": 87,
+    "calendar_actual": {
+      "30": 18,
+      "120": 21,
+      "360": 22,
+      "1440": 37
+    },
+    "calendar_shift": {
+      "30": 7,
+      "120": 9,
+      "360": 10,
+      "1440": 16
+    }
+  },
+  "2009-09": {
+    "pairs": 3,
+    "station_turns": 29,
+    "same_clock_pair_times": 2,
+    "untied_triggers": 45,
+    "untied_trigger_followups": {
+      "30": 6,
+      "120": 10,
+      "360": 14,
+      "1440": 15
+    },
+    "calendar_comparison_triggers": 35,
+    "calendar_actual": {
+      "30": 3,
+      "120": 7,
+      "360": 11,
+      "1440": 11
+    },
+    "calendar_shift": {
+      "30": 2,
+      "120": 5,
+      "360": 7,
+      "1440": 7
+    }
+  },
+  "2009-10": {
+    "pairs": 4,
+    "station_turns": 41,
+    "same_clock_pair_times": 6,
+    "untied_triggers": 63,
+    "untied_trigger_followups": {
+      "30": 4,
+      "120": 8,
+      "360": 12,
+      "1440": 20
+    },
+    "calendar_comparison_triggers": 50,
+    "calendar_actual": {
+      "30": 2,
+      "120": 5,
+      "360": 9,
+      "1440": 15
+    },
+    "calendar_shift": {
+      "30": 0,
+      "120": 1,
+      "360": 3,
+      "1440": 10
+    }
+  },
+  "2009-11": {
+    "pairs": 3,
+    "station_turns": 16,
+    "same_clock_pair_times": 1,
+    "untied_triggers": 19,
+    "untied_trigger_followups": {
+      "30": 0,
+      "120": 0,
+      "360": 0,
+      "1440": 3
+    },
+    "calendar_comparison_triggers": 12,
+    "calendar_actual": {
+      "30": 0,
+      "120": 0,
+      "360": 0,
+      "1440": 2
+    },
+    "calendar_shift": {
+      "30": 1,
+      "120": 1,
+      "360": 1,
+      "1440": 1
+    }
+  },
+  "2009-12": {
+    "pairs": 2,
+    "station_turns": 12,
+    "same_clock_pair_times": 1,
+    "untied_triggers": 12,
+    "untied_trigger_followups": {
+      "30": 1,
+      "120": 1,
+      "360": 1,
+      "1440": 1
+    },
+    "calendar_comparison_triggers": 9,
+    "calendar_actual": {
+      "30": 0,
+      "120": 0,
+      "360": 0,
+      "1440": 0
+    },
+    "calendar_shift": {
+      "30": 0,
+      "120": 0,
+      "360": 0,
+      "1440": 0
+    }
+  },
+  "2010-01": {
+    "pairs": 4,
+    "station_turns": 33,
+    "same_clock_pair_times": 5,
+    "untied_triggers": 48,
+    "untied_trigger_followups": {
+      "30": 1,
+      "120": 4,
+      "360": 11,
+      "1440": 23
+    },
+    "calendar_comparison_triggers": 42,
+    "calendar_actual": {
+      "30": 1,
+      "120": 3,
+      "360": 10,
+      "1440": 22
+    },
+    "calendar_shift": {
+      "30": 0,
+      "120": 0,
+      "360": 2,
+      "1440": 6
+    }
+  },
+  "2010-02": {
+    "pairs": 3,
+    "station_turns": 27,
+    "same_clock_pair_times": 5,
+    "untied_triggers": 34,
+    "untied_trigger_followups": {
+      "30": 0,
+      "120": 1,
+      "360": 5,
+      "1440": 11
+    },
+    "calendar_comparison_triggers": 18,
+    "calendar_actual": {
+      "30": 0,
+      "120": 0,
+      "360": 0,
+      "1440": 2
+    },
+    "calendar_shift": {
+      "30": 0,
+      "120": 2,
+      "360": 3,
+      "1440": 5
+    }
+  },
+  "2010-03": {
+    "pairs": 4,
+    "station_turns": 58,
+    "same_clock_pair_times": 4,
+    "untied_triggers": 88,
+    "untied_trigger_followups": {
+      "30": 19,
+      "120": 22,
+      "360": 27,
+      "1440": 36
+    },
+    "calendar_comparison_triggers": 67,
+    "calendar_actual": {
+      "30": 15,
+      "120": 18,
+      "360": 21,
+      "1440": 26
+    },
+    "calendar_shift": {
+      "30": 4,
+      "120": 11,
+      "360": 13,
+      "1440": 31
+    }
+  },
+  "2010-04": {
+    "pairs": 5,
+    "station_turns": 79,
+    "same_clock_pair_times": 6,
+    "untied_triggers": 120,
+    "untied_trigger_followups": {
+      "30": 6,
+      "120": 13,
+      "360": 19,
+      "1440": 54
+    },
+    "calendar_comparison_triggers": 96,
+    "calendar_actual": {
+      "30": 6,
+      "120": 13,
+      "360": 19,
+      "1440": 45
+    },
+    "calendar_shift": {
+      "30": 1,
+      "120": 16,
+      "360": 21,
+      "1440": 48
+    }
+  },
+  "2010-05": {
+    "pairs": 6,
+    "station_turns": 96,
+    "same_clock_pair_times": 5,
+    "untied_triggers": 133,
+    "untied_trigger_followups": {
+      "30": 5,
+      "120": 18,
+      "360": 22,
+      "1440": 62
+    },
+    "calendar_comparison_triggers": 106,
+    "calendar_actual": {
+      "30": 3,
+      "120": 14,
+      "360": 18,
+      "1440": 50
+    },
+    "calendar_shift": {
+      "30": 0,
+      "120": 7,
+      "360": 8,
+      "1440": 52
+    }
+  },
+  "2010-06": {
+    "pairs": 5,
+    "station_turns": 95,
+    "same_clock_pair_times": 0,
+    "untied_triggers": 121,
+    "untied_trigger_followups": {
+      "30": 0,
+      "120": 13,
+      "360": 13,
+      "1440": 65
+    },
+    "calendar_comparison_triggers": 87,
+    "calendar_actual": {
+      "30": 0,
+      "120": 9,
+      "360": 9,
+      "1440": 46
+    },
+    "calendar_shift": {
+      "30": 0,
+      "120": 8,
+      "360": 8,
+      "1440": 46
+    }
+  },
+  "2010-07": {
+    "pairs": 5,
+    "station_turns": 67,
+    "same_clock_pair_times": 10,
+    "untied_triggers": 99,
+    "untied_trigger_followups": {
+      "30": 9,
+      "120": 19,
+      "360": 21,
+      "1440": 46
+    },
+    "calendar_comparison_triggers": 80,
+    "calendar_actual": {
+      "30": 7,
+      "120": 16,
+      "360": 18,
+      "1440": 40
+    },
+    "calendar_shift": {
+      "30": 1,
+      "120": 5,
+      "360": 9,
+      "1440": 33
+    }
+  },
+  "2010-08": {
+    "pairs": 5,
+    "station_turns": 91,
+    "same_clock_pair_times": 5,
+    "untied_triggers": 145,
+    "untied_trigger_followups": {
+      "30": 25,
+      "120": 37,
+      "360": 46,
+      "1440": 92
+    },
+    "calendar_comparison_triggers": 129,
+    "calendar_actual": {
+      "30": 25,
+      "120": 36,
+      "360": 41,
+      "1440": 81
+    },
+    "calendar_shift": {
+      "30": 6,
+      "120": 19,
+      "360": 28,
+      "1440": 61
+    }
+  },
+  "2010-09": {
+    "pairs": 5,
+    "station_turns": 55,
+    "same_clock_pair_times": 4,
+    "untied_triggers": 67,
+    "untied_trigger_followups": {
+      "30": 1,
+      "120": 9,
+      "360": 10,
+      "1440": 29
+    },
+    "calendar_comparison_triggers": 50,
+    "calendar_actual": {
+      "30": 1,
+      "120": 8,
+      "360": 9,
+      "1440": 23
+    },
+    "calendar_shift": {
+      "30": 0,
+      "120": 2,
+      "360": 2,
+      "1440": 19
+    }
+  },
+  "2010-10": {
+    "pairs": 3,
+    "station_turns": 20,
+    "same_clock_pair_times": 6,
+    "untied_triggers": 24,
+    "untied_trigger_followups": {
+      "30": 3,
+      "120": 3,
+      "360": 3,
+      "1440": 3
+    },
+    "calendar_comparison_triggers": 18,
+    "calendar_actual": {
+      "30": 3,
+      "120": 3,
+      "360": 3,
+      "1440": 3
+    },
+    "calendar_shift": {
+      "30": 0,
+      "120": 0,
+      "360": 1,
+      "1440": 1
+    }
+  },
+  "2010-11": {
+    "pairs": 5,
+    "station_turns": 52,
+    "same_clock_pair_times": 2,
+    "untied_triggers": 57,
+    "untied_trigger_followups": {
+      "30": 0,
+      "120": 8,
+      "360": 8,
+      "1440": 28
+    },
+    "calendar_comparison_triggers": 35,
+    "calendar_actual": {
+      "30": 0,
+      "120": 5,
+      "360": 5,
+      "1440": 16
+    },
+    "calendar_shift": {
+      "30": 0,
+      "120": 3,
+      "360": 3,
+      "1440": 15
+    }
+  },
+  "2010-12": {
+    "pairs": 6,
+    "station_turns": 93,
+    "same_clock_pair_times": 7,
+    "untied_triggers": 135,
+    "untied_trigger_followups": {
+      "30": 4,
+      "120": 17,
+      "360": 20,
+      "1440": 52
+    },
+    "calendar_comparison_triggers": 104,
+    "calendar_actual": {
+      "30": 2,
+      "120": 12,
+      "360": 15,
+      "1440": 46
+    },
+    "calendar_shift": {
+      "30": 2,
+      "120": 10,
+      "360": 11,
+      "1440": 29
+    }
+  },
+  "2011-01": {
+    "pairs": 7,
+    "station_turns": 113,
+    "same_clock_pair_times": 4,
+    "untied_triggers": 170,
+    "untied_trigger_followups": {
+      "30": 3,
+      "120": 17,
+      "360": 17,
+      "1440": 83
+    },
+    "calendar_comparison_triggers": 127,
+    "calendar_actual": {
+      "30": 3,
+      "120": 13,
+      "360": 13,
+      "1440": 59
+    },
+    "calendar_shift": {
+      "30": 3,
+      "120": 10,
+      "360": 11,
+      "1440": 44
+    }
+  },
+  "2011-02": {
+    "pairs": 7,
+    "station_turns": 99,
+    "same_clock_pair_times": 4,
+    "untied_triggers": 135,
+    "untied_trigger_followups": {
+      "30": 2,
+      "120": 10,
+      "360": 17,
+      "1440": 68
+    },
+    "calendar_comparison_triggers": 94,
+    "calendar_actual": {
+      "30": 2,
+      "120": 9,
+      "360": 12,
+      "1440": 42
+    },
+    "calendar_shift": {
+      "30": 0,
+      "120": 3,
+      "360": 6,
+      "1440": 40
+    }
+  },
+  "2011-03": {
+    "pairs": 7,
+    "station_turns": 113,
+    "same_clock_pair_times": 2,
+    "untied_triggers": 147,
+    "untied_trigger_followups": {
+      "30": 1,
+      "120": 10,
+      "360": 21,
+      "1440": 74
+    },
+    "calendar_comparison_triggers": 122,
+    "calendar_actual": {
+      "30": 1,
+      "120": 8,
+      "360": 17,
+      "1440": 61
+    },
+    "calendar_shift": {
+      "30": 0,
+      "120": 2,
+      "360": 8,
+      "1440": 43
+    }
+  },
+  "2011-04": {
+    "pairs": 5,
+    "station_turns": 61,
+    "same_clock_pair_times": 13,
+    "untied_triggers": 85,
+    "untied_trigger_followups": {
+      "30": 0,
+      "120": 4,
+      "360": 7,
+      "1440": 36
+    },
+    "calendar_comparison_triggers": 65,
+    "calendar_actual": {
+      "30": 0,
+      "120": 4,
+      "360": 7,
+      "1440": 28
+    },
+    "calendar_shift": {
+      "30": 0,
+      "120": 4,
+      "360": 4,
+      "1440": 29
+    }
+  },
+  "2011-05": {
+    "pairs": 9,
+    "station_turns": 163,
+    "same_clock_pair_times": 13,
+    "untied_triggers": 239,
+    "untied_trigger_followups": {
+      "30": 3,
+      "120": 3,
+      "360": 30,
+      "1440": 137
+    },
+    "calendar_comparison_triggers": 187,
+    "calendar_actual": {
+      "30": 0,
+      "120": 0,
+      "360": 19,
+      "1440": 111
+    },
+    "calendar_shift": {
+      "30": 0,
+      "120": 4,
+      "360": 24,
+      "1440": 100
+    }
+  },
+  "2011-06": {
+    "pairs": 6,
+    "station_turns": 89,
+    "same_clock_pair_times": 11,
+    "untied_triggers": 122,
+    "untied_trigger_followups": {
+      "30": 3,
+      "120": 5,
+      "360": 23,
+      "1440": 65
+    },
+    "calendar_comparison_triggers": 85,
+    "calendar_actual": {
+      "30": 3,
+      "120": 4,
+      "360": 17,
+      "1440": 39
+    },
+    "calendar_shift": {
+      "30": 0,
+      "120": 0,
+      "360": 10,
+      "1440": 43
+    }
+  },
+  "2011-07": {
+    "pairs": 8,
+    "station_turns": 140,
+    "same_clock_pair_times": 15,
+    "untied_triggers": 248,
+    "untied_trigger_followups": {
+      "30": 6,
+      "120": 14,
+      "360": 33,
+      "1440": 136
+    },
+    "calendar_comparison_triggers": 202,
+    "calendar_actual": {
+      "30": 4,
+      "120": 12,
+      "360": 24,
+      "1440": 116
+    },
+    "calendar_shift": {
+      "30": 6,
+      "120": 9,
+      "360": 16,
+      "1440": 96
+    }
+  },
+  "2011-08": {
+    "pairs": 7,
+    "station_turns": 145,
+    "same_clock_pair_times": 12,
+    "untied_triggers": 197,
+    "untied_trigger_followups": {
+      "30": 0,
+      "120": 0,
+      "360": 20,
+      "1440": 131
+    },
+    "calendar_comparison_triggers": 160,
+    "calendar_actual": {
+      "30": 0,
+      "120": 0,
+      "360": 17,
+      "1440": 107
+    },
+    "calendar_shift": {
+      "30": 0,
+      "120": 2,
+      "360": 14,
+      "1440": 92
+    }
+  },
+  "2011-09": {
+    "pairs": 4,
+    "station_turns": 46,
+    "same_clock_pair_times": 16,
+    "untied_triggers": 66,
+    "untied_trigger_followups": {
+      "30": 5,
+      "120": 7,
+      "360": 7,
+      "1440": 46
+    },
+    "calendar_comparison_triggers": 50,
+    "calendar_actual": {
+      "30": 5,
+      "120": 7,
+      "360": 7,
+      "1440": 32
+    },
+    "calendar_shift": {
+      "30": 0,
+      "120": 4,
+      "360": 8,
+      "1440": 29
+    }
+  },
+  "2011-10": {
+    "pairs": 8,
+    "station_turns": 141,
+    "same_clock_pair_times": 14,
+    "untied_triggers": 189,
+    "untied_trigger_followups": {
+      "30": 3,
+      "120": 3,
+      "360": 33,
+      "1440": 115
+    },
+    "calendar_comparison_triggers": 137,
+    "calendar_actual": {
+      "30": 2,
+      "120": 2,
+      "360": 23,
+      "1440": 78
+    },
+    "calendar_shift": {
+      "30": 0,
+      "120": 0,
+      "360": 22,
+      "1440": 83
+    }
+  },
+  "2011-11": {
+    "pairs": 8,
+    "station_turns": 139,
+    "same_clock_pair_times": 14,
+    "untied_triggers": 190,
+    "untied_trigger_followups": {
+      "30": 5,
+      "120": 5,
+      "360": 28,
+      "1440": 109
+    },
+    "calendar_comparison_triggers": 144,
+    "calendar_actual": {
+      "30": 5,
+      "120": 5,
+      "360": 23,
+      "1440": 85
+    },
+    "calendar_shift": {
+      "30": 0,
+      "120": 0,
+      "360": 18,
+      "1440": 84
+    }
+  },
+  "2011-12": {
+    "pairs": 5,
+    "station_turns": 82,
+    "same_clock_pair_times": 13,
+    "untied_triggers": 124,
+    "untied_trigger_followups": {
+      "30": 19,
+      "120": 23,
+      "360": 26,
+      "1440": 66
+    },
+    "calendar_comparison_triggers": 85,
+    "calendar_actual": {
+      "30": 14,
+      "120": 16,
+      "360": 17,
+      "1440": 46
+    },
+    "calendar_shift": {
+      "30": 5,
+      "120": 13,
+      "360": 20,
+      "1440": 54
+    }
+  },
+  "2012-01": {
+    "pairs": 12,
+    "station_turns": 245,
+    "same_clock_pair_times": 17,
+    "untied_triggers": 372,
+    "untied_trigger_followups": {
+      "30": 20,
+      "120": 35,
+      "360": 60,
+      "1440": 219
+    },
+    "calendar_comparison_triggers": 291,
+    "calendar_actual": {
+      "30": 15,
+      "120": 26,
+      "360": 48,
+      "1440": 168
+    },
+    "calendar_shift": {
+      "30": 6,
+      "120": 24,
+      "360": 50,
+      "1440": 143
+    }
+  },
+  "2012-02": {
+    "pairs": 7,
+    "station_turns": 98,
+    "same_clock_pair_times": 12,
+    "untied_triggers": 146,
+    "untied_trigger_followups": {
+      "30": 10,
+      "120": 10,
+      "360": 13,
+      "1440": 57
+    },
+    "calendar_comparison_triggers": 109,
+    "calendar_actual": {
+      "30": 10,
+      "120": 10,
+      "360": 13,
+      "1440": 50
+    },
+    "calendar_shift": {
+      "30": 2,
+      "120": 4,
+      "360": 8,
+      "1440": 37
+    }
+  },
+  "2012-03": {
+    "pairs": 10,
+    "station_turns": 181,
+    "same_clock_pair_times": 16,
+    "untied_triggers": 251,
+    "untied_trigger_followups": {
+      "30": 8,
+      "120": 11,
+      "360": 32,
+      "1440": 135
+    },
+    "calendar_comparison_triggers": 194,
+    "calendar_actual": {
+      "30": 7,
+      "120": 10,
+      "360": 24,
+      "1440": 105
+    },
+    "calendar_shift": {
+      "30": 4,
+      "120": 8,
+      "360": 18,
+      "1440": 77
+    }
+  },
+  "2012-04": {
+    "pairs": 6,
+    "station_turns": 68,
+    "same_clock_pair_times": 9,
+    "untied_triggers": 88,
+    "untied_trigger_followups": {
+      "30": 5,
+      "120": 5,
+      "360": 9,
+      "1440": 43
+    },
+    "calendar_comparison_triggers": 66,
+    "calendar_actual": {
+      "30": 5,
+      "120": 5,
+      "360": 7,
+      "1440": 33
+    },
+    "calendar_shift": {
+      "30": 1,
+      "120": 2,
+      "360": 4,
+      "1440": 28
+    }
+  },
+  "2012-05": {
+    "pairs": 8,
+    "station_turns": 131,
+    "same_clock_pair_times": 14,
+    "untied_triggers": 195,
+    "untied_trigger_followups": {
+      "30": 17,
+      "120": 20,
+      "360": 25,
+      "1440": 101
+    },
+    "calendar_comparison_triggers": 153,
+    "calendar_actual": {
+      "30": 11,
+      "120": 14,
+      "360": 18,
+      "1440": 81
+    },
+    "calendar_shift": {
+      "30": 1,
+      "120": 9,
+      "360": 12,
+      "1440": 68
+    }
+  },
+  "2012-06": {
+    "pairs": 11,
+    "station_turns": 239,
+    "same_clock_pair_times": 18,
+    "untied_triggers": 439,
+    "untied_trigger_followups": {
+      "30": 20,
+      "120": 50,
+      "360": 94,
+      "1440": 249
+    },
+    "calendar_comparison_triggers": 340,
+    "calendar_actual": {
+      "30": 15,
+      "120": 36,
+      "360": 72,
+      "1440": 204
+    },
+    "calendar_shift": {
+      "30": 4,
+      "120": 22,
+      "360": 59,
+      "1440": 184
+    }
+  },
+  "2012-07": {
+    "pairs": 19,
+    "station_turns": 520,
+    "same_clock_pair_times": 4,
+    "untied_triggers": 758,
+    "untied_trigger_followups": {
+      "30": 24,
+      "120": 53,
+      "360": 127,
+      "1440": 512
+    },
+    "calendar_comparison_triggers": 584,
+    "calendar_actual": {
+      "30": 16,
+      "120": 39,
+      "360": 93,
+      "1440": 413
+    },
+    "calendar_shift": {
+      "30": 1,
+      "120": 15,
+      "360": 73,
+      "1440": 338
+    }
+  },
+  "2012-08": {
+    "pairs": 20,
+    "station_turns": 485,
+    "same_clock_pair_times": 21,
+    "untied_triggers": 715,
+    "untied_trigger_followups": {
+      "30": 20,
+      "120": 72,
+      "360": 150,
+      "1440": 453
+    },
+    "calendar_comparison_triggers": 536,
+    "calendar_actual": {
+      "30": 12,
+      "120": 51,
+      "360": 115,
+      "1440": 344
+    },
+    "calendar_shift": {
+      "30": 6,
+      "120": 37,
+      "360": 95,
+      "1440": 297
+    }
+  },
+  "2012-09": {
+    "pairs": 14,
+    "station_turns": 309,
+    "same_clock_pair_times": 26,
+    "untied_triggers": 459,
+    "untied_trigger_followups": {
+      "30": 7,
+      "120": 24,
+      "360": 89,
+      "1440": 302
+    },
+    "calendar_comparison_triggers": 335,
+    "calendar_actual": {
+      "30": 5,
+      "120": 17,
+      "360": 64,
+      "1440": 220
+    },
+    "calendar_shift": {
+      "30": 1,
+      "120": 14,
+      "360": 61,
+      "1440": 225
+    }
+  },
+  "2012-10": {
+    "pairs": 28,
+    "station_turns": 718,
+    "same_clock_pair_times": 29,
+    "untied_triggers": 1046,
+    "untied_trigger_followups": {
+      "30": 24,
+      "120": 96,
+      "360": 195,
+      "1440": 631
+    },
+    "calendar_comparison_triggers": 796,
+    "calendar_actual": {
+      "30": 16,
+      "120": 65,
+      "360": 142,
+      "1440": 474
+    },
+    "calendar_shift": {
+      "30": 18,
+      "120": 66,
+      "360": 148,
+      "1440": 501
+    }
+  },
+  "2012-11": {
+    "pairs": 11,
+    "station_turns": 260,
+    "same_clock_pair_times": 15,
+    "untied_triggers": 362,
+    "untied_trigger_followups": {
+      "30": 17,
+      "120": 39,
+      "360": 74,
+      "1440": 237
+    },
+    "calendar_comparison_triggers": 292,
+    "calendar_actual": {
+      "30": 15,
+      "120": 31,
+      "360": 61,
+      "1440": 194
+    },
+    "calendar_shift": {
+      "30": 14,
+      "120": 29,
+      "360": 59,
+      "1440": 190
+    }
+  },
+  "2012-12": {
+    "pairs": 14,
+    "station_turns": 312,
+    "same_clock_pair_times": 15,
+    "untied_triggers": 478,
+    "untied_trigger_followups": {
+      "30": 6,
+      "120": 20,
+      "360": 40,
+      "1440": 277
+    },
+    "calendar_comparison_triggers": 391,
+    "calendar_actual": {
+      "30": 6,
+      "120": 16,
+      "360": 31,
+      "1440": 234
+    },
+    "calendar_shift": {
+      "30": 2,
+      "120": 16,
+      "360": 26,
+      "1440": 215
+    }
+  },
+  "2013-01": {
+    "pairs": 20,
+    "station_turns": 478,
+    "same_clock_pair_times": 13,
+    "untied_triggers": 727,
+    "untied_trigger_followups": {
+      "30": 0,
+      "120": 17,
+      "360": 57,
+      "1440": 450
+    },
+    "calendar_comparison_triggers": 559,
+    "calendar_actual": {
+      "30": 0,
+      "120": 11,
+      "360": 42,
+      "1440": 348
+    },
+    "calendar_shift": {
+      "30": 1,
+      "120": 17,
+      "360": 44,
+      "1440": 356
+    }
+  },
+  "2013-02": {
+    "pairs": 12,
+    "station_turns": 274,
+    "same_clock_pair_times": 10,
+    "untied_triggers": 399,
+    "untied_trigger_followups": {
+      "30": 11,
+      "120": 22,
+      "360": 47,
+      "1440": 280
+    },
+    "calendar_comparison_triggers": 296,
+    "calendar_actual": {
+      "30": 8,
+      "120": 16,
+      "360": 34,
+      "1440": 204
+    },
+    "calendar_shift": {
+      "30": 3,
+      "120": 9,
+      "360": 33,
+      "1440": 205
+    }
+  },
+  "2013-03": {
+    "pairs": 20,
+    "station_turns": 518,
+    "same_clock_pair_times": 11,
+    "untied_triggers": 812,
+    "untied_trigger_followups": {
+      "30": 37,
+      "120": 80,
+      "360": 134,
+      "1440": 496
+    },
+    "calendar_comparison_triggers": 619,
+    "calendar_actual": {
+      "30": 27,
+      "120": 63,
+      "360": 106,
+      "1440": 374
+    },
+    "calendar_shift": {
+      "30": 35,
+      "120": 72,
+      "360": 105,
+      "1440": 367
+    }
+  },
+  "2013-04": {
+    "pairs": 23,
+    "station_turns": 613,
+    "same_clock_pair_times": 23,
+    "untied_triggers": 914,
+    "untied_trigger_followups": {
+      "30": 69,
+      "120": 102,
+      "360": 188,
+      "1440": 623
+    },
+    "calendar_comparison_triggers": 710,
+    "calendar_actual": {
+      "30": 56,
+      "120": 80,
+      "360": 148,
+      "1440": 495
+    },
+    "calendar_shift": {
+      "30": 36,
+      "120": 70,
+      "360": 129,
+      "1440": 450
+    }
+  },
+  "2013-05": {
+    "pairs": 21,
+    "station_turns": 517,
+    "same_clock_pair_times": 9,
+    "untied_triggers": 821,
+    "untied_trigger_followups": {
+      "30": 62,
+      "120": 105,
+      "360": 161,
+      "1440": 484
+    },
+    "calendar_comparison_triggers": 615,
+    "calendar_actual": {
+      "30": 46,
+      "120": 78,
+      "360": 122,
+      "1440": 366
+    },
+    "calendar_shift": {
+      "30": 25,
+      "120": 56,
+      "360": 89,
+      "1440": 317
+    }
+  },
+  "2013-06": {
+    "pairs": 8,
+    "station_turns": 182,
+    "same_clock_pair_times": 3,
+    "untied_triggers": 295,
+    "untied_trigger_followups": {
+      "30": 53,
+      "120": 66,
+      "360": 87,
+      "1440": 167
+    },
+    "calendar_comparison_triggers": 224,
+    "calendar_actual": {
+      "30": 42,
+      "120": 53,
+      "360": 65,
+      "1440": 125
+    },
+    "calendar_shift": {
+      "30": 10,
+      "120": 23,
+      "360": 45,
+      "1440": 109
+    }
+  },
+  "2013-07": {
+    "pairs": 21,
+    "station_turns": 510,
+    "same_clock_pair_times": 22,
+    "untied_triggers": 828,
+    "untied_trigger_followups": {
+      "30": 58,
+      "120": 89,
+      "360": 167,
+      "1440": 469
+    },
+    "calendar_comparison_triggers": 620,
+    "calendar_actual": {
+      "30": 44,
+      "120": 61,
+      "360": 117,
+      "1440": 347
+    },
+    "calendar_shift": {
+      "30": 29,
+      "120": 56,
+      "360": 116,
+      "1440": 361
+    }
+  },
+  "2013-08": {
+    "pairs": 19,
+    "station_turns": 445,
+    "same_clock_pair_times": 19,
+    "untied_triggers": 689,
+    "untied_trigger_followups": {
+      "30": 72,
+      "120": 93,
+      "360": 137,
+      "1440": 377
+    },
+    "calendar_comparison_triggers": 516,
+    "calendar_actual": {
+      "30": 55,
+      "120": 70,
+      "360": 104,
+      "1440": 272
+    },
+    "calendar_shift": {
+      "30": 7,
+      "120": 33,
+      "360": 63,
+      "1440": 268
+    }
+  },
+  "2013-09": {
+    "pairs": 19,
+    "station_turns": 470,
+    "same_clock_pair_times": 11,
+    "untied_triggers": 729,
+    "untied_trigger_followups": {
+      "30": 56,
+      "120": 91,
+      "360": 144,
+      "1440": 432
+    },
+    "calendar_comparison_triggers": 546,
+    "calendar_actual": {
+      "30": 46,
+      "120": 72,
+      "360": 115,
+      "1440": 325
+    },
+    "calendar_shift": {
+      "30": 29,
+      "120": 70,
+      "360": 119,
+      "1440": 345
+    }
+  },
+  "2013-10": {
+    "pairs": 17,
+    "station_turns": 408,
+    "same_clock_pair_times": 18,
+    "untied_triggers": 595,
+    "untied_trigger_followups": {
+      "30": 60,
+      "120": 90,
+      "360": 149,
+      "1440": 349
+    },
+    "calendar_comparison_triggers": 424,
+    "calendar_actual": {
+      "30": 45,
+      "120": 66,
+      "360": 107,
+      "1440": 241
+    },
+    "calendar_shift": {
+      "30": 22,
+      "120": 47,
+      "360": 84,
+      "1440": 238
+    }
+  },
+  "2013-11": {
+    "pairs": 18,
+    "station_turns": 417,
+    "same_clock_pair_times": 18,
+    "untied_triggers": 635,
+    "untied_trigger_followups": {
+      "30": 57,
+      "120": 94,
+      "360": 137,
+      "1440": 378
+    },
+    "calendar_comparison_triggers": 472,
+    "calendar_actual": {
+      "30": 44,
+      "120": 69,
+      "360": 99,
+      "1440": 288
+    },
+    "calendar_shift": {
+      "30": 17,
+      "120": 46,
+      "360": 79,
+      "1440": 271
+    }
+  },
+  "2013-12": {
+    "pairs": 13,
+    "station_turns": 277,
+    "same_clock_pair_times": 11,
+    "untied_triggers": 319,
+    "untied_trigger_followups": {
+      "30": 38,
+      "120": 66,
+      "360": 85,
+      "1440": 174
+    },
+    "calendar_comparison_triggers": 247,
+    "calendar_actual": {
+      "30": 31,
+      "120": 52,
+      "360": 67,
+      "1440": 138
+    },
+    "calendar_shift": {
+      "30": 10,
+      "120": 45,
+      "360": 57,
+      "1440": 125
+    }
+  },
+  "2014-01": {
+    "pairs": 11,
+    "station_turns": 258,
+    "same_clock_pair_times": 9,
+    "untied_triggers": 286,
+    "untied_trigger_followups": {
+      "30": 39,
+      "120": 53,
+      "360": 74,
+      "1440": 180
+    },
+    "calendar_comparison_triggers": 225,
+    "calendar_actual": {
+      "30": 29,
+      "120": 39,
+      "360": 54,
+      "1440": 142
+    },
+    "calendar_shift": {
+      "30": 21,
+      "120": 37,
+      "360": 53,
+      "1440": 138
+    }
+  },
+  "2014-02": {
+    "pairs": 6,
+    "station_turns": 128,
+    "same_clock_pair_times": 12,
+    "untied_triggers": 144,
+    "untied_trigger_followups": {
+      "30": 36,
+      "120": 42,
+      "360": 49,
+      "1440": 86
+    },
+    "calendar_comparison_triggers": 108,
+    "calendar_actual": {
+      "30": 28,
+      "120": 31,
+      "360": 37,
+      "1440": 67
+    },
+    "calendar_shift": {
+      "30": 4,
+      "120": 12,
+      "360": 21,
+      "1440": 59
+    }
+  },
+  "2014-03": {
+    "pairs": 14,
+    "station_turns": 329,
+    "same_clock_pair_times": 12,
+    "untied_triggers": 388,
+    "untied_trigger_followups": {
+      "30": 44,
+      "120": 79,
+      "360": 101,
+      "1440": 233
+    },
+    "calendar_comparison_triggers": 290,
+    "calendar_actual": {
+      "30": 32,
+      "120": 59,
+      "360": 75,
+      "1440": 170
+    },
+    "calendar_shift": {
+      "30": 11,
+      "120": 43,
+      "360": 58,
+      "1440": 157
+    }
+  },
+  "2014-04": {
+    "pairs": 13,
+    "station_turns": 306,
+    "same_clock_pair_times": 4,
+    "untied_triggers": 367,
+    "untied_trigger_followups": {
+      "30": 35,
+      "120": 57,
+      "360": 95,
+      "1440": 229
+    },
+    "calendar_comparison_triggers": 280,
+    "calendar_actual": {
+      "30": 28,
+      "120": 48,
+      "360": 73,
+      "1440": 177
+    },
+    "calendar_shift": {
+      "30": 11,
+      "120": 35,
+      "360": 61,
+      "1440": 148
+    }
+  },
+  "2014-05": {
+    "pairs": 12,
+    "station_turns": 254,
+    "same_clock_pair_times": 10,
+    "untied_triggers": 308,
+    "untied_trigger_followups": {
+      "30": 37,
+      "120": 56,
+      "360": 72,
+      "1440": 169
+    },
+    "calendar_comparison_triggers": 245,
+    "calendar_actual": {
+      "30": 29,
+      "120": 46,
+      "360": 58,
+      "1440": 139
+    },
+    "calendar_shift": {
+      "30": 12,
+      "120": 25,
+      "360": 49,
+      "1440": 118
+    }
+  },
+  "2014-06": {
+    "pairs": 10,
+    "station_turns": 226,
+    "same_clock_pair_times": 9,
+    "untied_triggers": 263,
+    "untied_trigger_followups": {
+      "30": 12,
+      "120": 23,
+      "360": 44,
+      "1440": 162
+    },
+    "calendar_comparison_triggers": 203,
+    "calendar_actual": {
+      "30": 9,
+      "120": 20,
+      "360": 36,
+      "1440": 130
+    },
+    "calendar_shift": {
+      "30": 10,
+      "120": 18,
+      "360": 30,
+      "1440": 118
+    }
+  },
+  "2014-07": {
+    "pairs": 16,
+    "station_turns": 415,
+    "same_clock_pair_times": 6,
+    "untied_triggers": 485,
+    "untied_trigger_followups": {
+      "30": 34,
+      "120": 72,
+      "360": 114,
+      "1440": 289
+    },
+    "calendar_comparison_triggers": 375,
+    "calendar_actual": {
+      "30": 25,
+      "120": 53,
+      "360": 85,
+      "1440": 226
+    },
+    "calendar_shift": {
+      "30": 6,
+      "120": 32,
+      "360": 66,
+      "1440": 204
+    }
+  },
+  "2014-08": {
+    "pairs": 8,
+    "station_turns": 160,
+    "same_clock_pair_times": 8,
+    "untied_triggers": 200,
+    "untied_trigger_followups": {
+      "30": 17,
+      "120": 32,
+      "360": 46,
+      "1440": 107
+    },
+    "calendar_comparison_triggers": 152,
+    "calendar_actual": {
+      "30": 11,
+      "120": 22,
+      "360": 33,
+      "1440": 79
+    },
+    "calendar_shift": {
+      "30": 4,
+      "120": 14,
+      "360": 27,
+      "1440": 82
+    }
+  },
+  "2014-09": {
+    "pairs": 9,
+    "station_turns": 178,
+    "same_clock_pair_times": 6,
+    "untied_triggers": 213,
+    "untied_trigger_followups": {
+      "30": 17,
+      "120": 34,
+      "360": 49,
+      "1440": 118
+    },
+    "calendar_comparison_triggers": 156,
+    "calendar_actual": {
+      "30": 14,
+      "120": 27,
+      "360": 34,
+      "1440": 84
+    },
+    "calendar_shift": {
+      "30": 6,
+      "120": 29,
+      "360": 41,
+      "1440": 95
+    }
+  },
+  "2014-10": {
+    "pairs": 21,
+    "station_turns": 594,
+    "same_clock_pair_times": 15,
+    "untied_triggers": 685,
+    "untied_trigger_followups": {
+      "30": 47,
+      "120": 104,
+      "360": 154,
+      "1440": 442
+    },
+    "calendar_comparison_triggers": 541,
+    "calendar_actual": {
+      "30": 36,
+      "120": 85,
+      "360": 128,
+      "1440": 362
+    },
+    "calendar_shift": {
+      "30": 17,
+      "120": 65,
+      "360": 105,
+      "1440": 339
+    }
+  },
+  "2014-11": {
+    "pairs": 12,
+    "station_turns": 296,
+    "same_clock_pair_times": 13,
+    "untied_triggers": 362,
+    "untied_trigger_followups": {
+      "30": 42,
+      "120": 55,
+      "360": 96,
+      "1440": 230
+    },
+    "calendar_comparison_triggers": 263,
+    "calendar_actual": {
+      "30": 30,
+      "120": 37,
+      "360": 66,
+      "1440": 163
+    },
+    "calendar_shift": {
+      "30": 16,
+      "120": 32,
+      "360": 68,
+      "1440": 160
+    }
+  },
+  "2014-12": {
+    "pairs": 57,
+    "station_turns": 1452,
+    "same_clock_pair_times": 57,
+    "untied_triggers": 1805,
+    "untied_trigger_followups": {
+      "30": 117,
+      "120": 235,
+      "360": 410,
+      "1440": 1132
+    },
+    "calendar_comparison_triggers": 1538,
+    "calendar_actual": {
+      "30": 100,
+      "120": 212,
+      "360": 371,
+      "1440": 1013
+    },
+    "calendar_shift": {
+      "30": 44,
+      "120": 135,
+      "360": 268,
+      "1440": 814
+    }
+  },
+  "2015-01": {
+    "pairs": 11,
+    "station_turns": 274,
+    "same_clock_pair_times": 19,
+    "untied_triggers": 361,
+    "untied_trigger_followups": {
+      "30": 50,
+      "120": 86,
+      "360": 117,
+      "1440": 234
+    },
+    "calendar_comparison_triggers": 273,
+    "calendar_actual": {
+      "30": 36,
+      "120": 65,
+      "360": 88,
+      "1440": 182
+    },
+    "calendar_shift": {
+      "30": 16,
+      "120": 42,
+      "360": 68,
+      "1440": 163
+    }
+  },
+  "2015-02": {
+    "pairs": 12,
+    "station_turns": 262,
+    "same_clock_pair_times": 31,
+    "untied_triggers": 322,
+    "untied_trigger_followups": {
+      "30": 44,
+      "120": 68,
+      "360": 110,
+      "1440": 220
+    },
+    "calendar_comparison_triggers": 259,
+    "calendar_actual": {
+      "30": 32,
+      "120": 53,
+      "360": 91,
+      "1440": 183
+    },
+    "calendar_shift": {
+      "30": 8,
+      "120": 39,
+      "360": 79,
+      "1440": 163
+    }
+  },
+  "2015-03": {
+    "pairs": 31,
+    "station_turns": 620,
+    "same_clock_pair_times": 34,
+    "untied_triggers": 739,
+    "untied_trigger_followups": {
+      "30": 24,
+      "120": 67,
+      "360": 142,
+      "1440": 435
+    },
+    "calendar_comparison_triggers": 568,
+    "calendar_actual": {
+      "30": 20,
+      "120": 61,
+      "360": 123,
+      "1440": 335
+    },
+    "calendar_shift": {
+      "30": 8,
+      "120": 31,
+      "360": 92,
+      "1440": 283
+    }
+  },
+  "2015-04": {
+    "pairs": 43,
+    "station_turns": 809,
+    "same_clock_pair_times": 112,
+    "untied_triggers": 976,
+    "untied_trigger_followups": {
+      "30": 36,
+      "120": 74,
+      "360": 172,
+      "1440": 592
+    },
+    "calendar_comparison_triggers": 754,
+    "calendar_actual": {
+      "30": 31,
+      "120": 64,
+      "360": 144,
+      "1440": 474
+    },
+    "calendar_shift": {
+      "30": 20,
+      "120": 48,
+      "360": 117,
+      "1440": 433
+    }
+  },
+  "2015-05": {
+    "pairs": 31,
+    "station_turns": 319,
+    "same_clock_pair_times": 81,
+    "untied_triggers": 399,
+    "untied_trigger_followups": {
+      "30": 12,
+      "120": 23,
+      "360": 54,
+      "1440": 184
+    },
+    "calendar_comparison_triggers": 288,
+    "calendar_actual": {
+      "30": 8,
+      "120": 16,
+      "360": 39,
+      "1440": 136
+    },
+    "calendar_shift": {
+      "30": 4,
+      "120": 6,
+      "360": 18,
+      "1440": 113
+    }
+  },
+  "2015-06": {
+    "pairs": 39,
+    "station_turns": 597,
+    "same_clock_pair_times": 97,
+    "untied_triggers": 750,
+    "untied_trigger_followups": {
+      "30": 29,
+      "120": 46,
+      "360": 125,
+      "1440": 375
+    },
+    "calendar_comparison_triggers": 580,
+    "calendar_actual": {
+      "30": 20,
+      "120": 37,
+      "360": 97,
+      "1440": 298
+    },
+    "calendar_shift": {
+      "30": 6,
+      "120": 24,
+      "360": 81,
+      "1440": 256
+    }
+  },
+  "2015-07": {
+    "pairs": 49,
+    "station_turns": 918,
+    "same_clock_pair_times": 137,
+    "untied_triggers": 1104,
+    "untied_trigger_followups": {
+      "30": 51,
+      "120": 118,
+      "360": 242,
+      "1440": 656
+    },
+    "calendar_comparison_triggers": 791,
+    "calendar_actual": {
+      "30": 39,
+      "120": 92,
+      "360": 172,
+      "1440": 452
+    },
+    "calendar_shift": {
+      "30": 15,
+      "120": 58,
+      "360": 153,
+      "1440": 454
+    }
+  },
+  "2015-08": {
+    "pairs": 61,
+    "station_turns": 1273,
+    "same_clock_pair_times": 170,
+    "untied_triggers": 1563,
+    "untied_trigger_followups": {
+      "30": 79,
+      "120": 131,
+      "360": 299,
+      "1440": 1015
+    },
+    "calendar_comparison_triggers": 1104,
+    "calendar_actual": {
+      "30": 57,
+      "120": 92,
+      "360": 201,
+      "1440": 675
+    },
+    "calendar_shift": {
+      "30": 23,
+      "120": 79,
+      "360": 204,
+      "1440": 702
+    }
+  },
+  "2015-09": {
+    "pairs": 46,
+    "station_turns": 805,
+    "same_clock_pair_times": 114,
+    "untied_triggers": 984,
+    "untied_trigger_followups": {
+      "30": 31,
+      "120": 97,
+      "360": 185,
+      "1440": 589
+    },
+    "calendar_comparison_triggers": 785,
+    "calendar_actual": {
+      "30": 24,
+      "120": 73,
+      "360": 155,
+      "1440": 484
+    },
+    "calendar_shift": {
+      "30": 8,
+      "120": 52,
+      "360": 119,
+      "1440": 415
+    }
+  },
+  "2015-10": {
+    "pairs": 56,
+    "station_turns": 1027,
+    "same_clock_pair_times": 106,
+    "untied_triggers": 1245,
+    "untied_trigger_followups": {
+      "30": 44,
+      "120": 132,
+      "360": 227,
+      "1440": 714
+    },
+    "calendar_comparison_triggers": 990,
+    "calendar_actual": {
+      "30": 33,
+      "120": 97,
+      "360": 184,
+      "1440": 590
+    },
+    "calendar_shift": {
+      "30": 11,
+      "120": 83,
+      "360": 163,
+      "1440": 532
+    }
+  },
+  "2015-11": {
+    "pairs": 42,
+    "station_turns": 702,
+    "same_clock_pair_times": 92,
+    "untied_triggers": 874,
+    "untied_trigger_followups": {
+      "30": 32,
+      "120": 104,
+      "360": 165,
+      "1440": 508
+    },
+    "calendar_comparison_triggers": 658,
+    "calendar_actual": {
+      "30": 23,
+      "120": 83,
+      "360": 127,
+      "1440": 388
+    },
+    "calendar_shift": {
+      "30": 8,
+      "120": 54,
+      "360": 102,
+      "1440": 339
+    }
+  },
+  "2015-12": {
+    "pairs": 62,
+    "station_turns": 1369,
+    "same_clock_pair_times": 165,
+    "untied_triggers": 1651,
+    "untied_trigger_followups": {
+      "30": 40,
+      "120": 128,
+      "360": 316,
+      "1440": 1062
+    },
+    "calendar_comparison_triggers": 1388,
+    "calendar_actual": {
+      "30": 36,
+      "120": 107,
+      "360": 278,
+      "1440": 945
+    },
+    "calendar_shift": {
+      "30": 13,
+      "120": 81,
+      "360": 228,
+      "1440": 803
+    }
+  },
+  "2016-01": {
+    "pairs": 64,
+    "station_turns": 1354,
+    "same_clock_pair_times": 149,
+    "untied_triggers": 1718,
+    "untied_trigger_followups": {
+      "30": 54,
+      "120": 126,
+      "360": 305,
+      "1440": 1030
+    },
+    "calendar_comparison_triggers": 1332,
+    "calendar_actual": {
+      "30": 41,
+      "120": 97,
+      "360": 237,
+      "1440": 810
+    },
+    "calendar_shift": {
+      "30": 19,
+      "120": 65,
+      "360": 219,
+      "1440": 796
+    }
+  },
+  "2016-02": {
+    "pairs": 52,
+    "station_turns": 1051,
+    "same_clock_pair_times": 135,
+    "untied_triggers": 1319,
+    "untied_trigger_followups": {
+      "30": 34,
+      "120": 72,
+      "360": 223,
+      "1440": 789
+    },
+    "calendar_comparison_triggers": 981,
+    "calendar_actual": {
+      "30": 25,
+      "120": 56,
+      "360": 176,
+      "1440": 616
+    },
+    "calendar_shift": {
+      "30": 8,
+      "120": 36,
+      "360": 137,
+      "1440": 546
+    }
+  },
+  "2016-03": {
+    "pairs": 78,
+    "station_turns": 1871,
+    "same_clock_pair_times": 188,
+    "untied_triggers": 2213,
+    "untied_trigger_followups": {
+      "30": 81,
+      "120": 199,
+      "360": 445,
+      "1440": 1389
+    },
+    "calendar_comparison_triggers": 1696,
+    "calendar_actual": {
+      "30": 58,
+      "120": 147,
+      "360": 348,
+      "1440": 1073
+    },
+    "calendar_shift": {
+      "30": 27,
+      "120": 122,
+      "360": 298,
+      "1440": 978
+    }
+  },
+  "2016-04": {
+    "pairs": 64,
+    "station_turns": 1426,
+    "same_clock_pair_times": 180,
+    "untied_triggers": 1766,
+    "untied_trigger_followups": {
+      "30": 35,
+      "120": 130,
+      "360": 319,
+      "1440": 1127
+    },
+    "calendar_comparison_triggers": 1278,
+    "calendar_actual": {
+      "30": 28,
+      "120": 96,
+      "360": 249,
+      "1440": 831
+    },
+    "calendar_shift": {
+      "30": 20,
+      "120": 74,
+      "360": 208,
+      "1440": 752
+    }
+  },
+  "2016-05": {
+    "pairs": 59,
+    "station_turns": 1271,
+    "same_clock_pair_times": 115,
+    "untied_triggers": 1599,
+    "untied_trigger_followups": {
+      "30": 52,
+      "120": 188,
+      "360": 335,
+      "1440": 950
+    },
+    "calendar_comparison_triggers": 1117,
+    "calendar_actual": {
+      "30": 30,
+      "120": 121,
+      "360": 215,
+      "1440": 644
+    },
+    "calendar_shift": {
+      "30": 12,
+      "120": 92,
+      "360": 179,
+      "1440": 598
+    }
+  },
+  "2016-06": {
+    "pairs": 52,
+    "station_turns": 932,
+    "same_clock_pair_times": 83,
+    "untied_triggers": 1115,
+    "untied_trigger_followups": {
+      "30": 30,
+      "120": 113,
+      "360": 180,
+      "1440": 645
+    },
+    "calendar_comparison_triggers": 862,
+    "calendar_actual": {
+      "30": 22,
+      "120": 81,
+      "360": 139,
+      "1440": 511
+    },
+    "calendar_shift": {
+      "30": 6,
+      "120": 69,
+      "360": 125,
+      "1440": 470
+    }
+  },
+  "2016-07": {
+    "pairs": 48,
+    "station_turns": 881,
+    "same_clock_pair_times": 120,
+    "untied_triggers": 1082,
+    "untied_trigger_followups": {
+      "30": 8,
+      "120": 94,
+      "360": 175,
+      "1440": 640
+    },
+    "calendar_comparison_triggers": 816,
+    "calendar_actual": {
+      "30": 6,
+      "120": 82,
+      "360": 137,
+      "1440": 486
+    },
+    "calendar_shift": {
+      "30": 8,
+      "120": 63,
+      "360": 114,
+      "1440": 434
+    }
+  },
+  "2016-08": {
+    "pairs": 64,
+    "station_turns": 1373,
+    "same_clock_pair_times": 163,
+    "untied_triggers": 1633,
+    "untied_trigger_followups": {
+      "30": 22,
+      "120": 84,
+      "360": 284,
+      "1440": 995
+    },
+    "calendar_comparison_triggers": 1293,
+    "calendar_actual": {
+      "30": 19,
+      "120": 74,
+      "360": 233,
+      "1440": 830
+    },
+    "calendar_shift": {
+      "30": 8,
+      "120": 50,
+      "360": 192,
+      "1440": 712
+    }
+  },
+  "2016-09": {
+    "pairs": 55,
+    "station_turns": 884,
+    "same_clock_pair_times": 121,
+    "untied_triggers": 1086,
+    "untied_trigger_followups": {
+      "30": 27,
+      "120": 104,
+      "360": 172,
+      "1440": 490
+    },
+    "calendar_comparison_triggers": 814,
+    "calendar_actual": {
+      "30": 21,
+      "120": 77,
+      "360": 133,
+      "1440": 383
+    },
+    "calendar_shift": {
+      "30": 10,
+      "120": 76,
+      "360": 111,
+      "1440": 338
+    }
+  },
+  "2016-10": {
+    "pairs": 54,
+    "station_turns": 1002,
+    "same_clock_pair_times": 124,
+    "untied_triggers": 1324,
+    "untied_trigger_followups": {
+      "30": 32,
+      "120": 146,
+      "360": 219,
+      "1440": 762
+    },
+    "calendar_comparison_triggers": 1064,
+    "calendar_actual": {
+      "30": 30,
+      "120": 124,
+      "360": 187,
+      "1440": 641
+    },
+    "calendar_shift": {
+      "30": 10,
+      "120": 84,
+      "360": 126,
+      "1440": 499
+    }
+  },
+  "2016-11": {
+    "pairs": 55,
+    "station_turns": 1123,
+    "same_clock_pair_times": 137,
+    "untied_triggers": 1412,
+    "untied_trigger_followups": {
+      "30": 15,
+      "120": 95,
+      "360": 235,
+      "1440": 885
+    },
+    "calendar_comparison_triggers": 1019,
+    "calendar_actual": {
+      "30": 12,
+      "120": 73,
+      "360": 170,
+      "1440": 643
+    },
+    "calendar_shift": {
+      "30": 8,
+      "120": 42,
+      "360": 122,
+      "1440": 531
+    }
+  },
+  "2016-12": {
+    "pairs": 77,
+    "station_turns": 1783,
+    "same_clock_pair_times": 133,
+    "untied_triggers": 2268,
+    "untied_trigger_followups": {
+      "30": 95,
+      "120": 268,
+      "360": 443,
+      "1440": 1362
+    },
+    "calendar_comparison_triggers": 1819,
+    "calendar_actual": {
+      "30": 78,
+      "120": 220,
+      "360": 358,
+      "1440": 1128
+    },
+    "calendar_shift": {
+      "30": 39,
+      "120": 163,
+      "360": 295,
+      "1440": 1012
+    }
+  },
+  "2017-01": {
+    "pairs": 38,
+    "station_turns": 495,
+    "same_clock_pair_times": 69,
+    "untied_triggers": 620,
+    "untied_trigger_followups": {
+      "30": 10,
+      "120": 44,
+      "360": 101,
+      "1440": 270
+    },
+    "calendar_comparison_triggers": 501,
+    "calendar_actual": {
+      "30": 9,
+      "120": 37,
+      "360": 85,
+      "1440": 233
+    },
+    "calendar_shift": {
+      "30": 9,
+      "120": 29,
+      "360": 76,
+      "1440": 199
+    }
+  },
+  "2017-02": {
+    "pairs": 45,
+    "station_turns": 545,
+    "same_clock_pair_times": 48,
+    "untied_triggers": 711,
+    "untied_trigger_followups": {
+      "30": 13,
+      "120": 45,
+      "360": 90,
+      "1440": 287
+    },
+    "calendar_comparison_triggers": 519,
+    "calendar_actual": {
+      "30": 8,
+      "120": 39,
+      "360": 71,
+      "1440": 223
+    },
+    "calendar_shift": {
+      "30": 7,
+      "120": 32,
+      "360": 60,
+      "1440": 206
+    }
+  },
+  "2017-03": {
+    "pairs": 53,
+    "station_turns": 1081,
+    "same_clock_pair_times": 121,
+    "untied_triggers": 1328,
+    "untied_trigger_followups": {
+      "30": 60,
+      "120": 119,
+      "360": 253,
+      "1440": 830
+    },
+    "calendar_comparison_triggers": 1035,
+    "calendar_actual": {
+      "30": 46,
+      "120": 94,
+      "360": 204,
+      "1440": 670
+    },
+    "calendar_shift": {
+      "30": 25,
+      "120": 82,
+      "360": 175,
+      "1440": 603
+    }
+  },
+  "2017-04": {
+    "pairs": 62,
+    "station_turns": 1296,
+    "same_clock_pair_times": 152,
+    "untied_triggers": 1709,
+    "untied_trigger_followups": {
+      "30": 88,
+      "120": 169,
+      "360": 345,
+      "1440": 1076
+    },
+    "calendar_comparison_triggers": 1260,
+    "calendar_actual": {
+      "30": 72,
+      "120": 130,
+      "360": 260,
+      "1440": 779
+    },
+    "calendar_shift": {
+      "30": 35,
+      "120": 106,
+      "360": 209,
+      "1440": 670
+    }
+  },
+  "2017-05": {
+    "pairs": 49,
+    "station_turns": 798,
+    "same_clock_pair_times": 90,
+    "untied_triggers": 1009,
+    "untied_trigger_followups": {
+      "30": 63,
+      "120": 115,
+      "360": 194,
+      "1440": 535
+    },
+    "calendar_comparison_triggers": 778,
+    "calendar_actual": {
+      "30": 50,
+      "120": 92,
+      "360": 154,
+      "1440": 426
+    },
+    "calendar_shift": {
+      "30": 35,
+      "120": 70,
+      "360": 118,
+      "1440": 334
+    }
+  },
+  "2017-06": {
+    "pairs": 58,
+    "station_turns": 1080,
+    "same_clock_pair_times": 137,
+    "untied_triggers": 1335,
+    "untied_trigger_followups": {
+      "30": 29,
+      "120": 87,
+      "360": 217,
+      "1440": 800
+    },
+    "calendar_comparison_triggers": 1060,
+    "calendar_actual": {
+      "30": 23,
+      "120": 72,
+      "360": 185,
+      "1440": 685
+    },
+    "calendar_shift": {
+      "30": 12,
+      "120": 51,
+      "360": 127,
+      "1440": 556
+    }
+  },
+  "2017-07": {
+    "pairs": 55,
+    "station_turns": 847,
+    "same_clock_pair_times": 109,
+    "untied_triggers": 1083,
+    "untied_trigger_followups": {
+      "30": 50,
+      "120": 98,
+      "360": 165,
+      "1440": 538
+    },
+    "calendar_comparison_triggers": 820,
+    "calendar_actual": {
+      "30": 40,
+      "120": 74,
+      "360": 129,
+      "1440": 421
+    },
+    "calendar_shift": {
+      "30": 19,
+      "120": 40,
+      "360": 81,
+      "1440": 355
+    }
+  },
+  "2017-08": {
+    "pairs": 48,
+    "station_turns": 516,
+    "same_clock_pair_times": 73,
+    "untied_triggers": 675,
+    "untied_trigger_followups": {
+      "30": 7,
+      "120": 26,
+      "360": 86,
+      "1440": 235
+    },
+    "calendar_comparison_triggers": 528,
+    "calendar_actual": {
+      "30": 5,
+      "120": 21,
+      "360": 73,
+      "1440": 192
+    },
+    "calendar_shift": {
+      "30": 7,
+      "120": 16,
+      "360": 52,
+      "1440": 159
+    }
+  },
+  "2017-09": {
+    "pairs": 63,
+    "station_turns": 1121,
+    "same_clock_pair_times": 144,
+    "untied_triggers": 1471,
+    "untied_trigger_followups": {
+      "30": 60,
+      "120": 133,
+      "360": 257,
+      "1440": 766
+    },
+    "calendar_comparison_triggers": 1070,
+    "calendar_actual": {
+      "30": 44,
+      "120": 99,
+      "360": 185,
+      "1440": 546
+    },
+    "calendar_shift": {
+      "30": 24,
+      "120": 74,
+      "360": 168,
+      "1440": 487
+    }
+  },
+  "2017-10": {
+    "pairs": 55,
+    "station_turns": 889,
+    "same_clock_pair_times": 107,
+    "untied_triggers": 1125,
+    "untied_trigger_followups": {
+      "30": 53,
+      "120": 90,
+      "360": 194,
+      "1440": 600
+    },
+    "calendar_comparison_triggers": 843,
+    "calendar_actual": {
+      "30": 41,
+      "120": 68,
+      "360": 156,
+      "1440": 464
+    },
+    "calendar_shift": {
+      "30": 18,
+      "120": 45,
+      "360": 116,
+      "1440": 394
+    }
+  },
+  "2017-11": {
+    "pairs": 56,
+    "station_turns": 974,
+    "same_clock_pair_times": 130,
+    "untied_triggers": 1329,
+    "untied_trigger_followups": {
+      "30": 76,
+      "120": 138,
+      "360": 272,
+      "1440": 781
+    },
+    "calendar_comparison_triggers": 1071,
+    "calendar_actual": {
+      "30": 63,
+      "120": 114,
+      "360": 231,
+      "1440": 666
+    },
+    "calendar_shift": {
+      "30": 27,
+      "120": 71,
+      "360": 168,
+      "1440": 498
+    }
+  },
+  "2017-12": {
+    "pairs": 51,
+    "station_turns": 644,
+    "same_clock_pair_times": 95,
+    "untied_triggers": 987,
+    "untied_trigger_followups": {
+      "30": 31,
+      "120": 94,
+      "360": 172,
+      "1440": 460
+    },
+    "calendar_comparison_triggers": 737,
+    "calendar_actual": {
+      "30": 19,
+      "120": 69,
+      "360": 121,
+      "1440": 324
+    },
+    "calendar_shift": {
+      "30": 12,
+      "120": 62,
+      "360": 114,
+      "1440": 312
+    }
+  },
+  "2018-01": {
+    "pairs": 50,
+    "station_turns": 605,
+    "same_clock_pair_times": 60,
+    "untied_triggers": 882,
+    "untied_trigger_followups": {
+      "30": 28,
+      "120": 52,
+      "360": 110,
+      "1440": 349
+    },
+    "calendar_comparison_triggers": 683,
+    "calendar_actual": {
+      "30": 21,
+      "120": 44,
+      "360": 88,
+      "1440": 283
+    },
+    "calendar_shift": {
+      "30": 13,
+      "120": 26,
+      "360": 66,
+      "1440": 235
+    }
+  },
+  "2018-02": {
+    "pairs": 50,
+    "station_turns": 744,
+    "same_clock_pair_times": 77,
+    "untied_triggers": 1019,
+    "untied_trigger_followups": {
+      "30": 36,
+      "120": 47,
+      "360": 112,
+      "1440": 556
+    },
+    "calendar_comparison_triggers": 755,
+    "calendar_actual": {
+      "30": 33,
+      "120": 42,
+      "360": 97,
+      "1440": 436
+    },
+    "calendar_shift": {
+      "30": 14,
+      "120": 38,
+      "360": 97,
+      "1440": 404
+    }
+  },
+  "2018-03": {
+    "pairs": 62,
+    "station_turns": 1120,
+    "same_clock_pair_times": 117,
+    "untied_triggers": 1541,
+    "untied_trigger_followups": {
+      "30": 73,
+      "120": 137,
+      "360": 257,
+      "1440": 840
+    },
+    "calendar_comparison_triggers": 1091,
+    "calendar_actual": {
+      "30": 52,
+      "120": 97,
+      "360": 182,
+      "1440": 601
+    },
+    "calendar_shift": {
+      "30": 41,
+      "120": 73,
+      "360": 174,
+      "1440": 565
+    }
+  },
+  "2018-04": {
+    "pairs": 73,
+    "station_turns": 1307,
+    "same_clock_pair_times": 105,
+    "untied_triggers": 1756,
+    "untied_trigger_followups": {
+      "30": 111,
+      "120": 206,
+      "360": 278,
+      "1440": 919
+    },
+    "calendar_comparison_triggers": 1203,
+    "calendar_actual": {
+      "30": 75,
+      "120": 134,
+      "360": 182,
+      "1440": 587
+    },
+    "calendar_shift": {
+      "30": 63,
+      "120": 141,
+      "360": 204,
+      "1440": 637
+    }
+  },
+  "2018-05": {
+    "pairs": 77,
+    "station_turns": 1625,
+    "same_clock_pair_times": 106,
+    "untied_triggers": 2179,
+    "untied_trigger_followups": {
+      "30": 88,
+      "120": 205,
+      "360": 303,
+      "1440": 1229
+    },
+    "calendar_comparison_triggers": 1738,
+    "calendar_actual": {
+      "30": 76,
+      "120": 173,
+      "360": 254,
+      "1440": 1008
+    },
+    "calendar_shift": {
+      "30": 47,
+      "120": 112,
+      "360": 202,
+      "1440": 922
+    }
+  },
+  "2018-06": {
+    "pairs": 56,
+    "station_turns": 858,
+    "same_clock_pair_times": 85,
+    "untied_triggers": 1195,
+    "untied_trigger_followups": {
+      "30": 40,
+      "120": 90,
+      "360": 146,
+      "1440": 566
+    },
+    "calendar_comparison_triggers": 902,
+    "calendar_actual": {
+      "30": 34,
+      "120": 76,
+      "360": 111,
+      "1440": 436
+    },
+    "calendar_shift": {
+      "30": 24,
+      "120": 57,
+      "360": 97,
+      "1440": 390
+    }
+  },
+  "2018-07": {
+    "pairs": 83,
+    "station_turns": 1590,
+    "same_clock_pair_times": 74,
+    "untied_triggers": 2181,
+    "untied_trigger_followups": {
+      "30": 74,
+      "120": 198,
+      "360": 320,
+      "1440": 1173
+    },
+    "calendar_comparison_triggers": 1633,
+    "calendar_actual": {
+      "30": 67,
+      "120": 165,
+      "360": 253,
+      "1440": 894
+    },
+    "calendar_shift": {
+      "30": 43,
+      "120": 125,
+      "360": 193,
+      "1440": 817
+    }
+  },
+  "2018-08": {
+    "pairs": 67,
+    "station_turns": 1159,
+    "same_clock_pair_times": 89,
+    "untied_triggers": 1590,
+    "untied_trigger_followups": {
+      "30": 93,
+      "120": 183,
+      "360": 282,
+      "1440": 801
+    },
+    "calendar_comparison_triggers": 1117,
+    "calendar_actual": {
+      "30": 66,
+      "120": 123,
+      "360": 200,
+      "1440": 540
+    },
+    "calendar_shift": {
+      "30": 51,
+      "120": 97,
+      "360": 163,
+      "1440": 488
+    }
+  },
+  "2018-09": {
+    "pairs": 66,
+    "station_turns": 1162,
+    "same_clock_pair_times": 142,
+    "untied_triggers": 1686,
+    "untied_trigger_followups": {
+      "30": 95,
+      "120": 157,
+      "360": 237,
+      "1440": 919
+    },
+    "calendar_comparison_triggers": 1255,
+    "calendar_actual": {
+      "30": 73,
+      "120": 126,
+      "360": 188,
+      "1440": 691
+    },
+    "calendar_shift": {
+      "30": 46,
+      "120": 83,
+      "360": 150,
+      "1440": 598
+    }
+  },
+  "2018-10": {
+    "pairs": 81,
+    "station_turns": 1863,
+    "same_clock_pair_times": 197,
+    "untied_triggers": 2751,
+    "untied_trigger_followups": {
+      "30": 138,
+      "120": 287,
+      "360": 515,
+      "1440": 1726
+    },
+    "calendar_comparison_triggers": 2149,
+    "calendar_actual": {
+      "30": 103,
+      "120": 223,
+      "360": 406,
+      "1440": 1379
+    },
+    "calendar_shift": {
+      "30": 64,
+      "120": 156,
+      "360": 315,
+      "1440": 1189
+    }
+  },
+  "2018-11": {
+    "pairs": 126,
+    "station_turns": 3059,
+    "same_clock_pair_times": 204,
+    "untied_triggers": 4305,
+    "untied_trigger_followups": {
+      "30": 231,
+      "120": 437,
+      "360": 785,
+      "1440": 2679
+    },
+    "calendar_comparison_triggers": 3257,
+    "calendar_actual": {
+      "30": 172,
+      "120": 324,
+      "360": 596,
+      "1440": 2020
+    },
+    "calendar_shift": {
+      "30": 141,
+      "120": 315,
+      "360": 545,
+      "1440": 1881
+    }
+  },
+  "2018-12": {
+    "pairs": 93,
+    "station_turns": 1908,
+    "same_clock_pair_times": 157,
+    "untied_triggers": 3112,
+    "untied_trigger_followups": {
+      "30": 154,
+      "120": 346,
+      "360": 551,
+      "1440": 1669
+    },
+    "calendar_comparison_triggers": 2388,
+    "calendar_actual": {
+      "30": 127,
+      "120": 266,
+      "360": 416,
+      "1440": 1263
+    },
+    "calendar_shift": {
+      "30": 98,
+      "120": 217,
+      "360": 368,
+      "1440": 1173
+    }
+  },
+  "2019-01": {
+    "pairs": 71,
+    "station_turns": 1493,
+    "same_clock_pair_times": 155,
+    "untied_triggers": 2166,
+    "untied_trigger_followups": {
+      "30": 114,
+      "120": 201,
+      "360": 345,
+      "1440": 1280
+    },
+    "calendar_comparison_triggers": 1774,
+    "calendar_actual": {
+      "30": 92,
+      "120": 166,
+      "360": 287,
+      "1440": 1104
+    },
+    "calendar_shift": {
+      "30": 64,
+      "120": 127,
+      "360": 243,
+      "1440": 984
+    }
+  },
+  "2019-02": {
+    "pairs": 74,
+    "station_turns": 1575,
+    "same_clock_pair_times": 140,
+    "untied_triggers": 2109,
+    "untied_trigger_followups": {
+      "30": 143,
+      "120": 264,
+      "360": 446,
+      "1440": 1325
+    },
+    "calendar_comparison_triggers": 1509,
+    "calendar_actual": {
+      "30": 109,
+      "120": 185,
+      "360": 315,
+      "1440": 943
+    },
+    "calendar_shift": {
+      "30": 89,
+      "120": 180,
+      "360": 303,
+      "1440": 945
+    }
+  },
+  "2019-03": {
+    "pairs": 68,
+    "station_turns": 1405,
+    "same_clock_pair_times": 153,
+    "untied_triggers": 1909,
+    "untied_trigger_followups": {
+      "30": 91,
+      "120": 183,
+      "360": 345,
+      "1440": 1143
+    },
+    "calendar_comparison_triggers": 1398,
+    "calendar_actual": {
+      "30": 67,
+      "120": 129,
+      "360": 251,
+      "1440": 797
+    },
+    "calendar_shift": {
+      "30": 47,
+      "120": 116,
+      "360": 232,
+      "1440": 769
+    }
+  },
+  "2019-04": {
+    "pairs": 76,
+    "station_turns": 1747,
+    "same_clock_pair_times": 149,
+    "untied_triggers": 2355,
+    "untied_trigger_followups": {
+      "30": 148,
+      "120": 253,
+      "360": 465,
+      "1440": 1480
+    },
+    "calendar_comparison_triggers": 1718,
+    "calendar_actual": {
+      "30": 108,
+      "120": 189,
+      "360": 335,
+      "1440": 1057
+    },
+    "calendar_shift": {
+      "30": 54,
+      "120": 127,
+      "360": 257,
+      "1440": 966
+    }
+  },
+  "2019-05": {
+    "pairs": 89,
+    "station_turns": 1871,
+    "same_clock_pair_times": 157,
+    "untied_triggers": 2706,
+    "untied_trigger_followups": {
+      "30": 121,
+      "120": 250,
+      "360": 481,
+      "1440": 1549
+    },
+    "calendar_comparison_triggers": 2031,
+    "calendar_actual": {
+      "30": 98,
+      "120": 199,
+      "360": 368,
+      "1440": 1173
+    },
+    "calendar_shift": {
+      "30": 79,
+      "120": 172,
+      "360": 333,
+      "1440": 1138
+    }
+  },
+  "2019-06": {
+    "pairs": 92,
+    "station_turns": 2091,
+    "same_clock_pair_times": 186,
+    "untied_triggers": 2898,
+    "untied_trigger_followups": {
+      "30": 88,
+      "120": 192,
+      "360": 442,
+      "1440": 1809
+    },
+    "calendar_comparison_triggers": 2247,
+    "calendar_actual": {
+      "30": 72,
+      "120": 155,
+      "360": 348,
+      "1440": 1431
+    },
+    "calendar_shift": {
+      "30": 52,
+      "120": 130,
+      "360": 286,
+      "1440": 1274
+    }
+  },
+  "2019-07": {
+    "pairs": 111,
+    "station_turns": 2552,
+    "same_clock_pair_times": 119,
+    "untied_triggers": 3660,
+    "untied_trigger_followups": {
+      "30": 197,
+      "120": 366,
+      "360": 610,
+      "1440": 2075
+    },
+    "calendar_comparison_triggers": 2899,
+    "calendar_actual": {
+      "30": 168,
+      "120": 303,
+      "360": 506,
+      "1440": 1717
+    },
+    "calendar_shift": {
+      "30": 125,
+      "120": 264,
+      "360": 459,
+      "1440": 1554
+    }
+  },
+  "2019-08": {
+    "pairs": 115,
+    "station_turns": 2461,
+    "same_clock_pair_times": 144,
+    "untied_triggers": 3515,
+    "untied_trigger_followups": {
+      "30": 174,
+      "120": 427,
+      "360": 686,
+      "1440": 2007
+    },
+    "calendar_comparison_triggers": 2755,
+    "calendar_actual": {
+      "30": 136,
+      "120": 342,
+      "360": 551,
+      "1440": 1605
+    },
+    "calendar_shift": {
+      "30": 124,
+      "120": 279,
+      "360": 483,
+      "1440": 1430
+    }
+  },
+  "2019-09": {
+    "pairs": 93,
+    "station_turns": 1967,
+    "same_clock_pair_times": 108,
+    "untied_triggers": 2801,
+    "untied_trigger_followups": {
+      "30": 139,
+      "120": 269,
+      "360": 443,
+      "1440": 1669
+    },
+    "calendar_comparison_triggers": 2160,
+    "calendar_actual": {
+      "30": 115,
+      "120": 217,
+      "360": 353,
+      "1440": 1305
+    },
+    "calendar_shift": {
+      "30": 70,
+      "120": 193,
+      "360": 318,
+      "1440": 1264
+    }
+  },
+  "2019-10": {
+    "pairs": 133,
+    "station_turns": 2991,
+    "same_clock_pair_times": 113,
+    "untied_triggers": 4277,
+    "untied_trigger_followups": {
+      "30": 192,
+      "120": 470,
+      "360": 785,
+      "1440": 2357
+    },
+    "calendar_comparison_triggers": 3332,
+    "calendar_actual": {
+      "30": 145,
+      "120": 364,
+      "360": 620,
+      "1440": 1857
+    },
+    "calendar_shift": {
+      "30": 144,
+      "120": 340,
+      "360": 552,
+      "1440": 1694
+    }
+  },
+  "2019-11": {
+    "pairs": 89,
+    "station_turns": 1672,
+    "same_clock_pair_times": 66,
+    "untied_triggers": 2512,
+    "untied_trigger_followups": {
+      "30": 83,
+      "120": 201,
+      "360": 407,
+      "1440": 1418
+    },
+    "calendar_comparison_triggers": 1838,
+    "calendar_actual": {
+      "30": 63,
+      "120": 150,
+      "360": 301,
+      "1440": 1027
+    },
+    "calendar_shift": {
+      "30": 41,
+      "120": 123,
+      "360": 264,
+      "1440": 945
+    }
+  },
+  "2019-12": {
+    "pairs": 75,
+    "station_turns": 1337,
+    "same_clock_pair_times": 71,
+    "untied_triggers": 2028,
+    "untied_trigger_followups": {
+      "30": 70,
+      "120": 160,
+      "360": 285,
+      "1440": 1052
+    },
+    "calendar_comparison_triggers": 1595,
+    "calendar_actual": {
+      "30": 57,
+      "120": 129,
+      "360": 234,
+      "1440": 838
+    },
+    "calendar_shift": {
+      "30": 34,
+      "120": 93,
+      "360": 188,
+      "1440": 695
+    }
+  },
+  "2020-01": {
+    "pairs": 76,
+    "station_turns": 1737,
+    "same_clock_pair_times": 103,
+    "untied_triggers": 2407,
+    "untied_trigger_followups": {
+      "30": 160,
+      "120": 274,
+      "360": 476,
+      "1440": 1482
+    },
+    "calendar_comparison_triggers": 1688,
+    "calendar_actual": {
+      "30": 111,
+      "120": 185,
+      "360": 329,
+      "1440": 981
+    },
+    "calendar_shift": {
+      "30": 68,
+      "120": 137,
+      "360": 272,
+      "1440": 986
+    }
+  },
+  "2020-02": {
+    "pairs": 82,
+    "station_turns": 1864,
+    "same_clock_pair_times": 108,
+    "untied_triggers": 2673,
+    "untied_trigger_followups": {
+      "30": 160,
+      "120": 309,
+      "360": 533,
+      "1440": 1709
+    },
+    "calendar_comparison_triggers": 1932,
+    "calendar_actual": {
+      "30": 118,
+      "120": 219,
+      "360": 383,
+      "1440": 1193
+    },
+    "calendar_shift": {
+      "30": 76,
+      "120": 171,
+      "360": 316,
+      "1440": 1051
+    }
+  },
+  "2020-03": {
+    "pairs": 114,
+    "station_turns": 2862,
+    "same_clock_pair_times": 205,
+    "untied_triggers": 3881,
+    "untied_trigger_followups": {
+      "30": 184,
+      "120": 380,
+      "360": 730,
+      "1440": 2595
+    },
+    "calendar_comparison_triggers": 3270,
+    "calendar_actual": {
+      "30": 170,
+      "120": 333,
+      "360": 638,
+      "1440": 2298
+    },
+    "calendar_shift": {
+      "30": 89,
+      "120": 253,
+      "360": 495,
+      "1440": 1944
+    }
+  },
+  "2020-04": {
+    "pairs": 50,
+    "station_turns": 821,
+    "same_clock_pair_times": 115,
+    "untied_triggers": 1018,
+    "untied_trigger_followups": {
+      "30": 13,
+      "120": 41,
+      "360": 103,
+      "1440": 560
+    },
+    "calendar_comparison_triggers": 686,
+    "calendar_actual": {
+      "30": 11,
+      "120": 25,
+      "360": 57,
+      "1440": 342
+    },
+    "calendar_shift": {
+      "30": 5,
+      "120": 18,
+      "360": 57,
+      "1440": 336
+    }
+  },
+  "2020-05": {
+    "pairs": 58,
+    "station_turns": 1034,
+    "same_clock_pair_times": 106,
+    "untied_triggers": 1365,
+    "untied_trigger_followups": {
+      "30": 35,
+      "120": 88,
+      "360": 177,
+      "1440": 767
+    },
+    "calendar_comparison_triggers": 1029,
+    "calendar_actual": {
+      "30": 27,
+      "120": 64,
+      "360": 131,
+      "1440": 571
+    },
+    "calendar_shift": {
+      "30": 15,
+      "120": 43,
+      "360": 118,
+      "1440": 555
+    }
+  },
+  "2020-06": {
+    "pairs": 80,
+    "station_turns": 1755,
+    "same_clock_pair_times": 101,
+    "untied_triggers": 2343,
+    "untied_trigger_followups": {
+      "30": 146,
+      "120": 277,
+      "360": 409,
+      "1440": 1427
+    },
+    "calendar_comparison_triggers": 1712,
+    "calendar_actual": {
+      "30": 111,
+      "120": 205,
+      "360": 304,
+      "1440": 1044
+    },
+    "calendar_shift": {
+      "30": 69,
+      "120": 168,
+      "360": 275,
+      "1440": 950
+    }
+  },
+  "2020-07": {
+    "pairs": 69,
+    "station_turns": 1331,
+    "same_clock_pair_times": 89,
+    "untied_triggers": 1798,
+    "untied_trigger_followups": {
+      "30": 74,
+      "120": 132,
+      "360": 243,
+      "1440": 1006
+    },
+    "calendar_comparison_triggers": 1398,
+    "calendar_actual": {
+      "30": 59,
+      "120": 101,
+      "360": 191,
+      "1440": 783
+    },
+    "calendar_shift": {
+      "30": 41,
+      "120": 73,
+      "360": 144,
+      "1440": 666
+    }
+  },
+  "2020-08": {
+    "pairs": 75,
+    "station_turns": 1330,
+    "same_clock_pair_times": 89,
+    "untied_triggers": 1786,
+    "untied_trigger_followups": {
+      "30": 87,
+      "120": 165,
+      "360": 259,
+      "1440": 945
+    },
+    "calendar_comparison_triggers": 1338,
+    "calendar_actual": {
+      "30": 57,
+      "120": 124,
+      "360": 196,
+      "1440": 705
+    },
+    "calendar_shift": {
+      "30": 39,
+      "120": 86,
+      "360": 140,
+      "1440": 595
+    }
+  },
+  "2020-09": {
+    "pairs": 79,
+    "station_turns": 1651,
+    "same_clock_pair_times": 110,
+    "untied_triggers": 2302,
+    "untied_trigger_followups": {
+      "30": 87,
+      "120": 210,
+      "360": 375,
+      "1440": 1327
+    },
+    "calendar_comparison_triggers": 1831,
+    "calendar_actual": {
+      "30": 73,
+      "120": 175,
+      "360": 318,
+      "1440": 1111
+    },
+    "calendar_shift": {
+      "30": 65,
+      "120": 129,
+      "360": 261,
+      "1440": 1020
+    }
+  },
+  "2020-10": {
+    "pairs": 78,
+    "station_turns": 1557,
+    "same_clock_pair_times": 103,
+    "untied_triggers": 2142,
+    "untied_trigger_followups": {
+      "30": 110,
+      "120": 230,
+      "360": 328,
+      "1440": 1234
+    },
+    "calendar_comparison_triggers": 1567,
+    "calendar_actual": {
+      "30": 87,
+      "120": 167,
+      "360": 237,
+      "1440": 885
+    },
+    "calendar_shift": {
+      "30": 67,
+      "120": 136,
+      "360": 202,
+      "1440": 809
+    }
+  },
+  "2020-11": {
+    "pairs": 63,
+    "station_turns": 1050,
+    "same_clock_pair_times": 77,
+    "untied_triggers": 1623,
+    "untied_trigger_followups": {
+      "30": 49,
+      "120": 107,
+      "360": 205,
+      "1440": 858
+    },
+    "calendar_comparison_triggers": 1160,
+    "calendar_actual": {
+      "30": 32,
+      "120": 76,
+      "360": 136,
+      "1440": 558
+    },
+    "calendar_shift": {
+      "30": 25,
+      "120": 61,
+      "360": 126,
+      "1440": 570
+    }
+  },
+  "2020-12": {
+    "pairs": 68,
+    "station_turns": 1334,
+    "same_clock_pair_times": 75,
+    "untied_triggers": 1938,
+    "untied_trigger_followups": {
+      "30": 72,
+      "120": 141,
+      "360": 271,
+      "1440": 1069
+    },
+    "calendar_comparison_triggers": 1552,
+    "calendar_actual": {
+      "30": 59,
+      "120": 107,
+      "360": 208,
+      "1440": 861
+    },
+    "calendar_shift": {
+      "30": 36,
+      "120": 90,
+      "360": 184,
+      "1440": 787
+    }
+  },
+  "2021-01": {
+    "pairs": 69,
+    "station_turns": 1508,
+    "same_clock_pair_times": 120,
+    "untied_triggers": 2225,
+    "untied_trigger_followups": {
+      "30": 148,
+      "120": 257,
+      "360": 368,
+      "1440": 1354
+    },
+    "calendar_comparison_triggers": 1775,
+    "calendar_actual": {
+      "30": 122,
+      "120": 205,
+      "360": 297,
+      "1440": 1120
+    },
+    "calendar_shift": {
+      "30": 78,
+      "120": 156,
+      "360": 245,
+      "1440": 938
+    }
+  },
+  "2021-02": {
+    "pairs": 77,
+    "station_turns": 1815,
+    "same_clock_pair_times": 156,
+    "untied_triggers": 2744,
+    "untied_trigger_followups": {
+      "30": 197,
+      "120": 362,
+      "360": 569,
+      "1440": 1863
+    },
+    "calendar_comparison_triggers": 2057,
+    "calendar_actual": {
+      "30": 149,
+      "120": 272,
+      "360": 432,
+      "1440": 1391
+    },
+    "calendar_shift": {
+      "30": 100,
+      "120": 220,
+      "360": 369,
+      "1440": 1308
+    }
+  },
+  "2021-03": {
+    "pairs": 76,
+    "station_turns": 1828,
+    "same_clock_pair_times": 148,
+    "untied_triggers": 2786,
+    "untied_trigger_followups": {
+      "30": 154,
+      "120": 266,
+      "360": 497,
+      "1440": 1669
+    },
+    "calendar_comparison_triggers": 2183,
+    "calendar_actual": {
+      "30": 129,
+      "120": 224,
+      "360": 417,
+      "1440": 1358
+    },
+    "calendar_shift": {
+      "30": 75,
+      "120": 169,
+      "360": 357,
+      "1440": 1265
+    }
+  },
+  "2021-04": {
+    "pairs": 60,
+    "station_turns": 1153,
+    "same_clock_pair_times": 110,
+    "untied_triggers": 1958,
+    "untied_trigger_followups": {
+      "30": 45,
+      "120": 89,
+      "360": 210,
+      "1440": 1088
+    },
+    "calendar_comparison_triggers": 1466,
+    "calendar_actual": {
+      "30": 31,
+      "120": 64,
+      "360": 159,
+      "1440": 825
+    },
+    "calendar_shift": {
+      "30": 31,
+      "120": 67,
+      "360": 160,
+      "1440": 829
+    }
+  },
+  "2021-05": {
+    "pairs": 72,
+    "station_turns": 1446,
+    "same_clock_pair_times": 121,
+    "untied_triggers": 2157,
+    "untied_trigger_followups": {
+      "30": 63,
+      "120": 132,
+      "360": 267,
+      "1440": 1215
+    },
+    "calendar_comparison_triggers": 1748,
+    "calendar_actual": {
+      "30": 54,
+      "120": 112,
+      "360": 221,
+      "1440": 995
+    },
+    "calendar_shift": {
+      "30": 23,
+      "120": 69,
+      "360": 156,
+      "1440": 864
+    }
+  },
+  "2021-06": {
+    "pairs": 68,
+    "station_turns": 1548,
+    "same_clock_pair_times": 149,
+    "untied_triggers": 2156,
+    "untied_trigger_followups": {
+      "30": 64,
+      "120": 139,
+      "360": 331,
+      "1440": 1382
+    },
+    "calendar_comparison_triggers": 1499,
+    "calendar_actual": {
+      "30": 42,
+      "120": 93,
+      "360": 225,
+      "1440": 921
+    },
+    "calendar_shift": {
+      "30": 35,
+      "120": 76,
+      "360": 196,
+      "1440": 881
+    }
+  },
+  "2021-07": {
+    "pairs": 86,
+    "station_turns": 1930,
+    "same_clock_pair_times": 116,
+    "untied_triggers": 2797,
+    "untied_trigger_followups": {
+      "30": 138,
+      "120": 268,
+      "360": 459,
+      "1440": 1662
+    },
+    "calendar_comparison_triggers": 2132,
+    "calendar_actual": {
+      "30": 102,
+      "120": 194,
+      "360": 349,
+      "1440": 1272
+    },
+    "calendar_shift": {
+      "30": 68,
+      "120": 165,
+      "360": 294,
+      "1440": 1119
+    }
+  },
+  "2021-08": {
+    "pairs": 89,
+    "station_turns": 2062,
+    "same_clock_pair_times": 110,
+    "untied_triggers": 2977,
+    "untied_trigger_followups": {
+      "30": 165,
+      "120": 349,
+      "360": 535,
+      "1440": 1810
+    },
+    "calendar_comparison_triggers": 2201,
+    "calendar_actual": {
+      "30": 122,
+      "120": 254,
+      "360": 390,
+      "1440": 1319
+    },
+    "calendar_shift": {
+      "30": 99,
+      "120": 218,
+      "360": 353,
+      "1440": 1304
+    }
+  },
+  "2021-09": {
+    "pairs": 88,
+    "station_turns": 2131,
+    "same_clock_pair_times": 138,
+    "untied_triggers": 2979,
+    "untied_trigger_followups": {
+      "30": 165,
+      "120": 325,
+      "360": 472,
+      "1440": 1868
+    },
+    "calendar_comparison_triggers": 2141,
+    "calendar_actual": {
+      "30": 109,
+      "120": 233,
+      "360": 331,
+      "1440": 1271
+    },
+    "calendar_shift": {
+      "30": 65,
+      "120": 182,
+      "360": 286,
+      "1440": 1261
+    }
+  },
+  "2021-10": {
+    "pairs": 152,
+    "station_turns": 3747,
+    "same_clock_pair_times": 192,
+    "untied_triggers": 5760,
+    "untied_trigger_followups": {
+      "30": 363,
+      "120": 762,
+      "360": 1127,
+      "1440": 3375
+    },
+    "calendar_comparison_triggers": 4428,
+    "calendar_actual": {
+      "30": 277,
+      "120": 574,
+      "360": 862,
+      "1440": 2612
+    },
+    "calendar_shift": {
+      "30": 172,
+      "120": 444,
+      "360": 690,
+      "1440": 2288
+    }
+  },
+  "2021-11": {
+    "pairs": 154,
+    "station_turns": 3688,
+    "same_clock_pair_times": 168,
+    "untied_triggers": 5407,
+    "untied_trigger_followups": {
+      "30": 321,
+      "120": 647,
+      "360": 1041,
+      "1440": 3078
+    },
+    "calendar_comparison_triggers": 4033,
+    "calendar_actual": {
+      "30": 243,
+      "120": 494,
+      "360": 776,
+      "1440": 2272
+    },
+    "calendar_shift": {
+      "30": 172,
+      "120": 416,
+      "360": 711,
+      "1440": 2212
+    }
+  },
+  "2021-12": {
+    "pairs": 123,
+    "station_turns": 3056,
+    "same_clock_pair_times": 250,
+    "untied_triggers": 4499,
+    "untied_trigger_followups": {
+      "30": 238,
+      "120": 466,
+      "360": 758,
+      "1440": 2777
+    },
+    "calendar_comparison_triggers": 3624,
+    "calendar_actual": {
+      "30": 206,
+      "120": 403,
+      "360": 637,
+      "1440": 2329
+    },
+    "calendar_shift": {
+      "30": 111,
+      "120": 279,
+      "360": 487,
+      "1440": 2051
+    }
+  },
+  "2022-01": {
+    "pairs": 152,
+    "station_turns": 3834,
+    "same_clock_pair_times": 278,
+    "untied_triggers": 5423,
+    "untied_trigger_followups": {
+      "30": 277,
+      "120": 556,
+      "360": 924,
+      "1440": 3357
+    },
+    "calendar_comparison_triggers": 4244,
+    "calendar_actual": {
+      "30": 222,
+      "120": 457,
+      "360": 743,
+      "1440": 2695
+    },
+    "calendar_shift": {
+      "30": 161,
+      "120": 364,
+      "360": 642,
+      "1440": 2435
+    }
+  },
+  "2022-02": {
+    "pairs": 175,
+    "station_turns": 4042,
+    "same_clock_pair_times": 240,
+    "untied_triggers": 5953,
+    "untied_trigger_followups": {
+      "30": 323,
+      "120": 691,
+      "360": 1053,
+      "1440": 3320
+    },
+    "calendar_comparison_triggers": 4304,
+    "calendar_actual": {
+      "30": 239,
+      "120": 502,
+      "360": 754,
+      "1440": 2362
+    },
+    "calendar_shift": {
+      "30": 181,
+      "120": 451,
+      "360": 707,
+      "1440": 2346
+    }
+  },
+  "2022-03": {
+    "pairs": 304,
+    "station_turns": 9011,
+    "same_clock_pair_times": 472,
+    "untied_triggers": 14056,
+    "untied_trigger_followups": {
+      "30": 668,
+      "120": 1775,
+      "360": 3006,
+      "1440": 9255
+    },
+    "calendar_comparison_triggers": 11111,
+    "calendar_actual": {
+      "30": 532,
+      "120": 1447,
+      "360": 2433,
+      "1440": 7439
+    },
+    "calendar_shift": {
+      "30": 391,
+      "120": 1208,
+      "360": 2123,
+      "1440": 6968
+    }
+  },
+  "2022-04": {
+    "pairs": 171,
+    "station_turns": 4577,
+    "same_clock_pair_times": 353,
+    "untied_triggers": 6444,
+    "untied_trigger_followups": {
+      "30": 396,
+      "120": 798,
+      "360": 1316,
+      "1440": 4216
+    },
+    "calendar_comparison_triggers": 5085,
+    "calendar_actual": {
+      "30": 324,
+      "120": 659,
+      "360": 1052,
+      "1440": 3388
+    },
+    "calendar_shift": {
+      "30": 187,
+      "120": 451,
+      "360": 813,
+      "1440": 3027
+    }
+  },
+  "2022-05": {
+    "pairs": 221,
+    "station_turns": 6341,
+    "same_clock_pair_times": 414,
+    "untied_triggers": 8079,
+    "untied_trigger_followups": {
+      "30": 427,
+      "120": 985,
+      "360": 1731,
+      "1440": 5440
+    },
+    "calendar_comparison_triggers": 6288,
+    "calendar_actual": {
+      "30": 336,
+      "120": 790,
+      "360": 1370,
+      "1440": 4321
+    },
+    "calendar_shift": {
+      "30": 259,
+      "120": 681,
+      "360": 1260,
+      "1440": 4126
+    }
+  },
+  "2022-06": {
+    "pairs": 201,
+    "station_turns": 5761,
+    "same_clock_pair_times": 383,
+    "untied_triggers": 7232,
+    "untied_trigger_followups": {
+      "30": 439,
+      "120": 885,
+      "360": 1562,
+      "1440": 5032
+    },
+    "calendar_comparison_triggers": 5707,
+    "calendar_actual": {
+      "30": 359,
+      "120": 725,
+      "360": 1268,
+      "1440": 4038
+    },
+    "calendar_shift": {
+      "30": 281,
+      "120": 598,
+      "360": 1112,
+      "1440": 3832
+    }
+  },
+  "2022-07": {
+    "pairs": 210,
+    "station_turns": 5624,
+    "same_clock_pair_times": 293,
+    "untied_triggers": 7365,
+    "untied_trigger_followups": {
+      "30": 435,
+      "120": 872,
+      "360": 1577,
+      "1440": 4616
+    },
+    "calendar_comparison_triggers": 5817,
+    "calendar_actual": {
+      "30": 346,
+      "120": 715,
+      "360": 1288,
+      "1440": 3733
+    },
+    "calendar_shift": {
+      "30": 242,
+      "120": 584,
+      "360": 1087,
+      "1440": 3371
+    }
+  },
+  "2022-08": {
+    "pairs": 187,
+    "station_turns": 5347,
+    "same_clock_pair_times": 330,
+    "untied_triggers": 6843,
+    "untied_trigger_followups": {
+      "30": 394,
+      "120": 897,
+      "360": 1519,
+      "1440": 4643
+    },
+    "calendar_comparison_triggers": 5282,
+    "calendar_actual": {
+      "30": 323,
+      "120": 714,
+      "360": 1201,
+      "1440": 3651
+    },
+    "calendar_shift": {
+      "30": 247,
+      "120": 596,
+      "360": 1090,
+      "1440": 3414
+    }
+  },
+  "2022-09": {
+    "pairs": 167,
+    "station_turns": 4608,
+    "same_clock_pair_times": 336,
+    "untied_triggers": 6075,
+    "untied_trigger_followups": {
+      "30": 317,
+      "120": 802,
+      "360": 1246,
+      "1440": 4033
+    },
+    "calendar_comparison_triggers": 4874,
+    "calendar_actual": {
+      "30": 265,
+      "120": 679,
+      "360": 1046,
+      "1440": 3343
+    },
+    "calendar_shift": {
+      "30": 186,
+      "120": 523,
+      "360": 871,
+      "1440": 3070
+    }
+  },
+  "2022-10": {
+    "pairs": 148,
+    "station_turns": 3550,
+    "same_clock_pair_times": 326,
+    "untied_triggers": 4975,
+    "untied_trigger_followups": {
+      "30": 264,
+      "120": 569,
+      "360": 1056,
+      "1440": 3002
+    },
+    "calendar_comparison_triggers": 3907,
+    "calendar_actual": {
+      "30": 210,
+      "120": 463,
+      "360": 855,
+      "1440": 2365
+    },
+    "calendar_shift": {
+      "30": 119,
+      "120": 355,
+      "360": 720,
+      "1440": 2226
+    }
+  },
+  "2022-11": {
+    "pairs": 151,
+    "station_turns": 3780,
+    "same_clock_pair_times": 306,
+    "untied_triggers": 5143,
+    "untied_trigger_followups": {
+      "30": 256,
+      "120": 547,
+      "360": 981,
+      "1440": 3208
+    },
+    "calendar_comparison_triggers": 3891,
+    "calendar_actual": {
+      "30": 197,
+      "120": 433,
+      "360": 779,
+      "1440": 2430
+    },
+    "calendar_shift": {
+      "30": 132,
+      "120": 363,
+      "360": 666,
+      "1440": 2311
+    }
+  },
+  "2022-12": {
+    "pairs": 165,
+    "station_turns": 4367,
+    "same_clock_pair_times": 330,
+    "untied_triggers": 5900,
+    "untied_trigger_followups": {
+      "30": 361,
+      "120": 746,
+      "360": 1174,
+      "1440": 3875
+    },
+    "calendar_comparison_triggers": 4644,
+    "calendar_actual": {
+      "30": 287,
+      "120": 593,
+      "360": 933,
+      "1440": 3095
+    },
+    "calendar_shift": {
+      "30": 226,
+      "120": 517,
+      "360": 834,
+      "1440": 2890
+    }
+  },
+  "2023-01": {
+    "pairs": 181,
+    "station_turns": 4532,
+    "same_clock_pair_times": 371,
+    "untied_triggers": 5839,
+    "untied_trigger_followups": {
+      "30": 331,
+      "120": 707,
+      "360": 1146,
+      "1440": 3603
+    },
+    "calendar_comparison_triggers": 4555,
+    "calendar_actual": {
+      "30": 261,
+      "120": 569,
+      "360": 921,
+      "1440": 2871
+    },
+    "calendar_shift": {
+      "30": 148,
+      "120": 417,
+      "360": 731,
+      "1440": 2455
+    }
+  },
+  "2023-02": {
+    "pairs": 135,
+    "station_turns": 3068,
+    "same_clock_pair_times": 275,
+    "untied_triggers": 3799,
+    "untied_trigger_followups": {
+      "30": 185,
+      "120": 418,
+      "360": 687,
+      "1440": 2424
+    },
+    "calendar_comparison_triggers": 2938,
+    "calendar_actual": {
+      "30": 152,
+      "120": 342,
+      "360": 553,
+      "1440": 1916
+    },
+    "calendar_shift": {
+      "30": 112,
+      "120": 301,
+      "360": 473,
+      "1440": 1667
+    }
+  },
+  "2023-03": {
+    "pairs": 131,
+    "station_turns": 2702,
+    "same_clock_pair_times": 235,
+    "untied_triggers": 3501,
+    "untied_trigger_followups": {
+      "30": 189,
+      "120": 425,
+      "360": 671,
+      "1440": 1960
+    },
+    "calendar_comparison_triggers": 2797,
+    "calendar_actual": {
+      "30": 157,
+      "120": 353,
+      "360": 569,
+      "1440": 1620
+    },
+    "calendar_shift": {
+      "30": 102,
+      "120": 266,
+      "360": 434,
+      "1440": 1317
+    }
+  },
+  "2023-04": {
+    "pairs": 116,
+    "station_turns": 2426,
+    "same_clock_pair_times": 206,
+    "untied_triggers": 3145,
+    "untied_trigger_followups": {
+      "30": 225,
+      "120": 436,
+      "360": 681,
+      "1440": 1964
+    },
+    "calendar_comparison_triggers": 2181,
+    "calendar_actual": {
+      "30": 154,
+      "120": 290,
+      "360": 454,
+      "1440": 1275
+    },
+    "calendar_shift": {
+      "30": 113,
+      "120": 255,
+      "360": 393,
+      "1440": 1223
+    }
+  },
+  "2023-05": {
+    "pairs": 113,
+    "station_turns": 1991,
+    "same_clock_pair_times": 294,
+    "untied_triggers": 2537,
+    "untied_trigger_followups": {
+      "30": 175,
+      "120": 333,
+      "360": 515,
+      "1440": 1466
+    },
+    "calendar_comparison_triggers": 1977,
+    "calendar_actual": {
+      "30": 132,
+      "120": 266,
+      "360": 401,
+      "1440": 1177
+    },
+    "calendar_shift": {
+      "30": 74,
+      "120": 163,
+      "360": 295,
+      "1440": 941
+    }
+  },
+  "2023-06": {
+    "pairs": 123,
+    "station_turns": 2626,
+    "same_clock_pair_times": 291,
+    "untied_triggers": 3323,
+    "untied_trigger_followups": {
+      "30": 149,
+      "120": 362,
+      "360": 628,
+      "1440": 2030
+    },
+    "calendar_comparison_triggers": 2467,
+    "calendar_actual": {
+      "30": 116,
+      "120": 278,
+      "360": 470,
+      "1440": 1517
+    },
+    "calendar_shift": {
+      "30": 88,
+      "120": 257,
+      "360": 423,
+      "1440": 1491
+    }
+  },
+  "2023-07": {
+    "pairs": 209,
+    "station_turns": 4886,
+    "same_clock_pair_times": 338,
+    "untied_triggers": 6346,
+    "untied_trigger_followups": {
+      "30": 416,
+      "120": 871,
+      "360": 1339,
+      "1440": 3667
+    },
+    "calendar_comparison_triggers": 4254,
+    "calendar_actual": {
+      "30": 264,
+      "120": 563,
+      "360": 851,
+      "1440": 2197
+    },
+    "calendar_shift": {
+      "30": 209,
+      "120": 487,
+      "360": 754,
+      "1440": 2247
+    }
+  },
+  "2023-08": {
+    "pairs": 173,
+    "station_turns": 4022,
+    "same_clock_pair_times": 297,
+    "untied_triggers": 5438,
+    "untied_trigger_followups": {
+      "30": 353,
+      "120": 681,
+      "360": 1099,
+      "1440": 2993
+    },
+    "calendar_comparison_triggers": 4259,
+    "calendar_actual": {
+      "30": 267,
+      "120": 539,
+      "360": 870,
+      "1440": 2359
+    },
+    "calendar_shift": {
+      "30": 179,
+      "120": 408,
+      "360": 696,
+      "1440": 2101
+    }
+  },
+  "2023-09": {
+    "pairs": 143,
+    "station_turns": 2922,
+    "same_clock_pair_times": 258,
+    "untied_triggers": 3914,
+    "untied_trigger_followups": {
+      "30": 198,
+      "120": 448,
+      "360": 759,
+      "1440": 2160
+    },
+    "calendar_comparison_triggers": 3033,
+    "calendar_actual": {
+      "30": 153,
+      "120": 342,
+      "360": 595,
+      "1440": 1731
+    },
+    "calendar_shift": {
+      "30": 140,
+      "120": 301,
+      "360": 516,
+      "1440": 1529
+    }
+  },
+  "2023-10": {
+    "pairs": 215,
+    "station_turns": 5286,
+    "same_clock_pair_times": 340,
+    "untied_triggers": 7212,
+    "untied_trigger_followups": {
+      "30": 430,
+      "120": 885,
+      "360": 1380,
+      "1440": 4446
+    },
+    "calendar_comparison_triggers": 5425,
+    "calendar_actual": {
+      "30": 338,
+      "120": 685,
+      "360": 1049,
+      "1440": 3360
+    },
+    "calendar_shift": {
+      "30": 259,
+      "120": 546,
+      "360": 904,
+      "1440": 3197
+    }
+  },
+  "2023-11": {
+    "pairs": 122,
+    "station_turns": 2377,
+    "same_clock_pair_times": 244,
+    "untied_triggers": 3282,
+    "untied_trigger_followups": {
+      "30": 240,
+      "120": 460,
+      "360": 651,
+      "1440": 1781
+    },
+    "calendar_comparison_triggers": 2439,
+    "calendar_actual": {
+      "30": 178,
+      "120": 330,
+      "360": 473,
+      "1440": 1320
+    },
+    "calendar_shift": {
+      "30": 127,
+      "120": 253,
+      "360": 388,
+      "1440": 1246
+    }
+  },
+  "2023-12": {
+    "pairs": 143,
+    "station_turns": 3018,
+    "same_clock_pair_times": 271,
+    "untied_triggers": 4314,
+    "untied_trigger_followups": {
+      "30": 233,
+      "120": 532,
+      "360": 821,
+      "1440": 2479
+    },
+    "calendar_comparison_triggers": 3514,
+    "calendar_actual": {
+      "30": 203,
+      "120": 446,
+      "360": 691,
+      "1440": 2072
+    },
+    "calendar_shift": {
+      "30": 141,
+      "120": 339,
+      "360": 557,
+      "1440": 1755
+    }
+  },
+  "2024-01": {
+    "pairs": 113,
+    "station_turns": 2178,
+    "same_clock_pair_times": 245,
+    "untied_triggers": 2832,
+    "untied_trigger_followups": {
+      "30": 208,
+      "120": 405,
+      "360": 636,
+      "1440": 1601
+    },
+    "calendar_comparison_triggers": 1906,
+    "calendar_actual": {
+      "30": 147,
+      "120": 279,
+      "360": 408,
+      "1440": 977
+    },
+    "calendar_shift": {
+      "30": 80,
+      "120": 220,
+      "360": 341,
+      "1440": 1001
+    }
+  },
+  "2024-02": {
+    "pairs": 90,
+    "station_turns": 1610,
+    "same_clock_pair_times": 241,
+    "untied_triggers": 2102,
+    "untied_trigger_followups": {
+      "30": 139,
+      "120": 263,
+      "360": 399,
+      "1440": 1217
+    },
+    "calendar_comparison_triggers": 1547,
+    "calendar_actual": {
+      "30": 105,
+      "120": 206,
+      "360": 314,
+      "1440": 909
+    },
+    "calendar_shift": {
+      "30": 85,
+      "120": 164,
+      "360": 261,
+      "1440": 840
+    }
+  },
+  "2024-03": {
+    "pairs": 116,
+    "station_turns": 2502,
+    "same_clock_pair_times": 290,
+    "untied_triggers": 3421,
+    "untied_trigger_followups": {
+      "30": 219,
+      "120": 434,
+      "360": 640,
+      "1440": 2104
+    },
+    "calendar_comparison_triggers": 2602,
+    "calendar_actual": {
+      "30": 168,
+      "120": 325,
+      "360": 483,
+      "1440": 1600
+    },
+    "calendar_shift": {
+      "30": 122,
+      "120": 293,
+      "360": 437,
+      "1440": 1517
+    }
+  },
+  "2024-04": {
+    "pairs": 122,
+    "station_turns": 2584,
+    "same_clock_pair_times": 322,
+    "untied_triggers": 3391,
+    "untied_trigger_followups": {
+      "30": 248,
+      "120": 486,
+      "360": 652,
+      "1440": 2060
+    },
+    "calendar_comparison_triggers": 2548,
+    "calendar_actual": {
+      "30": 188,
+      "120": 374,
+      "360": 509,
+      "1440": 1555
+    },
+    "calendar_shift": {
+      "30": 143,
+      "120": 321,
+      "360": 450,
+      "1440": 1454
+    }
+  },
+  "2024-05": {
+    "pairs": 118,
+    "station_turns": 2306,
+    "same_clock_pair_times": 314,
+    "untied_triggers": 3096,
+    "untied_trigger_followups": {
+      "30": 158,
+      "120": 338,
+      "360": 518,
+      "1440": 1838
+    },
+    "calendar_comparison_triggers": 2395,
+    "calendar_actual": {
+      "30": 129,
+      "120": 268,
+      "360": 423,
+      "1440": 1482
+    },
+    "calendar_shift": {
+      "30": 80,
+      "120": 200,
+      "360": 320,
+      "1440": 1241
+    }
+  },
+  "2024-06": {
+    "pairs": 121,
+    "station_turns": 2424,
+    "same_clock_pair_times": 331,
+    "untied_triggers": 3105,
+    "untied_trigger_followups": {
+      "30": 147,
+      "120": 297,
+      "360": 497,
+      "1440": 1844
+    },
+    "calendar_comparison_triggers": 2490,
+    "calendar_actual": {
+      "30": 114,
+      "120": 242,
+      "360": 405,
+      "1440": 1535
+    },
+    "calendar_shift": {
+      "30": 102,
+      "120": 199,
+      "360": 351,
+      "1440": 1343
+    }
+  },
+  "2024-07": {
+    "pairs": 143,
+    "station_turns": 3152,
+    "same_clock_pair_times": 325,
+    "untied_triggers": 3930,
+    "untied_trigger_followups": {
+      "30": 189,
+      "120": 386,
+      "360": 662,
+      "1440": 2316
+    },
+    "calendar_comparison_triggers": 2972,
+    "calendar_actual": {
+      "30": 144,
+      "120": 290,
+      "360": 505,
+      "1440": 1788
+    },
+    "calendar_shift": {
+      "30": 111,
+      "120": 244,
+      "360": 435,
+      "1440": 1650
+    }
+  },
+  "2024-08": {
+    "pairs": 154,
+    "station_turns": 3402,
+    "same_clock_pair_times": 334,
+    "untied_triggers": 4223,
+    "untied_trigger_followups": {
+      "30": 266,
+      "120": 517,
+      "360": 826,
+      "1440": 2556
+    },
+    "calendar_comparison_triggers": 3196,
+    "calendar_actual": {
+      "30": 196,
+      "120": 367,
+      "360": 606,
+      "1440": 1937
+    },
+    "calendar_shift": {
+      "30": 143,
+      "120": 295,
+      "360": 488,
+      "1440": 1705
+    }
+  },
+  "2024-09": {
+    "pairs": 129,
+    "station_turns": 2837,
+    "same_clock_pair_times": 323,
+    "untied_triggers": 3497,
+    "untied_trigger_followups": {
+      "30": 165,
+      "120": 342,
+      "360": 555,
+      "1440": 2224
+    },
+    "calendar_comparison_triggers": 2605,
+    "calendar_actual": {
+      "30": 126,
+      "120": 259,
+      "360": 417,
+      "1440": 1677
+    },
+    "calendar_shift": {
+      "30": 89,
+      "120": 210,
+      "360": 351,
+      "1440": 1573
+    }
+  },
+  "2024-10": {
+    "pairs": 159,
+    "station_turns": 3987,
+    "same_clock_pair_times": 515,
+    "untied_triggers": 5123,
+    "untied_trigger_followups": {
+      "30": 276,
+      "120": 600,
+      "360": 954,
+      "1440": 3318
+    },
+    "calendar_comparison_triggers": 3880,
+    "calendar_actual": {
+      "30": 214,
+      "120": 456,
+      "360": 729,
+      "1440": 2514
+    },
+    "calendar_shift": {
+      "30": 145,
+      "120": 369,
+      "360": 651,
+      "1440": 2435
+    }
+  },
+  "2024-11": {
+    "pairs": 121,
+    "station_turns": 2795,
+    "same_clock_pair_times": 341,
+    "untied_triggers": 3698,
+    "untied_trigger_followups": {
+      "30": 292,
+      "120": 507,
+      "360": 798,
+      "1440": 2484
+    },
+    "calendar_comparison_triggers": 2703,
+    "calendar_actual": {
+      "30": 209,
+      "120": 364,
+      "360": 576,
+      "1440": 1815
+    },
+    "calendar_shift": {
+      "30": 164,
+      "120": 304,
+      "360": 486,
+      "1440": 1750
+    }
+  },
+  "2024-12": {
+    "pairs": 123,
+    "station_turns": 2797,
+    "same_clock_pair_times": 278,
+    "untied_triggers": 3843,
+    "untied_trigger_followups": {
+      "30": 371,
+      "120": 588,
+      "360": 831,
+      "1440": 2433
+    },
+    "calendar_comparison_triggers": 3036,
+    "calendar_actual": {
+      "30": 295,
+      "120": 467,
+      "360": 672,
+      "1440": 1988
+    },
+    "calendar_shift": {
+      "30": 227,
+      "120": 381,
+      "360": 563,
+      "1440": 1814
+    }
+  },
+  "2025-01": {
+    "pairs": 142,
+    "station_turns": 3788,
+    "same_clock_pair_times": 400,
+    "untied_triggers": 5349,
+    "untied_trigger_followups": {
+      "30": 528,
+      "120": 877,
+      "360": 1265,
+      "1440": 3610
+    },
+    "calendar_comparison_triggers": 3945,
+    "calendar_actual": {
+      "30": 389,
+      "120": 634,
+      "360": 924,
+      "1440": 2633
+    },
+    "calendar_shift": {
+      "30": 332,
+      "120": 590,
+      "360": 853,
+      "1440": 2615
+    }
+  },
+  "2025-02": {
+    "pairs": 133,
+    "station_turns": 3167,
+    "same_clock_pair_times": 328,
+    "untied_triggers": 4512,
+    "untied_trigger_followups": {
+      "30": 478,
+      "120": 820,
+      "360": 1128,
+      "1440": 3043
+    },
+    "calendar_comparison_triggers": 3205,
+    "calendar_actual": {
+      "30": 336,
+      "120": 588,
+      "360": 814,
+      "1440": 2139
+    },
+    "calendar_shift": {
+      "30": 286,
+      "120": 542,
+      "360": 732,
+      "1440": 2102
+    }
+  },
+  "2025-03": {
+    "pairs": 150,
+    "station_turns": 3818,
+    "same_clock_pair_times": 438,
+    "untied_triggers": 5487,
+    "untied_trigger_followups": {
+      "30": 475,
+      "120": 845,
+      "360": 1269,
+      "1440": 3630
+    },
+    "calendar_comparison_triggers": 4161,
+    "calendar_actual": {
+      "30": 366,
+      "120": 643,
+      "360": 945,
+      "1440": 2702
+    },
+    "calendar_shift": {
+      "30": 298,
+      "120": 559,
+      "360": 854,
+      "1440": 2607
+    }
+  },
+  "2025-04": {
+    "pairs": 164,
+    "station_turns": 4256,
+    "same_clock_pair_times": 363,
+    "untied_triggers": 6321,
+    "untied_trigger_followups": {
+      "30": 581,
+      "120": 1045,
+      "360": 1486,
+      "1440": 4146
+    },
+    "calendar_comparison_triggers": 4897,
+    "calendar_actual": {
+      "30": 455,
+      "120": 823,
+      "360": 1164,
+      "1440": 3271
+    },
+    "calendar_shift": {
+      "30": 341,
+      "120": 640,
+      "360": 903,
+      "1440": 2992
+    }
+  },
+  "2025-05": {
+    "pairs": 110,
+    "station_turns": 2579,
+    "same_clock_pair_times": 322,
+    "untied_triggers": 3954,
+    "untied_trigger_followups": {
+      "30": 379,
+      "120": 665,
+      "360": 888,
+      "1440": 2529
+    },
+    "calendar_comparison_triggers": 3188,
+    "calendar_actual": {
+      "30": 294,
+      "120": 536,
+      "360": 732,
+      "1440": 2102
+    },
+    "calendar_shift": {
+      "30": 249,
+      "120": 478,
+      "360": 620,
+      "1440": 1909
+    }
+  },
+  "2025-06": {
+    "pairs": 138,
+    "station_turns": 3328,
+    "same_clock_pair_times": 346,
+    "untied_triggers": 4922,
+    "untied_trigger_followups": {
+      "30": 514,
+      "120": 840,
+      "360": 1164,
+      "1440": 3328
+    },
+    "calendar_comparison_triggers": 3551,
+    "calendar_actual": {
+      "30": 362,
+      "120": 595,
+      "360": 834,
+      "1440": 2371
+    },
+    "calendar_shift": {
+      "30": 294,
+      "120": 571,
+      "360": 821,
+      "1440": 2415
+    }
+  },
+  "2025-07": {
+    "pairs": 153,
+    "station_turns": 4074,
+    "same_clock_pair_times": 420,
+    "untied_triggers": 5902,
+    "untied_trigger_followups": {
+      "30": 498,
+      "120": 888,
+      "360": 1347,
+      "1440": 3972
+    },
+    "calendar_comparison_triggers": 4573,
+    "calendar_actual": {
+      "30": 398,
+      "120": 704,
+      "360": 1070,
+      "1440": 3115
+    },
+    "calendar_shift": {
+      "30": 310,
+      "120": 586,
+      "360": 892,
+      "1440": 2930
+    }
+  },
+  "2025-08": {
+    "pairs": 128,
+    "station_turns": 3216,
+    "same_clock_pair_times": 367,
+    "untied_triggers": 4814,
+    "untied_trigger_followups": {
+      "30": 483,
+      "120": 809,
+      "360": 1093,
+      "1440": 3121
+    },
+    "calendar_comparison_triggers": 3690,
+    "calendar_actual": {
+      "30": 364,
+      "120": 621,
+      "360": 845,
+      "1440": 2429
+    },
+    "calendar_shift": {
+      "30": 297,
+      "120": 520,
+      "360": 721,
+      "1440": 2293
+    }
+  },
+  "2025-09": {
+    "pairs": 141,
+    "station_turns": 3639,
+    "same_clock_pair_times": 347,
+    "untied_triggers": 5351,
+    "untied_trigger_followups": {
+      "30": 575,
+      "120": 949,
+      "360": 1378,
+      "1440": 3563
+    },
+    "calendar_comparison_triggers": 4024,
+    "calendar_actual": {
+      "30": 448,
+      "120": 731,
+      "360": 1060,
+      "1440": 2672
+    },
+    "calendar_shift": {
+      "30": 338,
+      "120": 616,
+      "360": 897,
+      "1440": 2569
+    }
+  },
+  "2025-10": {
+    "pairs": 167,
+    "station_turns": 4752,
+    "same_clock_pair_times": 424,
+    "untied_triggers": 6623,
+    "untied_trigger_followups": {
+      "30": 617,
+      "120": 1145,
+      "360": 1641,
+      "1440": 4474
+    },
+    "calendar_comparison_triggers": 5007,
+    "calendar_actual": {
+      "30": 473,
+      "120": 856,
+      "360": 1218,
+      "1440": 3350
+    },
+    "calendar_shift": {
+      "30": 359,
+      "120": 728,
+      "360": 1058,
+      "1440": 3232
+    }
+  },
+  "2025-11": {
+    "pairs": 131,
+    "station_turns": 3398,
+    "same_clock_pair_times": 407,
+    "untied_triggers": 4708,
+    "untied_trigger_followups": {
+      "30": 506,
+      "120": 827,
+      "360": 1251,
+      "1440": 3276
+    },
+    "calendar_comparison_triggers": 3428,
+    "calendar_actual": {
+      "30": 358,
+      "120": 589,
+      "360": 898,
+      "1440": 2319
+    },
+    "calendar_shift": {
+      "30": 302,
+      "120": 555,
+      "360": 837,
+      "1440": 2268
+    }
+  },
+  "2025-12": {
+    "pairs": 180,
+    "station_turns": 4875,
+    "same_clock_pair_times": 457,
+    "untied_triggers": 6771,
+    "untied_trigger_followups": {
+      "30": 673,
+      "120": 1214,
+      "360": 1758,
+      "1440": 4474
+    },
+    "calendar_comparison_triggers": 5515,
+    "calendar_actual": {
+      "30": 560,
+      "120": 1016,
+      "360": 1473,
+      "1440": 3766
+    },
+    "calendar_shift": {
+      "30": 362,
+      "120": 798,
+      "360": 1212,
+      "1440": 3405
+    }
+  },
+  "2026-01": {
+    "pairs": 130,
+    "station_turns": 3374,
+    "same_clock_pair_times": 335,
+    "untied_triggers": 4538,
+    "untied_trigger_followups": {
+      "30": 378,
+      "120": 646,
+      "360": 971,
+      "1440": 3095
+    },
+    "calendar_comparison_triggers": 3491,
+    "calendar_actual": {
+      "30": 299,
+      "120": 510,
+      "360": 764,
+      "1440": 2402
+    },
+    "calendar_shift": {
+      "30": 204,
+      "120": 425,
+      "360": 667,
+      "1440": 2349
+    }
+  },
+  "2026-02": {
+    "pairs": 134,
+    "station_turns": 3010,
+    "same_clock_pair_times": 297,
+    "untied_triggers": 4057,
+    "untied_trigger_followups": {
+      "30": 330,
+      "120": 573,
+      "360": 880,
+      "1440": 2653
+    },
+    "calendar_comparison_triggers": 2949,
+    "calendar_actual": {
+      "30": 238,
+      "120": 411,
+      "360": 626,
+      "1440": 1887
+    },
+    "calendar_shift": {
+      "30": 191,
+      "120": 375,
+      "360": 581,
+      "1440": 1916
+    }
+  },
+  "2026-03": {
+    "pairs": 254,
+    "station_turns": 6899,
+    "same_clock_pair_times": 356,
+    "untied_triggers": 9675,
+    "untied_trigger_followups": {
+      "30": 922,
+      "120": 1765,
+      "360": 2609,
+      "1440": 6316
+    },
+    "calendar_comparison_triggers": 7673,
+    "calendar_actual": {
+      "30": 745,
+      "120": 1457,
+      "360": 2156,
+      "1440": 5191
+    },
+    "calendar_shift": {
+      "30": 444,
+      "120": 1040,
+      "360": 1712,
+      "1440": 4424
+    }
+  },
+  "2026-04": {
+    "pairs": 185,
+    "station_turns": 4464,
+    "same_clock_pair_times": 293,
+    "untied_triggers": 6006,
+    "untied_trigger_followups": {
+      "30": 514,
+      "120": 956,
+      "360": 1384,
+      "1440": 3747
+    },
+    "calendar_comparison_triggers": 4485,
+    "calendar_actual": {
+      "30": 394,
+      "120": 712,
+      "360": 1048,
+      "1440": 2745
+    },
+    "calendar_shift": {
+      "30": 271,
+      "120": 595,
+      "360": 934,
+      "1440": 2797
+    }
+  },
+  "2026-05": {
+    "pairs": 141,
+    "station_turns": 3497,
+    "same_clock_pair_times": 461,
+    "untied_triggers": 4784,
+    "untied_trigger_followups": {
+      "30": 452,
+      "120": 802,
+      "360": 1155,
+      "1440": 3061
+    },
+    "calendar_comparison_triggers": 3578,
+    "calendar_actual": {
+      "30": 345,
+      "120": 598,
+      "360": 864,
+      "1440": 2191
+    },
+    "calendar_shift": {
+      "30": 220,
+      "120": 497,
+      "360": 740,
+      "1440": 2213
+    }
+  },
+  "2026-06": {
+    "pairs": 183,
+    "station_turns": 4947,
+    "same_clock_pair_times": 577,
+    "untied_triggers": 6593,
+    "untied_trigger_followups": {
+      "30": 530,
+      "120": 991,
+      "360": 1467,
+      "1440": 4497
+    },
+    "calendar_comparison_triggers": 5207,
+    "calendar_actual": {
+      "30": 431,
+      "120": 821,
+      "360": 1220,
+      "1440": 3640
+    },
+    "calendar_shift": {
+      "30": 287,
+      "120": 671,
+      "360": 1029,
+      "1440": 3411
+    }
+  },
+  "2026-07": {
+    "pairs": 252,
+    "station_turns": 7002,
+    "same_clock_pair_times": 514,
+    "untied_triggers": 9148,
+    "untied_trigger_followups": {
+      "30": 722,
+      "120": 1468,
+      "360": 2120,
+      "1440": 5921
+    },
+    "calendar_comparison_triggers": 7244,
+    "calendar_actual": {
+      "30": 567,
+      "120": 1173,
+      "360": 1700,
+      "1440": 4825
+    },
+    "calendar_shift": {
+      "30": 348,
+      "120": 935,
+      "360": 1411,
+      "1440": 4408
+    }
+  },
+  "2026-08": {
+    "pairs": 188,
+    "station_turns": 4432,
+    "same_clock_pair_times": 362,
+    "untied_triggers": 5864,
+    "untied_trigger_followups": {
+      "30": 498,
+      "120": 899,
+      "360": 1289,
+      "1440": 3678
+    },
+    "calendar_comparison_triggers": 4528,
+    "calendar_actual": {
+      "30": 389,
+      "120": 706,
+      "360": 1017,
+      "1440": 2876
+    },
+    "calendar_shift": {
+      "30": 244,
+      "120": 556,
+      "360": 808,
+      "1440": 2627
+    }
+  },
+  "2026-09": {
+    "pairs": 171,
+    "station_turns": 3035,
+    "same_clock_pair_times": 225,
+    "untied_triggers": 4246,
+    "untied_trigger_followups": {
+      "30": 452,
+      "120": 746,
+      "360": 1090,
+      "1440": 2061
+    },
+    "calendar_comparison_triggers": 3488,
+    "calendar_actual": {
+      "30": 379,
+      "120": 617,
+      "360": 909,
+      "1440": 1762
+    },
+    "calendar_shift": {
+      "30": 154,
+      "120": 375,
+      "360": 669,
+      "1440": 1411
+    }
+  },
+  "2026-10": {
+    "pairs": 113,
+    "station_turns": 1515,
+    "same_clock_pair_times": 191,
+    "untied_triggers": 2123,
+    "untied_trigger_followups": {
+      "30": 170,
+      "120": 297,
+      "360": 449,
+      "1440": 810
+    },
+    "calendar_comparison_triggers": 1615,
+    "calendar_actual": {
+      "30": 130,
+      "120": 218,
+      "360": 336,
+      "1440": 611
+    },
+    "calendar_shift": {
+      "30": 76,
+      "120": 180,
+      "360": 283,
+      "1440": 570
+    }
+  },
+  "2026-11": {
+    "pairs": 162,
+    "station_turns": 3549,
+    "same_clock_pair_times": 279,
+    "untied_triggers": 4739,
+    "untied_trigger_followups": {
+      "30": 357,
+      "120": 661,
+      "360": 1030,
+      "1440": 2787
+    },
+    "calendar_comparison_triggers": 3423,
+    "calendar_actual": {
+      "30": 244,
+      "120": 464,
+      "360": 738,
+      "1440": 1901
+    },
+    "calendar_shift": {
+      "30": 123,
+      "120": 312,
+      "360": 601,
+      "1440": 1920
+    }
+  },
+  "2026-12": {
+    "pairs": 0
+  }
+}

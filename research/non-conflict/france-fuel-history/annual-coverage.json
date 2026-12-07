@@ -1,0 +1,663 @@
+{
+  "sources": [
+    {
+      "archive_year": 2007,
+      "file": "france-fuel-2007.zip",
+      "bytes": 9348185,
+      "sha256": "544d0df24ab4673dd4a4f7716b6514fb88c803a015492d27a5b377c3eb8805df",
+      "url": "https://donnees.roulez-eco.fr/opendata/annee/2007",
+      "xml": "PrixCarburants_annuel_2007.xml",
+      "postings": 866993,
+      "stations": 7904,
+      "availability": 15761,
+      "metadata": 15808,
+      "first_clock_year": 2007,
+      "last_clock_year": 2007,
+      "invalid_or_missing_clocks": 548,
+      "unresolved_units_or_values": 623,
+      "unresolved_station_or_grade": 548
+    },
+    {
+      "archive_year": 2008,
+      "file": "france-fuel-2008.zip",
+      "bytes": 14935129,
+      "sha256": "95b9733ed755d2830f80fd52d116292d383c0bf5bb1fec1cca9c2f2a4672d1c3",
+      "url": "https://donnees.roulez-eco.fr/opendata/annee/2008",
+      "xml": "PrixCarburants_annuel_2008.xml",
+      "postings": 1422159,
+      "stations": 8394,
+      "availability": 16727,
+      "metadata": 16788,
+      "first_clock_year": 2008,
+      "last_clock_year": 2008,
+      "invalid_or_missing_clocks": 605,
+      "unresolved_units_or_values": 611,
+      "unresolved_station_or_grade": 605
+    },
+    {
+      "archive_year": 2009,
+      "file": "france-fuel-2009.zip",
+      "bytes": 14419483,
+      "sha256": "708165e08138be295a85b6227c0d67c4080f0af070efabd869706bad5b90f0f9",
+      "url": "https://donnees.roulez-eco.fr/opendata/annee/2009",
+      "xml": "PrixCarburants_annuel_2009.xml",
+      "postings": 1398296,
+      "stations": 9387,
+      "availability": 19519,
+      "metadata": 18774,
+      "first_clock_year": 2009,
+      "last_clock_year": 2009,
+      "invalid_or_missing_clocks": 1229,
+      "unresolved_units_or_values": 1235,
+      "unresolved_station_or_grade": 1229
+    },
+    {
+      "archive_year": 2010,
+      "file": "france-fuel-2010.zip",
+      "bytes": 14787890,
+      "sha256": "439c22e7ed5d4999f1f461593fd2a9ab7049e65c21d5f52e55c15207805e4b9f",
+      "url": "https://donnees.roulez-eco.fr/opendata/annee/2010",
+      "xml": "PrixCarburants_annuel_2010.xml",
+      "postings": 1445254,
+      "stations": 10130,
+      "availability": 26143,
+      "metadata": 20260,
+      "first_clock_year": 2010,
+      "last_clock_year": 2010,
+      "invalid_or_missing_clocks": 1718,
+      "unresolved_units_or_values": 1722,
+      "unresolved_station_or_grade": 1718
+    },
+    {
+      "archive_year": 2011,
+      "file": "france-fuel-2011.zip",
+      "bytes": 16369472,
+      "sha256": "beaf2063835ec7e4febdc5e78fc40e10590addb184331d546817bebd18fa0fe0",
+      "url": "https://donnees.roulez-eco.fr/opendata/annee/2011",
+      "xml": "PrixCarburants_annuel_2011.xml",
+      "postings": 1613150,
+      "stations": 10001,
+      "availability": 22915,
+      "metadata": 20002,
+      "first_clock_year": 2011,
+      "last_clock_year": 2011,
+      "invalid_or_missing_clocks": 1338,
+      "unresolved_units_or_values": 1350,
+      "unresolved_station_or_grade": 1338
+    },
+    {
+      "archive_year": 2012,
+      "file": "france-fuel-2012.zip",
+      "bytes": 19797334,
+      "sha256": "33f28069f72bc52288b3ae9cad888e5800e830fcfd85d4497108c7852106e430",
+      "url": "https://donnees.roulez-eco.fr/opendata/annee/2012",
+      "xml": "PrixCarburants_annuel_2012.xml",
+      "postings": 1904467,
+      "stations": 10256,
+      "availability": 24345,
+      "metadata": 20512,
+      "first_clock_year": 2012,
+      "last_clock_year": 2012,
+      "invalid_or_missing_clocks": 1229,
+      "unresolved_units_or_values": 1236,
+      "unresolved_station_or_grade": 1229
+    },
+    {
+      "archive_year": 2013,
+      "file": "france-fuel-2013.zip",
+      "bytes": 20826976,
+      "sha256": "87545389f226999554f3c22212fba72acf18908237473bcc98ddac6f07b608ba",
+      "url": "https://donnees.roulez-eco.fr/opendata/annee/2013",
+      "xml": "PrixCarburants_annuel_2013.xml",
+      "postings": 2152004,
+      "stations": 10807,
+      "availability": 26523,
+      "metadata": 21614,
+      "first_clock_year": 2013,
+      "last_clock_year": 2013,
+      "invalid_or_missing_clocks": 1415,
+      "unresolved_units_or_values": 1418,
+      "unresolved_station_or_grade": 1415
+    },
+    {
+      "archive_year": 2014,
+      "file": "france-fuel-2014.zip",
+      "bytes": 15248088,
+      "sha256": "5bb364ef7bc4ffd45f6a1fc4ffe3d86a8c31d3a5dfad6aa3aeeb8a4df52ea423",
+      "url": "https://donnees.roulez-eco.fr/opendata/annee/2014",
+      "xml": "PrixCarburants_annuel_2014.xml",
+      "postings": 2199274,
+      "stations": 11064,
+      "availability": 27758,
+      "metadata": 22128,
+      "first_clock_year": 2014,
+      "last_clock_year": 2014,
+      "invalid_or_missing_clocks": 1326,
+      "unresolved_units_or_values": 1326,
+      "unresolved_station_or_grade": 1326
+    },
+    {
+      "archive_year": 2015,
+      "file": "france-fuel-2015.zip",
+      "bytes": 19408745,
+      "sha256": "5539902c6828f1c44f6ef76ed4f68890a6118e893411fddf40d0f7bc9eedd312",
+      "url": "https://donnees.roulez-eco.fr/opendata/annee/2015",
+      "xml": "PrixCarburants_annuel_2015.xml",
+      "postings": 3307860,
+      "stations": 12333,
+      "availability": 31604,
+      "metadata": 24666,
+      "first_clock_year": 2015,
+      "last_clock_year": 2015,
+      "invalid_or_missing_clocks": 2601,
+      "unresolved_units_or_values": 2601,
+      "unresolved_station_or_grade": 2601
+    },
+    {
+      "archive_year": 2016,
+      "file": "france-fuel-2016.zip",
+      "bytes": 22026720,
+      "sha256": "fe3440ac34278938944082ee0e4a06b895b3d13ed530a5ab7273c34e677e72a5",
+      "url": "https://donnees.roulez-eco.fr/opendata/annee/2016",
+      "xml": "PrixCarburants_annuel_2016.xml",
+      "postings": 3894247,
+      "stations": 12391,
+      "availability": 41208,
+      "metadata": 24782,
+      "first_clock_year": 2016,
+      "last_clock_year": 2016,
+      "invalid_or_missing_clocks": 2659,
+      "unresolved_units_or_values": 2665,
+      "unresolved_station_or_grade": 2659
+    },
+    {
+      "archive_year": 2017,
+      "file": "france-fuel-2017.zip",
+      "bytes": 20902664,
+      "sha256": "37a74b27a12b528adf0d11aed75b65096f1400922952cbef769536000fc8a0b8",
+      "url": "https://donnees.roulez-eco.fr/opendata/annee/2017",
+      "xml": "PrixCarburants_annuel_2017.xml",
+      "postings": 3662353,
+      "stations": 12559,
+      "availability": 47845,
+      "metadata": 25118,
+      "first_clock_year": 2017,
+      "last_clock_year": 2017,
+      "invalid_or_missing_clocks": 2870,
+      "unresolved_units_or_values": 2880,
+      "unresolved_station_or_grade": 2870
+    },
+    {
+      "archive_year": 2018,
+      "file": "france-fuel-2018.zip",
+      "bytes": 23033869,
+      "sha256": "60f340cb6c9f6487216e1bbf3be77243462047d9b2a8ab9144f5c89630c9afcc",
+      "url": "https://donnees.roulez-eco.fr/opendata/annee/2018",
+      "xml": "PrixCarburants_annuel_2018.xml",
+      "postings": 3885692,
+      "stations": 12785,
+      "availability": 58540,
+      "metadata": 25570,
+      "first_clock_year": 2018,
+      "last_clock_year": 2018,
+      "invalid_or_missing_clocks": 3128,
+      "unresolved_units_or_values": 3133,
+      "unresolved_station_or_grade": 3128
+    },
+    {
+      "archive_year": 2019,
+      "file": "france-fuel-2019.zip",
+      "bytes": 24511070,
+      "sha256": "376d5d84ade4ab3414b15aa1e2add5f8ea111a4d3b94373054559247729f1e21",
+      "url": "https://donnees.roulez-eco.fr/opendata/annee/2019",
+      "xml": "PrixCarburants_annuel_2019.xml",
+      "postings": 4214434,
+      "stations": 12969,
+      "availability": 56171,
+      "metadata": 25938,
+      "first_clock_year": 2019,
+      "last_clock_year": 2019,
+      "invalid_or_missing_clocks": 3295,
+      "unresolved_units_or_values": 3303,
+      "unresolved_station_or_grade": 3295
+    },
+    {
+      "archive_year": 2020,
+      "file": "france-fuel-2020.zip",
+      "bytes": 22359408,
+      "sha256": "cbce27e265ab71d788ee5c0920b9a834acddaeb4b3253e5df33dbeaab3e690f2",
+      "url": "https://donnees.roulez-eco.fr/opendata/annee/2020",
+      "xml": "PrixCarburants_annuel_2020.xml",
+      "postings": 3863795,
+      "stations": 13188,
+      "availability": 50034,
+      "metadata": 26376,
+      "first_clock_year": 2020,
+      "last_clock_year": 2020,
+      "invalid_or_missing_clocks": 3570,
+      "unresolved_units_or_values": 3576,
+      "unresolved_station_or_grade": 3570
+    },
+    {
+      "archive_year": 2021,
+      "file": "france-fuel-2021.zip",
+      "bytes": 25105320,
+      "sha256": "68667acb8cd08642e318683248401d909b894ce50210fe0b50923bf2f8eb2904",
+      "url": "https://donnees.roulez-eco.fr/opendata/annee/2021",
+      "xml": "PrixCarburants_annuel_2021.xml",
+      "postings": 4287387,
+      "stations": 13386,
+      "availability": 50137,
+      "metadata": 26772,
+      "first_clock_year": 2021,
+      "last_clock_year": 2021,
+      "invalid_or_missing_clocks": 3695,
+      "unresolved_units_or_values": 3709,
+      "unresolved_station_or_grade": 3695
+    },
+    {
+      "archive_year": 2022,
+      "file": "france-fuel-2022.zip",
+      "bytes": 34455441,
+      "sha256": "8e800c702d46a54f3e2d81534180ae24f70bd92b095cbf8c2be8bca22a4a0da8",
+      "url": "https://donnees.roulez-eco.fr/opendata/annee/2022",
+      "xml": "PrixCarburants_annuel_2022.xml",
+      "postings": 5048606,
+      "stations": 13645,
+      "availability": 208712,
+      "metadata": 27290,
+      "first_clock_year": 2022,
+      "last_clock_year": 2022,
+      "invalid_or_missing_clocks": 4010,
+      "unresolved_units_or_values": 4028,
+      "unresolved_station_or_grade": 4010
+    },
+    {
+      "archive_year": 2023,
+      "file": "france-fuel-2023.zip",
+      "bytes": 29254453,
+      "sha256": "940c1439c1f50fbc606fa31732d65db7a7edc670eca35de280c6e184a0031d0c",
+      "url": "https://donnees.roulez-eco.fr/opendata/annee/2023",
+      "xml": "PrixCarburants_annuel_2023.xml",
+      "postings": 4687530,
+      "stations": 13837,
+      "availability": 131512,
+      "metadata": 27674,
+      "first_clock_year": 2023,
+      "last_clock_year": 2023,
+      "invalid_or_missing_clocks": 4177,
+      "unresolved_units_or_values": 4200,
+      "unresolved_station_or_grade": 4177
+    },
+    {
+      "archive_year": 2024,
+      "file": "france-fuel-2024.zip",
+      "bytes": 27395110,
+      "sha256": "8849cbd5403f78d093c7092966414cc07ed61fec90f4bc896eeb46185044c347",
+      "url": "https://donnees.roulez-eco.fr/opendata/annee/2024",
+      "xml": "PrixCarburants_annuel_2024.xml",
+      "postings": 4592186,
+      "stations": 14162,
+      "availability": 83496,
+      "metadata": 28324,
+      "first_clock_year": 2024,
+      "last_clock_year": 2024,
+      "invalid_or_missing_clocks": 4573,
+      "unresolved_units_or_values": 4575,
+      "unresolved_station_or_grade": 4573
+    },
+    {
+      "archive_year": 2025,
+      "file": "france-fuel-2025.zip",
+      "bytes": 31747153,
+      "sha256": "383379223bd43f9d28626e203b53fc01bb248e8f85dfe88e2bdd9830231345ad",
+      "url": "https://donnees.roulez-eco.fr/opendata/annee/2025",
+      "xml": "PrixCarburants_annuel_2025.xml",
+      "postings": 5302458,
+      "stations": 14420,
+      "availability": 77843,
+      "metadata": 28840,
+      "first_clock_year": 2025,
+      "last_clock_year": 2025,
+      "invalid_or_missing_clocks": 4658,
+      "unresolved_units_or_values": 4658,
+      "unresolved_station_or_grade": 4658
+    },
+    {
+      "archive_year": 2026,
+      "file": "france-fuel-2026.zip",
+      "bytes": 34720074,
+      "sha256": "e994ad191f318a49542fdbb1693f37a80ebcb812f541af4369b7d508b9c23efb",
+      "url": "https://donnees.roulez-eco.fr/opendata/annee",
+      "xml": "PrixCarburants_annuel_2026.xml",
+      "postings": 5088512,
+      "stations": 14949,
+      "availability": 291174,
+      "metadata": 29898,
+      "first_clock_year": 2026,
+      "last_clock_year": 2026,
+      "invalid_or_missing_clocks": 5110,
+      "unresolved_units_or_values": 5110,
+      "unresolved_station_or_grade": 5110
+    }
+  ],
+  "event_years": [
+    {
+      "event_year": 2007,
+      "earliest_clock": "2007-01-01 00:00:00",
+      "latest_clock": "2007-12-31 23:59:00",
+      "postings_by_status": {
+        "changed": 662672,
+        "conflicting_price": 2,
+        "unanchored": 16159,
+        "unchanged": 187535,
+        "unresolved_price": 75
+      },
+      "changed_batches": 605089,
+      "multigrade_changed_batches": 57376
+    },
+    {
+      "event_year": 2008,
+      "earliest_clock": "2008-01-01 00:00:00",
+      "latest_clock": "2008-12-31 23:59:00",
+      "postings_by_status": {
+        "changed": 1104939,
+        "conflicting_price": 3,
+        "unanchored": 1229,
+        "unchanged": 315374,
+        "unresolved_price": 6
+      },
+      "changed_batches": 1000569,
+      "multigrade_changed_batches": 102390
+    },
+    {
+      "event_year": 2009,
+      "earliest_clock": "2009-01-01 00:00:00",
+      "latest_clock": "2009-12-31 23:59:00",
+      "postings_by_status": {
+        "changed": 1023147,
+        "conflicting_price": 96,
+        "unanchored": 2821,
+        "unchanged": 370901,
+        "unresolved_price": 6
+      },
+      "changed_batches": 920140,
+      "multigrade_changed_batches": 99093
+    },
+    {
+      "event_year": 2010,
+      "earliest_clock": "2010-01-01 00:00:00",
+      "latest_clock": "2010-12-31 23:59:00",
+      "postings_by_status": {
+        "changed": 984035,
+        "unanchored": 1651,
+        "unchanged": 457846,
+        "unresolved_price": 4
+      },
+      "changed_batches": 886212,
+      "multigrade_changed_batches": 91954
+    },
+    {
+      "event_year": 2011,
+      "earliest_clock": "2011-01-01 00:00:00",
+      "latest_clock": "2011-12-31 23:59:00",
+      "postings_by_status": {
+        "changed": 1128592,
+        "conflicting_price": 1,
+        "unanchored": 1701,
+        "unchanged": 481505,
+        "unresolved_price": 12
+      },
+      "changed_batches": 1015999,
+      "multigrade_changed_batches": 104611
+    },
+    {
+      "event_year": 2012,
+      "earliest_clock": "2012-01-01 00:01:00",
+      "latest_clock": "2012-12-31 23:59:00",
+      "postings_by_status": {
+        "changed": 1322503,
+        "conflicting_price": 1,
+        "unanchored": 2019,
+        "unchanged": 578707,
+        "unresolved_price": 7
+      },
+      "changed_batches": 1186647,
+      "multigrade_changed_batches": 124722
+    },
+    {
+      "event_year": 2013,
+      "earliest_clock": "2013-01-01 00:00:00",
+      "latest_clock": "2013-12-31 23:59:00",
+      "postings_by_status": {
+        "changed": 1466355,
+        "conflicting_price": 156,
+        "unanchored": 9753,
+        "unchanged": 674166,
+        "unresolved_price": 3
+      },
+      "changed_batches": 1221820,
+      "multigrade_changed_batches": 174263
+    },
+    {
+      "event_year": 2014,
+      "earliest_clock": "2014-01-01 00:00:00",
+      "latest_clock": "2014-12-31 23:59:00",
+      "postings_by_status": {
+        "changed": 1516156,
+        "conflicting_price": 7,
+        "unanchored": 2329,
+        "unchanged": 679449
+      },
+      "changed_batches": 870048,
+      "multigrade_changed_batches": 431460
+    },
+    {
+      "event_year": 2015,
+      "earliest_clock": "2015-01-01 00:01:00",
+      "latest_clock": "2015-12-31 23:12:27",
+      "postings_by_status": {
+        "changed": 1841570,
+        "conflicting_price": 1285,
+        "unanchored": 6994,
+        "unchanged": 1450965
+      },
+      "changed_batches": 1018085,
+      "multigrade_changed_batches": 538526
+    },
+    {
+      "event_year": 2016,
+      "earliest_clock": "2016-01-01 00:01:00",
+      "latest_clock": "2016-12-31 23:12:42",
+      "postings_by_status": {
+        "changed": 2084067,
+        "conflicting_price": 3908,
+        "unanchored": 5912,
+        "unchanged": 1780050,
+        "unresolved_price": 6
+      },
+      "changed_batches": 1156268,
+      "multigrade_changed_batches": 606806
+    },
+    {
+      "event_year": 2017,
+      "earliest_clock": "2017-01-01 00:00:00",
+      "latest_clock": "2017-12-31 23:59:00",
+      "postings_by_status": {
+        "changed": 1751757,
+        "conflicting_price": 60,
+        "unanchored": 1641,
+        "unchanged": 1905955,
+        "unresolved_price": 10
+      },
+      "changed_batches": 1030769,
+      "multigrade_changed_batches": 496089
+    },
+    {
+      "event_year": 2018,
+      "earliest_clock": "2018-01-01 00:00:00",
+      "latest_clock": "2018-12-31 23:59:00",
+      "postings_by_status": {
+        "changed": 1955645,
+        "conflicting_price": 102,
+        "unanchored": 1536,
+        "unchanged": 1925174,
+        "unresolved_price": 5
+      },
+      "changed_batches": 1216971,
+      "multigrade_changed_batches": 525090
+    },
+    {
+      "event_year": 2019,
+      "earliest_clock": "2019-01-01 00:00:00",
+      "latest_clock": "2019-12-31 23:59:00",
+      "postings_by_status": {
+        "changed": 2128351,
+        "conflicting_price": 143,
+        "unanchored": 1772,
+        "unchanged": 2080722,
+        "unresolved_price": 8
+      },
+      "changed_batches": 1221831,
+      "multigrade_changed_batches": 621882
+    },
+    {
+      "event_year": 2020,
+      "earliest_clock": "2020-01-01 00:00:00",
+      "latest_clock": "2020-12-31 23:59:00",
+      "postings_by_status": {
+        "changed": 1977032,
+        "conflicting_price": 74,
+        "unanchored": 1599,
+        "unchanged": 1881440,
+        "unresolved_price": 6
+      },
+      "changed_batches": 1138561,
+      "multigrade_changed_batches": 557984
+    },
+    {
+      "event_year": 2021,
+      "earliest_clock": "2021-01-01 00:00:00",
+      "latest_clock": "2021-12-31 20:00:00",
+      "postings_by_status": {
+        "changed": 2428514,
+        "conflicting_price": 71,
+        "unanchored": 1467,
+        "unchanged": 1853555,
+        "unresolved_price": 14
+      },
+      "changed_batches": 1383263,
+      "multigrade_changed_batches": 697771
+    },
+    {
+      "event_year": 2022,
+      "earliest_clock": "2022-01-01 00:00:00",
+      "latest_clock": "2022-12-31 23:59:00",
+      "postings_by_status": {
+        "changed": 3323184,
+        "conflicting_price": 374,
+        "unanchored": 1852,
+        "unchanged": 1718793,
+        "unresolved_price": 18
+      },
+      "changed_batches": 1780340,
+      "multigrade_changed_batches": 973813
+    },
+    {
+      "event_year": 2023,
+      "earliest_clock": "2023-01-01 00:00:00",
+      "latest_clock": "2023-12-31 23:59:00",
+      "postings_by_status": {
+        "changed": 2509202,
+        "conflicting_price": 146,
+        "unanchored": 1504,
+        "unchanged": 2172331,
+        "unresolved_price": 23
+      },
+      "changed_batches": 1397707,
+      "multigrade_changed_batches": 718590
+    },
+    {
+      "event_year": 2024,
+      "earliest_clock": "2024-01-01 00:00:00",
+      "latest_clock": "2024-12-31 23:59:00",
+      "postings_by_status": {
+        "changed": 2359220,
+        "conflicting_price": 58,
+        "unanchored": 1637,
+        "unchanged": 2226632,
+        "unresolved_price": 2
+      },
+      "changed_batches": 1261904,
+      "multigrade_changed_batches": 685709
+    },
+    {
+      "event_year": 2025,
+      "earliest_clock": "2025-01-01 00:00:00",
+      "latest_clock": "2025-12-31 23:59:00",
+      "postings_by_status": {
+        "changed": 2981377,
+        "conflicting_price": 1,
+        "unanchored": 1293,
+        "unchanged": 2315128
+      },
+      "changed_batches": 1544030,
+      "multigrade_changed_batches": 896639
+    },
+    {
+      "event_year": 2026,
+      "earliest_clock": "2026-01-01 00:00:00",
+      "latest_clock": "2026-12-06 23:59:00",
+      "postings_by_status": {
+        "changed": 2631359,
+        "conflicting_price": 1,
+        "unanchored": 2334,
+        "unchanged": 2449707
+      },
+      "changed_batches": 1398282,
+      "multigrade_changed_batches": 768521
+    }
+  ],
+  "availability": [
+    {
+      "record_type": "fermeture",
+      "interval_status": "closed_interval",
+      "rows": 5753
+    },
+    {
+      "record_type": "fermeture",
+      "interval_status": "end_unresolved",
+      "rows": 3
+    },
+    {
+      "record_type": "fermeture",
+      "interval_status": "open_end",
+      "rows": 8975
+    },
+    {
+      "record_type": "fermeture",
+      "interval_status": "start_unresolved",
+      "rows": 223159
+    },
+    {
+      "record_type": "rupture",
+      "interval_status": "closed_interval",
+      "rows": 668401
+    },
+    {
+      "record_type": "rupture",
+      "interval_status": "end_unresolved",
+      "rows": 272
+    },
+    {
+      "record_type": "rupture",
+      "interval_status": "open_end",
+      "rows": 331189
+    },
+    {
+      "record_type": "rupture",
+      "interval_status": "start_unresolved",
+      "rows": 70215
+    }
+  ]
+}
