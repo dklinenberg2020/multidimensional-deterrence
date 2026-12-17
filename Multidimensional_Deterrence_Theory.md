@@ -1,16 +1,18 @@
 # Multidimensional Deterrence Curves
 
-*Draft dated December 16, 2026*
+*Draft dated December 16, 2026*[^ai-disclosure]
 
-**Draft warning.** [Appendix A](#two-actor-theorems) and [Appendix B](#two-actor-proofs) are pending author validation.
+**Draft warning.** Everything after Section 5 has yet to be thoroughly vetted. [Appendix A](#two-actor-theorems) and [Appendix B](#two-actor-proofs) are pending author validation.
+
+[^ai-disclosure]: **Acknowledgments and AI disclosure.** In December 2026, [OpenAI ChatGPT](https://chatgpt.com/) and [Codex](https://openai.com/codex/) helped draft and revise text, develop and check derivations, and write the code for the illustrative figures. Codex used GPT-6 for this disclosure on December 17. The authors are responsible for the manuscript.
 
 ## 1. What happens after one side responds?
 
-Suppose an interaction has settled into a pattern. Each side responds to the damage it suffers, and the two responses bring the interaction back to the same levels. Now suppose one side suffers slightly more damage than usual. It responds, its rival responds in turn, and the first side faces a new level of damage. Do successive rounds bring the two sides back to the old pattern, or do they carry the interaction away from it? That is the question we mean by *local stability*.
+Suppose an interaction has settled into a pattern. Each side responds to the damage it suffers, and the two responses bring the interaction back to the same levels. A *round* is one pass through the move schedule, with each actor updating once. Here A moves and B responds. After a small increase in damage, do successive rounds restore the old pattern or carry the interaction away from it? That is the question we mean by *local stability*.
 
 Start with the case in Berman et al. (2026): two sides and one measure of damage. Put the damage suffered by A on the horizontal axis and the damage suffered by B on the vertical axis. A's response tells us how far to move vertically. B's response tells us how far to move horizontally. At the intersection, neither move changes the damage levels. The same pair of damage levels is an equilibrium in both panels of Figure 1. In the left panel, alternating responses bring the interaction back toward the intersection. In the right panel, the responses move it away. A’s response is identical in the two panels. What changes is how much of one side’s response comes back through the other side.
 
-![Two response curves with the same equilibrium. Solid teal is A’s response, dashed rust is B’s response, and the arrows show successive responses after a small deviation. The deviation shrinks on the left and grows on the right.](research/theory/figures/two-player-response-curves.png){width=96% fig-alt="Two panels show response curves crossing at the same damage levels. Arrows move toward the intersection on the left and away from it on the right."}
+![Two response curves with the same equilibrium. Solid teal is A’s response, dashed rust is B’s response, and the arrows show successive responses after a small deviation. The deviation shrinks on the left and grows on the right.](research/theory/figures/two-player-response-curves.png){width=85% fig-alt="Two panels show response curves crossing at the same damage levels. Arrows move toward the intersection on the left and away from it on the right."}
 
 **Figure 1. The same equilibrium can be stable or unstable.** *Illustrative model.* Both panels use hypothetical response curves chosen to intersect at the same point. A's response slope is 1.2 in both panels. B's slope is 0.5 on the left and 1.1 on the right, measured as the change in damage suffered by A per unit of damage suffered by B. B's curve is drawn with its input on the vertical axis.
 
@@ -36,52 +38,54 @@ The test is the same in each case. Follow a small deviation through a full updat
 
 Let $D^A$ be the damage A suffers and $D^B$ the damage B suffers. A's response $R^A$ determines the damage B suffers. B's response $R^B$ takes that new value and determines the damage A suffers at the start of the next round.
 
-$$
-D^B_t=R^A(D^A_t),\qquad
-D^A_{t+1}=R^B(D^B_t)=R^B\bigl(R^A(D^A_t)\bigr).
-$$
-
-At the intersection of the two curves, one full round brings A back to the same damage level. Start at that equilibrium and increase the damage to A by a small amount $h$. A's response passes on approximately $(R^A)'(D^{A*})h$ to B. B then responds to that change, so the amount that comes back to A is approximately
+We index the dynamics in *action space*, with one index per action. Let $D^j_a$ be the latest damage suffered by actor $j$ just after action $a$. A moves at $a$, using the damage $D^A_{a-1}$ from B's preceding action. B responds at $a+1$, completing the round.
 
 $$
-(R^B)'(D^{B*})\,(R^A)'(D^{A*})\,h.
+D^B_a=R^A(D^A_{a-1}),\qquad
+D^A_{a+1}=R^B(D^B_a)=R^B\bigl(R^A(D^A_{a-1})\bigr).
+$$
+
+At the intersection of the two curves, one full round brings A back to the same damage level. Start with a small deviation $h=D^A_{a-1}-D^{A*}$. At action $a$, A passes on approximately $(R^A)'(D^{A*})h$ to B. B's response then gives
+
+$$
+D^A_{a+1}-D^{A*}\simeq(R^B)'(D^{B*})\,(R^A)'(D^{A*})\,h.
 $$
 
 Small deviations die out when the absolute value of the slope product is below one.
 
-In Figure 1, the left panel sends back $1.2\times0.5=0.60$ units per unit of the initial deviation. A amplifies the change on the first move, and the interaction still settles down. On the right, the round sends back $1.2\times1.1=1.32$. At the same initial damage levels, the deviation grows. Damage at the intersection tells us the level of deterrence. The product of the slopes tells us whether the interaction tends to return there. This is the scalar argument in Berman et al. (2026, Section 2.2 and Figure 1).
+In Figure 1, the slope product has modulus below one in the left panel and above one in the right. So a small deviation shrinks on the left and grows on the right, even though both panels have the same equilibrium damage levels. This is the scalar stability argument in Berman et al. (2026, Section 2.2 and Figure 1).
 
 The product follows the change that returns to A. We can also track both damage levels after each move. That gives us the update matrices we will use when several players or outcomes can carry a shock forward.
 
 \newpage
 
-### 3.2 Worked example with two actors and one outcome
+### 3.2 Generalizing the theory
 
-Keep the state in the order $(D^A,D^B)$. A moves first, then B.
+Keep the latest damage levels in the order $(D^A,D^B)$. A moves at $a$ and B responds at $a+1$.
 
-**A moves first.** A sets B's damage to $R^A(D^A)$ and carries $D^A$ forward. The state becomes $(D^A,R^A(D^A))$, giving the update Jacobian
+**A moves first.** At action $a$, A sets $D_a^B=R^A(D^A_{a-1})$ and carries $D^A_{a-1}$ forward. The Jacobian of this move is
 
 $$
 H_{\{A\}}=
 \begin{pmatrix}
 1&0\\
-(R^A)'(D^A)&0
+(R^A)'(D^A_{a-1})&0
 \end{pmatrix}.
 $$
 
 The $1$ carries a change in $D^A$ forward one-for-one. The slope below it gives the effect on A's response. Changes in the old $D^B$ disappear when A replaces it, giving the second column of zeros.
 
-**B responds.** B uses the new damage $D^B_{\rm new}=R^A(D^A)$ to set A's damage to $R^B(D^B_{\rm new})$. B carries $D^B_{\rm new}$ forward. The Jacobian of this move is
+**B responds.** At action $a+1$, B sets $D^A_{a+1}=R^B(D^B_a)$ and carries $D^B_a$ forward. The Jacobian of this move is
 
 $$
 H_{\{B\}}=
 \begin{pmatrix}
-0&(R^B)'(D^B_{\rm new})\\
+0&(R^B)'(D^B_a)\\
 0&1
 \end{pmatrix}.
 $$
 
-**One full round.** Write $J^A=(R^A)'(D^A)$ and $J^B=(R^B)'(D^B_{\rm new})$ for the two slopes. A's matrix acts first, so it goes on the right.
+**One full round.** Write $J^A=(R^A)'(D^A_{a-1})$ and $J^B=(R^B)'(D^B_a)$ for the two slopes. A's matrix acts first, so it goes on the right.
 
 $$
 J_{\rm round}=H_{\{B\}}H_{\{A\}}
@@ -92,18 +96,16 @@ J_{\rm round}=H_{\{B\}}H_{\{A\}}
 \begin{pmatrix}J^BJ^A&0\\J^A&0\end{pmatrix}.
 $$
 
-**Numerical example.** Take $R^A(D^A)=0.4+1.2D^A$ and $R^B(D^B)=0.2+0.5D^B$, using the slopes in the left panel of Figure 1. The equilibrium is $(D^{A*},D^{B*})=(1,1.6)$.
+**Follow a shock.** At equilibrium, evaluate $J^A$ at $D^{A*}$ and $J^B$ at $D^{B*}$. If A suffers $h$ extra, its move passes approximately $J^A h$ to B. B's response passes approximately $J^B J^A h$ back to A. That is the first column of $J_{\rm round}$ multiplied by $h$:
 
 $$
-J_{\rm round}=H_{\{B\}}H_{\{A\}}
+J_{\rm round}
+\begin{pmatrix}h\\0\end{pmatrix}
 =
-\begin{pmatrix}0&0.5\\0&1\end{pmatrix}
-\begin{pmatrix}1&0\\1.2&0\end{pmatrix}
-=
-\begin{pmatrix}0.6&0\\1.2&0\end{pmatrix}.
+\begin{pmatrix}J^B J^A h\\J^A h\end{pmatrix}.
 $$
 
-Read the first column to follow a shock. If A suffers $0.10$ extra, A's move passes $0.12$ to B, and B's move sends $0.06$ back to A. The eigenvalues are $0.6$ and $0$, so the equilibrium is stable.
+The matrix is triangular, so its eigenvalues are $J^B J^A$ and zero. Small shocks die out if the slope product has modulus below one.
 
 ### 3.3 Several outcomes: each response has several slopes
 
@@ -142,10 +144,10 @@ J_{\rm round}=H_{\{B\}}H_{\{A\}}
 =\begin{pmatrix}J^BJ^A&0\\J^A&0\end{pmatrix}.
 $$
 
-Each $H$ and $J_{\rm round}$ is $2n\times 2n$. As before, A overwrites the old $D^B$. This time that gives a whole block of zero columns. The top-left block tells us how a deviation in A's damage comes back to A after both moves:
+Each $H$ and $J_{\rm round}$ is $2n\times 2n$. As before, A overwrites the old $D^B$. This time that gives a whole block of zero columns. The top-left block maps a deviation in A's damage from before A's move to after B's response:
 
 $$
-\Delta D_{t+1}^A\simeq M\Delta D_t^A,\qquad
+\Delta D_{a+1}^A\simeq M\Delta D_{a-1}^A,\qquad
 M=J^B(D^{B*})J^A(D^{A*}).\tag{5}
 $$
 
@@ -167,7 +169,7 @@ Let $N\ge2$ and $d\ge1$ be arbitrary integers. For each ordered pair $i\ne j$, l
 
 Each actor has a response function $R_i(X;s)$ with output in its own block. In the directed model, $R_i$ can condition separately on all incoming vectors $z^{ki}$ for $k\ne i$. For example, the response to outcome $\ell$ can depend on which rival generated it, and actor $i$ can direct its response to a different recipient or outcome $k$. If behavior depends on previous rounds, retain the relevant history in the state and specify how it updates.
 
-An equilibrium satisfies $x_i^*=R_i(X^*;s)$ for every $i$. To describe how the system adjusts, let $S_1,\ldots,S_q$ be the groups that move in order during a round. Each actor belongs to exactly one group. The update $U_S$ replaces the blocks of actors in $S$ with their responses to the state at the start of that update. It carries the other blocks forward. Within a group, everyone sees the same starting state. The full round is
+An equilibrium satisfies $x_i^*=R_i(X^*;s)$ for every $i$. A round applies the groups $S_1,\ldots,S_q$ in order, with each actor belonging to exactly one group. The update $U_S$ replaces the blocks of actors in $S$ with their responses to the state at the start of that update. It carries the other blocks forward. Within a group, everyone sees the same starting state. The full-round map is
 
 $$
 \Phi=U_{S_q}\circ\cdots\circ U_{S_1}.
@@ -209,7 +211,7 @@ Let $\lambda$ denote an eigenvalue of the full-round Jacobian. Its modulus $|\la
 
 Apply the classification to the state you are tracking. In the two-actor alternating example, $M$ in (5) tracks the damage that returns to A. The full-state matrix $H_{\{B\}}H_{\{A\}}$ also includes $n$ zero eigenvalues for the overwritten damage to B. These add contracting directions and leave the spectral radius unchanged.
 
-A critical equilibrium sits on the threshold of the eigenvalue test. For example, let $z$ be a deviation from equilibrium. The updates $z_{t+1}=z_t-0.5z_t^3$ and $z_{t+1}=z_t+0.5z_t^3$ both have derivative $+1$ at $z=0$. The first brings small deviations back to zero. The second pushes them away. If the update is exactly $z_{t+1}=z_t$, the deviation persists. All three have the same slope at equilibrium. An equilibrium with a critical mode is distinct from a kink in the response function, where the ordinary derivative may fail to exist.
+A critical equilibrium sits on the threshold of the eigenvalue test. Let $z_k$ be a deviation after $k$ full rounds. The updates $z_{k+1}=z_k-0.5z_k^3$ and $z_{k+1}=z_k+0.5z_k^3$ both have derivative $+1$ at $z=0$. The first brings small deviations back to zero. The second pushes them away. If the update is exactly $z_{k+1}=z_k$, the deviation persists. All three have the same slope at equilibrium. An equilibrium with a critical mode is distinct from a kink in the response function, where the ordinary derivative may fail to exist.
 
 ![Five panels compare normalized deviations after shocks to fully stable, saddle, repelling, critical, and critical-and-unstable equilibria.](research/theory/figures/local-equilibrium-types.png){width=100% fig-alt="The stable paths fall to zero. The saddle has one falling and one rising path. Both repeller paths rise. At derivative plus one, nonlinear examples fall or rise and the identity update stays flat. The critical-and-unstable example has one flat and one rising path."}
 
@@ -224,6 +226,8 @@ In the French retail fuel panel, the actors are local brands and the outcomes ar
 At the point estimates, the relative-price dynamics contract in 6,258 market-months (98.4%). The 102 cases above one come from five distinct brand rosters, with a maximum spectral radius of 1.00062. Those estimates sit close to the threshold. In the most observed three-brand roster, we simulate a one-cent diesel cut at Esso. The resulting relative diesel price gap shrinks over the following week, while the E10 price gaps move in different directions. The two fuels can therefore follow different paths after the same initial deviation.
 
 These results describe adjustment around the fitted baseline under the hourly response rule. Recovering a long-run absolute price equilibrium requires modeling the common price levels. Interpreting the responses as causal requires variation that separates strategic responses from common costs or posting schedules. The local test describes small shocks. For larger deviations, the *basin of attraction* is the set of starting points that return to an equilibrium under the full response functions.
+
+**AI use in the empirical methods.** In December 2026, OpenAI Codex assisted with writing and checking Python code to construct the hourly brand panel, estimate directed response coefficients, and compute stability diagnostics for the observed brand rosters. The inputs were the [French government's fuel-price archive](https://www.prix-carburants.gouv.fr/rubrique/opendata/) and the [station-name and brand reference](https://www.data.gouv.fr/datasets/referentiel-des-noms-et-enseignes-de-stations-service-enrichi-par-openstreetmap/).
 
 ## Appendix A. Formal results for two alternating actors {#two-actor-theorems}
 
@@ -262,7 +266,7 @@ $$
 \rho(M^*)=\max_{1\le i\le n}|\lambda_i|.\tag{8}
 $$
 
-The first-order dynamics over pairs of actions are $\Delta x_{t+1}\simeq M^*\Delta x_t$. Define the counts of contracting, expanding and critical modes:
+With A moving at $a$ and B at $a+1$, the first-order dynamics over a pair of actions are $\Delta x_{a+1}\simeq M^*\Delta x_{a-1}$. Define the counts of contracting, expanding and critical modes:
 
 $$
 \begin{aligned}n_s&=\#\{i:|\lambda_i|<1\},\\ n_u&=\#\{i:|\lambda_i|>1\},\\ n_c&=\#\{i:|\lambda_i|=1\},\qquad n_s+n_u+n_c=n.\end{aligned}\tag{9}
@@ -286,14 +290,14 @@ $$
 \sup_{x\in K^A}\|M(x)\|\le c<1,\tag{11}
 $$
 
-then the equilibrium is unique on $K^A$, its basin is all of $K^A$, and $\|x_t-x^*\|\le c^t\|x_0-x^*\|$. The result follows from Banach’s contraction theorem (Border, 1985). For the infinity norm, the bound is on maximum absolute row sums. Neither actor need be a contraction individually. Pointwise spectral radii below one do not suffice for this uniform norm criterion.
+then the equilibrium is unique on $K^A$, its basin is all of $K^A$, and after $k$ full rounds $\|F^k(x_0)-x^*\|\le c^k\|x_0-x^*\|$. The result follows from Banach’s contraction theorem (Border, 1985). For the infinity norm, the bound is on maximum absolute row sums. Neither actor need be a contraction individually. Pointwise spectral radii below one do not suffice for this uniform norm criterion.
 
 **Theorem 6 (Stable and unstable manifolds).** At a hyperbolic interior equilibrium of a continuously differentiable map, the local stable manifold has dimension $n_s$. If F is a local diffeomorphism there, the local unstable manifold has dimension $n_u$.
 
 The basin of attraction is
 
 $$
-\mathcal B(x^*)=\{x_0\in K^A:\lim_{t\to\infty}F^t(x_0)=x^*\}.\tag{12}
+\mathcal B(x^*)=\{x_0\in K^A:\lim_{k\to\infty}F^k(x_0)=x^*\}.\tag{12}
 $$
 
 When $n_u=1$, the stable manifold has codimension one and may form part of a basin boundary (Hirsch, Pugh and Shub, 1977; Shub, 1987). This generalizes the scalar escalation threshold. Departure from a local neighborhood need not imply unbounded escalation; trajectories may approach another equilibrium or invariant set. Basin geometry depends on the full response functions.
@@ -529,7 +533,7 @@ Let $K=\prod_i K_i$ be the feasible state space and suppose each actor's respons
 
 - **Existence.** If each $K_i$ is nonempty, compact and convex and responses are continuous, there is a joint equilibrium.
 - **Uniqueness.** If $I_m-D\Phi(X^*)$ is nonsingular at an interior equilibrium and $\Phi$ is continuously differentiable nearby, the equilibrium is locally unique. On a rectangular feasible domain, a sufficient condition for global uniqueness is that $I_m-D\Phi(X)$ be a P-matrix throughout the domain, with $\Phi$ continuously differentiable on a neighborhood of the domain.
-- **Global convergence.** On a nonempty closed convex invariant set, a uniform bound $\sup_X\|D\Phi(X)\|\le c<1$ in a common induced norm gives a unique equilibrium on that set and convergence from every point in it. More generally the basin is $\{X_0:\Phi^t(X_0)\to X^*\}$ within the feasible domain, so it depends on the specified timing.
+- **Global convergence.** On a nonempty closed convex invariant set, a uniform bound $\sup_X\|D\Phi(X)\|\le c<1$ in a common induced norm gives a unique equilibrium on that set and convergence from every point in it. More generally the basin is $\{X_0:\Phi^k(X_0)\to X^*\text{ as }k\to\infty\}$ within the feasible domain, so it depends on the specified timing.
 - **Comparative statics.** For a smooth, regular equilibrium branch and a parameter $\theta$, differentiating $X^*=\Phi(X^*;\theta)$ gives
   $$
   \frac{\partial X^*}{\partial\theta}
