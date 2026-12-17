@@ -2,7 +2,7 @@
 
 Research repository for extending empirical deterrence response curves to multiple damage dimensions and conflict actors.
 
-- [Theory manuscript and Northern Ireland application](Multidimensional_Deterrence_Theory_Northern_Ireland.md)
+- Theory manuscript ([PDF](Multidimensional_Deterrence_Theory.pdf) · [Markdown](Multidimensional_Deterrence_Theory.md))
 - [Research log and country assessments](research/research-log.md)
 - [Conflict data inventory and limitations](research/conflict-data-review.md)
 - [Ranked options for new datasets](research/new-dataset-options.md)
