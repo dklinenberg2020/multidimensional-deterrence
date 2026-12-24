@@ -133,13 +133,13 @@ $$
 D^B=R^A(D^A),\qquad D^A=R^B(D^B).\tag{2}
 $$
 
-At equilibrium, the response returning to A reproduces its input.
+At equilibrium, A's move determines the damage to B, and B's response reproduces the damage to A.
 
 $$
-F(D^{A*})-D^{A*}=0,\qquad F=R^B\circ R^A.\tag{3}
+D^{B*}=R^A(D^{A*}),\qquad D^{A*}=R^B\bigl(R^A(D^{A*})\bigr).\tag{3}
 $$
 
-The B component is $D^{B*}=R^A(D^{A*})$. Each response has a Jacobian
+Each response has a Jacobian
 
 $$
 J_{k\ell}^j(D^j)=\frac{\partial R_k^j(D^j)}{\partial D_\ell^j}.\tag{4}
@@ -504,7 +504,7 @@ The companion replication guide (REPLICATION.md) documents the rebuild, includin
 ## Appendix A. Formal results for two alternating actors {#two-actor-theorems}
 
 
-Let $K^A,K^B\subseteq\mathbb{R}_+^n$ be the feasible damage spaces. With $x=D^A$ and $F$ as in (3), write $G(x)=x-F(x)$ and $M(x)=J^B(R^A(x))J^A(x)$. Proofs are in [Appendix B](#two-actor-proofs).
+Let $K^A,K^B\subseteq\mathbb{R}_+^n$ be the feasible damage spaces. Set $x=D^A$ and define $F(x)=R^B(R^A(x))$, the damage to A after one round in which A moves first and B responds. By (3), an equilibrium corresponds to a fixed point $F(x^*)=x^*$ with $D^{B*}=R^A(x^*)$. Write $G(x)=x-F(x)$ and $M(x)=DF(x)=J^B(R^A(x))J^A(x)$. Proofs are in [Appendix B](#two-actor-proofs).
 
 **Theorem 1 (Existence).** If both damage spaces are nonempty, compact and convex, the responses are continuous, and $R^A(K^A)\subseteq K^B,\ R^B(K^B)\subseteq K^A$, a deterrence equilibrium exists.
 
@@ -623,7 +623,7 @@ Theorem 5 gives uniqueness, including asymmetric candidates, and global converge
 [Appendix A](#two-actor-theorems) states the theorems and propositions proved below.
 
 
-**Proof of Theorem 1.** The two inclusions make $F=R^B\circ R^A$ a continuous self-map of $K^A$. Brouwer's theorem ([Mas-Colell, Whinston, and Green, 1995](#ref-mas-colell)) supplies a fixed point $x^*$. Pair it with $R^A(x^*)\in K^B$ to obtain an equilibrium. Conversely, any equilibrium gives a fixed point of $F$. $\square$
+**Proof of Theorem 1.** The two inclusions make $F$ a continuous self-map of $K^A$. Brouwer's theorem ([Mas-Colell, Whinston, and Green, 1995](#ref-mas-colell)) supplies a fixed point $x^*$. Pair it with $R^A(x^*)\in K^B$ to obtain an equilibrium. Conversely, any equilibrium gives a fixed point of $F$. $\square$
 
 **Proof of Theorem 2.** The chain rule gives $DG(x^*)=I_n-M(x^*)$. By (6), the inverse function theorem gives a neighborhood in which $G$ is one-to-one. Its zero there gives the locally unique equilibrium pair. $\square$
 

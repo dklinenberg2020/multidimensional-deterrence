@@ -3,6 +3,7 @@
 Research repository for extending empirical deterrence response curves to multiple damage dimensions and conflict actors.
 
 - Theory manuscript ([PDF](Multidimensional_Deterrence_Theory.pdf) · [Markdown](Multidimensional_Deterrence_Theory.md))
+- Coauthor briefing ([PowerPoint](research/presentation/Deterrence_Coauthor_Briefing.pptx) · [PDF](research/presentation/Deterrence_Coauthor_Briefing.pdf))
 - [Research log and country assessments](research/research-log.md)
 - [Conflict data inventory and limitations](research/conflict-data-review.md)
 - [Ranked options for new datasets](research/new-dataset-options.md)
