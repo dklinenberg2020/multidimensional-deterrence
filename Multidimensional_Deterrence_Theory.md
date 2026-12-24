@@ -1,242 +1,507 @@
-# Multidimensional Deterrence Curves
+---
+title: "Multidimensional Deterrence Curves"
+subtitle: "Strategic Adjustment with Multiple Actors and Outcomes"
+author:
+  - 'Danny Klinenberg`\tabularnewline[4pt]{\small\shortstack[c]{University of California Institute\\on Global Conflict and Cooperation}}`{=latex}'
+  - 'Eli Berman`\tabularnewline[4pt]{\small\shortstack[c]{Department of Economics\\UC San Diego}}`{=latex}'
+  - 'Esteban Klor`\tabularnewline[4pt]{\small\shortstack[c]{Department of Economics\\Hebrew University of Jerusalem}}`{=latex}'
+author-meta: "Danny Klinenberg; Eli Berman; Esteban Klor"
+date: December 24, 2026
+block-headings: true
+colorlinks: true
+linkcolor: blue!60!black
+urlcolor: blue!60!black
+abstract: |
+  Deterrence curves characterize equilibrium and adjustment by describing how each actor responds to the harm it experiences. We extend the scalar framework to any finite number of actors and outcomes, allowing responses across outcomes and simultaneous, sequential, or grouped moves. The derivative of a full round is the ordered product of the update Jacobians. With two alternating actors and one outcome, this gives the familiar product of two response slopes. In the general case, feedback can pass through several outcomes or actors, so stable bilateral interactions can coexist with an unstable system. Move schedules under which every actor updates once share the same equilibria and can differ in local stability. French retail fuel pricing illustrates how to use the framework with observed actions. The fitted responses connect diesel and gasoline cuts across brands. Including those cross-fuel links increases the estimated persistence of disturbances at supported fixed points of the pricing response model.
+header-includes:
+  - |
+    ~~~{=latex}
+    \usepackage{setspace}
+    \AtBeginDocument{\doublespacing\hypersetup{bookmarksdepth=3}}
+    \usepackage{pdfpages}
+    \usepackage{needspace}
+    ~~~
+---
 
-*Draft dated December 16, 2026*[^ai-disclosure]
+**JEL classifications** C62, C63, L13, L81\
+**Keywords** deterrence curves, strategic responses, equilibrium stability, move schedules\
+[Works Cited](#works-cited)
 
-**Draft warning.** Everything after Section 5 has yet to be thoroughly vetted. [Appendix A](#two-actor-theorems) and [Appendix B](#two-actor-proofs) are pending author validation.
+*Draft status.* The empirical application and appendices have yet to be thoroughly vetted. [Appendix A](#two-actor-theorems) and [Appendix B](#two-actor-proofs) are pending author validation.[^ai-disclosure]
 
-[^ai-disclosure]: **Acknowledgments and AI disclosure.** In December 2026, [OpenAI ChatGPT](https://chatgpt.com/) and [Codex](https://openai.com/codex/) helped draft and revise text, develop and check derivations, and write the code for the illustrative figures. Codex used GPT-6 for this disclosure on December 17. The authors are responsible for the manuscript.
-
-## 1. What happens after one side responds?
-
-Suppose an interaction has settled into a pattern. Each side responds to the damage it suffers, and the two responses bring the interaction back to the same levels. A *round* is one pass through the move schedule, with each actor updating once. Here A moves and B responds. After a small increase in damage, do successive rounds restore the old pattern or carry the interaction away from it? That is the question we mean by *local stability*.
-
-Start with the case in Berman et al. (2026): two sides and one measure of damage. Put the damage suffered by A on the horizontal axis and the damage suffered by B on the vertical axis. A's response tells us how far to move vertically. B's response tells us how far to move horizontally. At the intersection, neither move changes the damage levels. The same pair of damage levels is an equilibrium in both panels of Figure 1. In the left panel, alternating responses bring the interaction back toward the intersection. In the right panel, the responses move it away. A’s response is identical in the two panels. What changes is how much of one side’s response comes back through the other side.
-
-![Two response curves with the same equilibrium. Solid teal is A’s response, dashed rust is B’s response, and the arrows show successive responses after a small deviation. The deviation shrinks on the left and grows on the right.](research/theory/figures/two-player-response-curves.png){width=85% fig-alt="Two panels show response curves crossing at the same damage levels. Arrows move toward the intersection on the left and away from it on the right."}
-
-**Figure 1. The same equilibrium can be stable or unstable.** *Illustrative model.* Both panels use hypothetical response curves chosen to intersect at the same point. A's response slope is 1.2 in both panels. B's slope is 0.5 on the left and 1.1 on the right, measured as the change in damage suffered by A per unit of damage suffered by B. B's curve is drawn with its input on the vertical axis.
-
-\newpage
-
-## 2. More outcomes and more actors
-
-The same question arises when there is more than one way to respond. Consider two fuel retailers that can change the price of diesel and regular gasoline. A diesel cut could prompt a rival to cut gasoline, which can in turn induce another diesel cut.
-
-Adding an actor opens another route. In Figure 2, A responds to C, B responds to A, and C responds to B. When A moves, then B, then C, the change returns to C about a third larger. Every two-actor pair has a zero reciprocal slope product, since each pair lacks a return link. The return path runs through all three actors.
-
-![A three-actor feedback loop from C through A and B back to C.](research/theory/figures/three-actor-feedback-loop.png){width=84% fig-alt="Three arrows form a loop from C to A to B and back to C. Each arrow is labeled 1.1."}
-
-**Figure 2. A shock can return through three actors.** *Illustrative model.* Each link has an assumed response slope of 1.1. After A, B, and C respond in sequence, C's deviation is $1.1^3=1.331$ times its starting value.
-
-The test is the same in each case. Follow a small deviation through a full update and ask whether repeated updates damp it. With more outcomes or actors a deviation has several components, so we need a matrix to track where each component goes.
-
-\newpage
-
-## 3. From the picture to a stability test
-
-### 3.1 One outcome: what comes back after a round?
-
-Let $D^A$ be the damage A suffers and $D^B$ the damage B suffers. A's response $R^A$ determines the damage B suffers. B's response $R^B$ takes that new value and determines the damage A suffers at the start of the next round.
-
-We index the dynamics in *action space*, with one index per action. Let $D^j_a$ be the latest damage suffered by actor $j$ just after action $a$. A moves at $a$, using the damage $D^A_{a-1}$ from B's preceding action. B responds at $a+1$, completing the round.
-
-$$
-D^B_a=R^A(D^A_{a-1}),\qquad
-D^A_{a+1}=R^B(D^B_a)=R^B\bigl(R^A(D^A_{a-1})\bigr).
-$$
-
-At the intersection of the two curves, one full round brings A back to the same damage level. Start with a small deviation $h=D^A_{a-1}-D^{A*}$. At action $a$, A passes on approximately $(R^A)'(D^{A*})h$ to B. B's response then gives
-
-$$
-D^A_{a+1}-D^{A*}\simeq(R^B)'(D^{B*})\,(R^A)'(D^{A*})\,h.
-$$
-
-Small deviations die out when the absolute value of the slope product is below one.
-
-In Figure 1, the slope product has modulus below one in the left panel and above one in the right. So a small deviation shrinks on the left and grows on the right, even though both panels have the same equilibrium damage levels. This is the scalar stability argument in Berman et al. (2026, Section 2.2 and Figure 1).
-
-The product follows the change that returns to A. We can also track both damage levels after each move. That gives us the update matrices we will use when several players or outcomes can carry a shock forward.
+[^ai-disclosure]: **AI disclosure.** In December 2026, OpenAI’s ChatGPT and Codex assisted with drafting, derivations, and illustrative figures. On December 20 and 22, Codex used GPT-6 to help develop the fuel application and profit appendix, including code for action histories, quote benchmarks, and pooled estimates. On December 23, Codex used GPT-6 to restructure the manuscript and check reported quantities against saved estimates. The authors are responsible for the manuscript.
 
 \newpage
 
-### 3.2 Generalizing the theory
+## 1. Introduction {#introduction}
 
-Keep the latest damage levels in the order $(D^A,D^B)$. A moves at $a$ and B responds at $a+1$.
+When one actor responds to harm, the consequences of its response become inputs to the next actor's decision. The resulting chain can die out or amplify a disturbance. [Berman et al. (2026)](#ref-berman) study this process in the Gaza–Israel conflict using two alternating deterrence curves. Each actor responds to the damage it experiences, and the intersection of the two curves gives an equilibrium. Near that point, the product of the two slopes measures how much of a disturbance returns after one round.
 
-**A moves first.** At action $a$, A sets $D_a^B=R^A(D^A_{a-1})$ and carries $D^A_{a-1}$ forward. The Jacobian of this move is
+Real interactions may involve several kinds of harm and more than two actors. A response to harm in one dimension can change an outcome in another. A third actor's response can return a disturbance to its origin even when there is little direct feedback between any two actors. The order in which actors move determines which responses can be transmitted within a round. These features raise a common question. How should we combine individual response curves to determine the equilibrium and stability of the full interaction?
+
+We extend the response-curve framework to any finite number of actors and outcomes. Each actor is represented by a response function into its own block of outcomes. It may choose a common move observed by all rivals or separate moves directed at different rivals. A schedule divides a round into ordered groups of actors that update together. The Jacobian of each update records the derivatives of the actors who move and carries forward the values of the actors who wait. The ordered product of these matrices gives the derivative of the full round, and its eigenvalues determine local stability away from the unit-circle boundary. We show explicitly how this construction reduces to the original slope product with two alternating actors and one outcome.
+
+The extension separates two properties of deterrence. The fixed point determines the levels of harm across actors and outcomes. Local stability describes what happens after a small disturbance to those levels. The schedules studied here have the same fixed points when every actor updates once, but a common equilibrium can attract under one schedule and repel along some directions under another. Even when each bilateral system contracts, a response chain involving additional actors can destabilize the full system. Contracting directions can also involve several outcomes at once, which matters for interpreting partial stability.
+
+We illustrate the method with 286,185 timestamped brand actions in French retail fuel markets. Diesel and E10 give two outcomes and local brand rosters vary across markets. We estimate the individual response slopes, test for cross-fuel responses, and use the estimated Jacobians to assess market-level adjustment. The fitted cross-fuel slopes are positive on average, and removing those terms from the fitted system lowers its estimated persistence. This example uses posted price changes and illustrates the steps from observed moves to equilibrium and stability.
+
+[Sections 2](#framework) and [3](#properties) develop the theory, starting from the scalar case. [Section 4](#fuel-application) works through the pricing example, including the inference on individual response channels and the application of the stability test. [Appendices A](#two-actor-theorems), [B](#two-actor-proofs), [C](#two-dimensional-case), and [D](#general-actor-results) give the formal results, proofs, and examples.
+
+## 2. The response-curve framework {#framework}
+
+### 2.1 Two actors and one outcome {#scalar-response}
+
+Let $D_a^j$ be the damage suffered by actor $j$ immediately after action $a$. Actor A moves at $a$ in response to $D_{a-1}^A$. Actor B responds at $a+1$. A *round* is one pass through the move schedule, with each actor updating once.
+
+$$
+D_a^B=R^A(D_{a-1}^A),\qquad
+D_{a+1}^A=R^B(D_a^B)=R^B\bigl(R^A(D_{a-1}^A)\bigr).
+$$
+
+The two curves intersect at $(D^{A*},D^{B*})$ when each actor’s choice reproduces the other’s input. To see why slopes govern stability, start slightly away from this intersection. A’s slope converts the initial deviation into a change in damage to B. B’s slope converts that change back into a deviation in damage to A. The factor multiplying the original deviation to first order is $(R^B)'(D^{B*})(R^A)'(D^{A*})$. [Berman et al. (2026, Section 2.2)](#ref-berman) obtain contraction when
+
+$$
+\left|(R^B)'(D^{B*})(R^A)'(D^{A*})\right|<1.
+$$
+
+[Figure 1](#reciprocal-response-figure) holds the intersection fixed and changes a slope. The successive responses return toward the equilibrium in the left panel and move away in the right panel.
+
+~~~{=latex}
+\par\noindent\begin{minipage}{\linewidth}
+\phantomsection\label{reciprocal-response-figure}
+~~~
+
+![Reciprocal response curves with paths returning to or moving away from the same intersection.](research/theory/figures/two-player-response-curves.png){width=94% fig-alt="The two panels share an equilibrium. In the left panel successive responses converge to it. In the right panel they diverge."}
+
+~~~{=latex}
+\begin{singlespace}\itshape\let\emph\textit
+~~~
+
+**Figure 1. The same equilibrium can be stable or unstable.** *Illustrative model.* Solid teal is A’s response, dashed rust is B’s response, and the arrows trace successive moves. A’s slope is 1.2 in both panels. B’s slope is 0.5 on the left and 1.1 on the right, giving full-round slopes of 0.6 and 1.32.
+
+~~~{=latex}
+\end{singlespace}
+\end{minipage}\par
+~~~
+
+### 2.2 Generalizing the theory
+
+Keep both damage levels in the state, ordered as $(D^A,D^B)$. At $a$, actor A changes $D_a^B$ and leaves $D_a^A=D_{a-1}^A$. The Jacobian $H_{\{A\}}$ records how each quantity after the move varies with each quantity before the move.
 
 $$
 H_{\{A\}}=
 \begin{pmatrix}
-1&0\\
-(R^A)'(D^A_{a-1})&0
-\end{pmatrix}.
+\dfrac{\partial D^A_a}{\partial D^A_{a-1}} &
+\dfrac{\partial D^A_a}{\partial D^B_{a-1}}\\[5pt]
+\dfrac{\partial R^A(D^A_{a-1})}{\partial D^A_{a-1}} &
+\dfrac{\partial R^A(D^A_{a-1})}{\partial D^B_{a-1}}
+\end{pmatrix}
+=\begin{pmatrix}1&0\\(R^A)'(D^A_{a-1})&0\end{pmatrix}.
 $$
 
-The $1$ carries a change in $D^A$ forward one-for-one. The slope below it gives the effect on A's response. Changes in the old $D^B$ disappear when A replaces it, giving the second column of zeros.
-
-**B responds.** At action $a+1$, B sets $D^A_{a+1}=R^B(D^B_a)$ and carries $D^B_a$ forward. The Jacobian of this move is
+The $1$ carries $D^A$ forward. The zero column shows that any variation in the previous $D^B$ disappears when A replaces it. At $a+1$, B carries $D^B_a$ forward and changes $D^A_{a+1}=R^B(D^B_a)$. Write $J^A=(R^A)'(D^{A*})$ and $J^B=(R^B)'(D^{B*})$ at equilibrium. In the product, A’s update acts first and therefore appears on the right.
 
 $$
-H_{\{B\}}=
-\begin{pmatrix}
-0&(R^B)'(D^B_a)\\
-0&1
-\end{pmatrix}.
+J_{\mathrm{round}}=H_{\{B\}}H_{\{A\}}
+=\begin{pmatrix}0&J^B\\0&1\end{pmatrix}
+ \begin{pmatrix}1&0\\J^A&0\end{pmatrix}
+=\begin{pmatrix}J^BJ^A&0\\J^A&0\end{pmatrix}.
 $$
 
-**One full round.** Write $J^A=(R^A)'(D^A_{a-1})$ and $J^B=(R^B)'(D^B_a)$ for the two slopes. A's matrix acts first, so it goes on the right.
+The eigenvalues are $J^BJ^A$ and zero. Keeping the full state adds one direction that is overwritten in the first move. Requiring both eigenvalues to lie inside the unit circle recovers the scalar slope condition exactly.
+
+### 2.3 Two actors and several outcomes
+
+Let the damage suffered by actor $j$ have $n$ components.
 
 $$
-J_{\rm round}=H_{\{B\}}H_{\{A\}}
-=
-\begin{pmatrix}0&J^B\\0&1\end{pmatrix}
-\begin{pmatrix}1&0\\J^A&0\end{pmatrix}
-=
-\begin{pmatrix}J^BJ^A&0\\J^A&0\end{pmatrix}.
+D^j=(D_1^j,\ldots,D_n^j)^\top\in\mathbb R_+^n.\tag{1}
 $$
 
-**Follow a shock.** At equilibrium, evaluate $J^A$ at $D^{A*}$ and $J^B$ at $D^{B*}$. If A suffers $h$ extra, its move passes approximately $J^A h$ to B. B's response passes approximately $J^B J^A h$ back to A. That is the first column of $J_{\rm round}$ multiplied by $h$:
-
-$$
-J_{\rm round}
-\begin{pmatrix}h\\0\end{pmatrix}
-=
-\begin{pmatrix}J^B J^A h\\J^A h\end{pmatrix}.
-$$
-
-The matrix is triangular, so its eigenvalues are $J^B J^A$ and zero. Small shocks die out if the slope product has modulus below one.
-
-### 3.3 Several outcomes: each response has several slopes
-
-With several outcomes, each of the two slopes in the worked example becomes a matrix. Let $j$ index the actor who suffers damage and $n$ denote the number of outcomes. The damage vector and the two response functions are
-
-$$
-D^j=(D_1^j,\ldots,D_n^j)^\top\in\mathbb R_+^n,\tag{1}
-$$
+The response curves now take vectors into vectors.
 
 $$
 D^B=R^A(D^A),\qquad D^A=R^B(D^B).\tag{2}
 $$
 
-An equilibrium can still be found by asking what returns to A after A moves and B responds. Write $F$ for that round. Solve
+At equilibrium, the response returning to A reproduces its input.
 
 $$
 F(D^{A*})-D^{A*}=0,\qquad F=R^B\circ R^A.\tag{3}
 $$
 
-Then $D^{B*}=R^A(D^{A*})$. The difference from the scalar case is what each player does with a small change. For instance, an increase in outcome 1 can change both the outcome-1 and outcome-2 responses. It gives us a column of slopes. Stack the columns for all inputs and call the resulting matrix $J^j$:
+The B component is $D^{B*}=R^A(D^{A*})$. Each response has a Jacobian
 
 $$
 J_{k\ell}^j(D^j)=\frac{\partial R_k^j(D^j)}{\partial D_\ell^j}.\tag{4}
 $$
 
-Rows are outcomes the actor generates. Columns are outcomes the actor experiences. The diagonal gives the response within the same outcome. An off-diagonal entry gives a response in a different outcome. Either kind of slope can be positive or negative. This lets the data distinguish, for example, whether a rival's diesel price cut induces a deeper gasoline cut or a smaller one.
-
-Keep the state in the order $(D^A,D^B)$ from the worked example. Evaluate $J^A$ at $D^{A*}$ and $J^B$ at $D^{B*}$. In the update Jacobians, the scalar slopes become $n\times n$ matrices, the ones become identity blocks, and the zeros become zero blocks:
+Rows index outcomes the actor generates and columns index outcomes it experiences. Diagonal elements measure same-outcome responses. Off-diagonal elements measure cross-outcome responses. Either type of derivative can have either sign. In state order $(D^A,D^B)$, the scalar entries become $n\times n$ blocks evaluated at equilibrium.
 
 $$
 H_{\{A\}}=\begin{pmatrix}I_n&0\\J^A&0\end{pmatrix},
-\qquad
-H_{\{B\}}=\begin{pmatrix}0&J^B\\0&I_n\end{pmatrix},
-\qquad
-J_{\rm round}=H_{\{B\}}H_{\{A\}}
-=\begin{pmatrix}J^BJ^A&0\\J^A&0\end{pmatrix}.
+\quad H_{\{B\}}=\begin{pmatrix}0&J^B\\0&I_n\end{pmatrix},
+\quad J_{\mathrm{round}}=\begin{pmatrix}J^BJ^A&0\\J^A&0\end{pmatrix}.\tag{5}
 $$
 
-Each $H$ and $J_{\rm round}$ is $2n\times 2n$. As before, A overwrites the old $D^B$. This time that gives a whole block of zero columns. The top-left block maps a deviation in A's damage from before A's move to after B's response:
+The spectrum consists of the eigenvalues of $M=J^BJ^A$ together with $n$ additional zeros. Cross-outcome derivatives enter the product even when the marginal responses along each individual outcome would predict contraction on their own. [Appendix B](#two-actor-proofs) gives counterexamples in both directions. [Appendix C](#two-dimensional-case) gives the two-outcome trace and determinant conditions.
+
+### 2.4 Any number of actors and outcomes
+
+There are $N\geq2$ actors, each with a move vector $x_i$. The full state is $X=(x_1,\ldots,x_N)$ and has dimension $m=\sum_i m_i$, where $m_i$ is the length of actor $i$’s move vector. When actors each choose $d$ outcomes visible to all rivals, $m=Nd$. If each actor directs a separate $d$-vector to every rival, $m=N(N-1)d$. Let $R_i(X;s)$ be actor $i$’s response at background conditions $s$, such as market membership or wholesale costs. We hold these conditions fixed within a round.
+
+A move schedule partitions the actors into ordered groups $S_1,\ldots,S_q$. Given the incoming state, all members of group $S_r$ update simultaneously using that state. Other actors carry their values forward. Write $U_{S_r}$ for that operation. The round map is
 
 $$
-\Delta D_{a+1}^A\simeq M\Delta D_{a-1}^A,\qquad
-M=J^B(D^{B*})J^A(D^{A*}).\tag{5}
-$$
-
-This is the same calculation as multiplying two slopes. The multiplication now adds up the routes by which a change can return to A. An increase in outcome 1 can return through outcome 1 at B or through outcome 2 at B.
-
-After $k$ rounds, multiplying the initial pair of deviations by $J_{\rm round}^k$ gives the linearized change in both damage vectors. The full matrix has the eigenvalues of $M$ and $n$ additional zeros. Along an eigenvector, each round scales the deviation by its eigenvalue $\lambda$. If every eigenvalue has $|\lambda|<1$, all sufficiently small deviations stay nearby and converge back for a smooth response map at an interior equilibrium. One eigenvalue outside the unit circle is enough for instability. With spectral radius exactly one, curvature or higher-order terms can determine stability. Section 5 compares the five equilibrium types.
-
-## 4. Who moves when?
-
-In Figure 2 the change makes it back to C in a single round because A sees C's earlier move, B sees A's new move, and C sees B's new move. If everyone moves at the same time, B sees the *old* move by A and the change takes three simultaneous updates to get back to C. Timing can also change the stability conclusion. Figure 3 keeps the response functions and the equilibrium fixed. Each player moves in the opposite direction from a rival's move, by 0.6 units per unit of change. If all three respond to the old state, their adjustments reinforce a common swing. If they move in order, each later player can respond to adjustments already made, and the swings die out.
-
-![Distance from a common equilibrium after a joint shock, under two update schedules.](research/theory/figures/same-equilibrium-different-timing.png){width=90% fig-alt="The simultaneous path grows from one to more than three times its initial distance, while the sequential path converges to zero."}
-
-**Figure 3. Timing can change stability at the same equilibrium.** *Illustrative model.* Both paths are simulated using an assumed response slope of $-0.6$ to each rival and the same starting deviation for all three players. Each point follows one update of all players, either simultaneously or sequentially in the order A, B, C. The derivation is in Appendix D.
-
-### 4.1 A full update with any number of players
-
-Let $N\ge2$ and $d\ge1$ be arbitrary integers. For each ordered pair $i\ne j$, let $z^{ij}\in\mathbb R^d$ describe the outcomes actor $i$ generates for actor $j$. For damage outcomes these coordinates are nonnegative. Signed outcomes can represent changes in posted prices. Hold the conditions $s$ fixed throughout the analysis. Write $x_i=(z^{ij})_{j\ne i}$ for actor $i$'s outgoing block, and stack the blocks as $X=(x_1,\ldots,x_N)$. The state has $m=N(N-1)d$ coordinates when each sender–recipient link is recorded separately. When each actor makes one move vector observed by all its rivals, write $x_i\in\mathbb R^d$ instead and $m=Nd$. The results below allow either representation and, more generally, blocks of sizes $m_i$ with $m=\sum_i m_i$.
-
-Each actor has a response function $R_i(X;s)$ with output in its own block. In the directed model, $R_i$ can condition separately on all incoming vectors $z^{ki}$ for $k\ne i$. For example, the response to outcome $\ell$ can depend on which rival generated it, and actor $i$ can direct its response to a different recipient or outcome $k$. If behavior depends on previous rounds, retain the relevant history in the state and specify how it updates.
-
-An equilibrium satisfies $x_i^*=R_i(X^*;s)$ for every $i$. A round applies the groups $S_1,\ldots,S_q$ in order, with each actor belonging to exactly one group. The update $U_S$ replaces the blocks of actors in $S$ with their responses to the state at the start of that update. It carries the other blocks forward. Within a group, everyone sees the same starting state. The full-round map is
-
-$$
-\Phi=U_{S_q}\circ\cdots\circ U_{S_1}.
+X^{(0)}=X,\qquad X^{(r)}=U_{S_r}(X^{(r-1)}),\quad
+\Phi(X;s)=X^{(q)}.
 \tag{G.1}
 $$
 
-A group containing everyone gives the simultaneous response map $\mathcal R(X;s)=(R_1(X;s),\ldots,R_N(X;s))$. Groups of one actor give sequential moves, and groups of different sizes let some actors move together before others respond. These schedules share the same equilibria. A joint solution leaves every group update unchanged. If a full round returns to its starting state, each actor's block must already have returned to its starting value at its only update. Appendix D gives the argument.
+One group containing everyone gives the simultaneous response map $\mathcal R(X;s)$. Singleton groups give sequential moves. A response equilibrium satisfies $x_i^*=R_i(X^*;s)$ for all $i$. Because each actor updates exactly once, every schedule in this class has the same fixed points. If the state returns to itself after a round, each block must have reproduced its starting value at its sole update. It follows that the intermediate states were all $X^*$. [Appendix D](#general-actor-results) proves this and shows how to add earlier actions to the state.
 
-### 4.2 The Jacobian of a round
-
-Write $J_{ij}=\partial R_i/\partial x_j$ at $X^*$, holding $s$ fixed. Rows index components of actor $i$'s response and columns index components of actor $j$'s move. The $m_i\times m_j$ block records how actor $i$ responds to actor $j$. In the directed model, the derivative of $R_k^{ij}$ with respect to $z_\ell^{uv}$ is zero unless $v=i$ and $u\ne i$ when responses condition only on incoming outcomes. In the one-vector-per-actor model, a diesel response to another actor's gasoline move is an off-diagonal entry within a rival's block.
-
-The $H$ matrices in Sections 3.2 and 3.3 each update one actor's block. For a group $S$, the full-state Jacobian is $H_S=DU_S(X^*)$. For every actor $i$ in the group, put the response derivatives $(J_{i1},\ldots,J_{iN})$ in block row $i$. The other block rows are the corresponding rows of the identity, which carry forward those actors' moves. The chain rule gives the **full-round Jacobian**
+Write $J_{ij}=\partial R_i(X^*;s)/\partial x_j$. This $m_i\times m_j$ block records how the components of actor $i$’s response vary with actor $j$’s move. To form $H_S=DU_S(X^*)$, insert $(J_{i1},\ldots,J_{iN})$ in block row $i$ if $i\in S$. Use the corresponding identity rows for actors who wait. The chain rule gives
 
 $$
-J_{\rm round}=D\Phi(X^*)=H_{S_q}\cdots H_{S_1}.
+J_{\mathrm{round}}=D_X\Phi(X^*;s)=H_{S_q}\cdots H_{S_1}.
 \tag{G.2}
 $$
 
-For example, when A and B move together and C responds next, $J_{\rm round}=H_{\{C\}}H_{\{A,B\}}$. When everyone moves together, $J_{\rm round}=(J_{ij})_{i,j=1}^N$. With rival-only responses, each actor's own diagonal block of this simultaneous matrix is zero.
+After $k$ rounds, the first-order propagation of an initial deviation $\Delta X_0$ is $J_{\mathrm{round}}^k\Delta X_0$. With a single simultaneous update, this is ordinary iteration of the joint response Jacobian. With several groups, the multiplication allows a later mover’s response to incorporate all earlier moves in the round.
 
-A small deviation is passed through the successive updates. After $k$ rounds its linear approximation is $J_{\rm round}^k\Delta X_0$. At a smooth interior fixed point, $\rho(J_{\rm round})<1$ guarantees local asymptotic stability, $\rho(J_{\rm round})>1$ implies instability, and $\rho(J_{\rm round})=1$ generally requires higher-order analysis. Contracting and expanding modes can involve several actors and outcomes at once. Appendices A and D give conditions for uniqueness, convergence from a larger set of starting points, and how equilibrium changes when the underlying conditions change.
+For example, let B respond to A, C to B, and A to C. With one outcome and respective slopes $b$, $c$, and $a$, a simultaneous three-round loop returns the initial deviation multiplied by $abc$. Each bilateral system has a zero reciprocal slope product. The three-actor system is unstable if $|abc|>1$. More generally, even the stability classification can depend on whether actors move together or sequentially. [Appendix D.1](#schedule-examples) constructs such a case at the same fixed point.
+
+## 3. Equilibrium and its interpretation {#properties}
+
+### 3.1 Existence, computation, and local stability {#local-stability}
+
+Continuity and invariance of a nonempty compact convex feasible set are sufficient for a fixed point. For an affine joint response $\mathcal R(X;s)=c+B X$, where $c$ stacks the intercepts and $B$ stacks the slopes, an invertible $I_m-B$ gives $X^*=(I_m-B)^{-1}c$, provided the solution lies in the feasible set. With nonlinear responses we solve $\mathcal R(X;s)-X=0$ and evaluate the derivatives separately at each solution. The residual derivative $I_m-D_X\mathcal R$ governs whether a solution is regular. The response derivative in (G.2) governs adjustment around that solution. An overwritten state can yield a zero eigenvalue of $J_{\mathrm{round}}$ while the equilibrium remains regular.
+
+**Proposition (local adjustment).** Suppose the round map is continuously differentiable near an interior equilibrium. If $\rho(J_{\mathrm{round}})<1$, the equilibrium is locally asymptotically stable. If $\rho(J_{\mathrm{round}})>1$, it is unstable. At $\rho(J_{\mathrm{round}})=1$, the linear test is generally inconclusive.
+
+For the first claim, choose an induced norm in which the operator norm of $J_{\mathrm{round}}$ is strictly less than one. Continuity gives the same strict bound in a small neighborhood, and repeated rounds contract toward the fixed point. For the second claim, a mode outside the unit circle implies local instability of the nonlinear fixed point. [Appendix B](#two-actor-proofs) gives the formal argument. Local stability allows for temporary amplification when modes are nonorthogonal ([Trefethen and Embree, 2005](#ref-trefethen)). A global convergence claim requires further restrictions, such as a uniform contraction bound on an invariant domain. Multiple roots can have different local stability and basins of attraction.
+
+\Needspace{19\baselineskip}
+
+**Table 1. Equilibrium classification by the full-round Jacobian**
+
+| Classification | Eigenvalue moduli | Local implication |
+| --- | --- | --- |
+| Fully stable | All below one | All sufficiently small disturbances eventually die out. |
+| Partially stable (saddle) | Some below and some above one, none on the unit circle | Disturbances on the stable manifold die out. Others can escape. |
+| Fully unstable (repeller) | All above one | Any nonzero disturbance sufficiently close to the equilibrium eventually leaves a small neighborhood. |
+| Critical | Some equal to one, none above one | Higher-order responses can produce return, persistence, or divergence. |
+| Critical and unstable | Some equal to one and some above one | The expanding modes establish instability. |
+
+At a critical equilibrium, the cubic term can decide the outcome. The maps $z\mapsto z-\tfrac12 z^3$, $z\mapsto z+\tfrac12 z^3$, and $z\mapsto z$ have the same derivative at zero. For small deviations they yield return, divergence, and persistence, respectively. At a boundary, the relevant perturbations must be feasible.
+
+Partial stability refers to modes of the full system. These modes can mix actors and outcomes. When a contracting invariant subspace is aligned with a particular outcome, disturbances confined to it can die out even if other disturbances grow. That dynamic property is distinct from the level of deterrence at equilibrium. In a damage application, complete deterrence means all equilibrium damage coordinates equal zero. Selective deterrence means some are zero and others are positive.
+
+### 3.2 Equilibrium comparative statics and move order {#equilibrium-comparative-statics}
+
+Along a regular branch, the inverse of the fixed-point residual derivative $I_m-D_X\mathcal R$ maps a direct response change into the total equilibrium change. [Appendix D](#general-actor-results) derives this result. The once-per-round schedules share the branch and its comparative statics. Their rates of return can differ because their full-round derivatives depend on update order.
+
+\Needspace{7\baselineskip}
+
+## 4. Worked application to French retail fuel markets {#fuel-application}
+
+The framework requires a choice of actors and outcomes, evidence on the sequence of actions, and a response function for each actor. We illustrate these steps with retail fuel pricing. We treat local brands as the actors and signed diesel and E10 cuts as their outcomes. The timing of postings lets us construct rival histories and compare stability under alternative update schedules. A fixed point is a pattern of cuts that the fitted responses reproduce. Because each observed cut uses the preceding quote as its reference, a nonzero fixed point in cuts can correspond to continuing changes in price levels.
+
+### 4.1 Pricing interpretation {#pricing-interpretation}
+
+Dynamic models show how move timing can sustain price cycles ([Maskin and Tirole, 1988](#ref-maskin)). Empirical studies distinguish cycles from sticky or cost-based pricing and examine price leadership ([Noel, 2007](#ref-noel), [Lewis, 2012](#ref-lewis)). In France, [Gautier and Le Saout (2017)](#ref-gautier) study station-level price adjustment and [Chamayou and Le Saout (2016)](#ref-chamayou) study nearby stations' responses to rebranding and lower prices. The two-fuel application uses posted moves to estimate how adjustment travels across products and rivals.
+
+For a firm setting a vector of prices $p_i$, let $\pi_i(p_i,p_{-i};z)$ be current profit with demand and cost shifters $z$. Suppose the firm chooses an interior best response at an update, taking other prices as given. Let $K_i=D^2_{p_i p_i}\pi_i$ be the own-price Hessian and $C_{ij}=D^2_{p_i p_j}\pi_i$ the effect of rival $j$’s prices on $i$’s marginal profits. Differentiating the first-order condition gives the best-response block $-K_i^{-1}C_{ij}$. A cross-fuel coefficient can reflect either a cross-fuel effect on marginal profit or interaction among the firm’s own prices through $K_i^{-1}$.
+
+For smooth profit and fixed price references, the first-order expansion yields local linear responses in signed cuts. Second-order terms yield squares and products of rivals’ moves, including interactions across distinct rivals. [Appendix E](#profit-best-responses) derives both expansions and gives a demand example in which the additive quadratic used below is exact. The restriction that rival contributions enter additively, and the use of equal rival weights, enter the empirical specification separately.
+
+### 4.2 Data {#data}
+
+\Needspace{5\baselineskip}
+
+#### 4.2.1 Source and measurement
+
+The national archive contains 64,836,657 original price records and 19,522 station identifiers across the 20 annual files from January 2007 through December 6, 2026. The posted prices cover six fuel grades. We focus on Gazole (diesel) and SP95-E10 (E10 gasoline), using the original local posting clocks. The price ledger harmonizes units and retains unchanged postings, which can corroborate a quote without constituting a move. When multiple values disagree at the same station, fuel and clock, we flag the quote as ambiguous. The original records, including station metadata and stockout and closure declarations, remain traceable to the annual source files. [French government fuel-price archive](https://www.prix-carburants.gouv.fr/rubrique/opendata/)
+
+\Needspace{11\baselineskip}
+
+**Table 2. Source variables and their use**
+
+| Source field or record | Use in the analysis |
+| --- | --- |
+| Station ID, latitude, longitude, address, municipality and postcode | Link outlet records and construct geographic markets. |
+| Fuel ID and grade, local posting clock, raw price | Identify diesel and E10, order reported changes, and express levels and changes in common units. |
+| Stockout and closure records, including available clocks | Preserve source declarations for coverage audits. |
+| Station hours, services and other XML metadata | Preserve source records for replication. |
+| Station name, brand and matched coordinates from the external directory | Assign local brand labels to matched outlets. |
+
+The source data distinguish stations by ID, while the actors in our analysis are local brand labels. We assign labels using a December 2026 station directory from Chiffrex and OpenStreetMap. Matches require a unique label by station ID and coordinates within 250 meters. The mapping is retrospective. It does not observe past changes in affiliation or whether the station operator, a franchisee, or a central office controls the price. [Station-name and brand directory](https://www.data.gouv.fr/datasets/referentiel-des-noms-et-enseignes-de-stations-service-enrichi-par-openstreetmap/)
+
+\Needspace{5\baselineskip}
+
+#### 4.2.2 Geographic markets and action construction
+
+A market is anchored by two stations with different brand labels. The stations must be mutual nearest neighbors and between 0.3 and 3 kilometers apart. Each endpoint’s next closest neighbor must be at least one kilometer farther away than its partner. We form markets by calendar month and require an eligible outlet to have usable diesel and E10 prices on at least ten dates per fuel. We add eligible outlets within three kilometers of the anchor midpoint. A station qualifying for several markets joins the nearest midpoint, with anchor stations assigned to their own market. The pair identifies the recurring geographic market. The roster of eligible brands may vary across months. The screen favors separable local markets with regular reporting.
+
+Within a market-month, we group consecutive station price changes by the same brand when no rival intervenes and the gap between successive postings is at most two hours. For each fuel we sum the changes, divide by the number of eligible outlets of that brand, and sign the result as a cut in cents per liter. A fuel with no eligible change in a recorded action contributes zero. For example, if one of two eligible outlets cuts diesel by four cents and leaves E10 unchanged, the brand’s action is $(2,0)$. Each action retains its start and end clocks and a crosswalk to the station records. Brands tied at the same reported clock have separate rows and share the incoming history. Posting clocks order actions where they differ. Decision times and what rivals observed remain unmeasured.
+
+The resulting panel spans August 2, 2010 to November 30, 2026. It contains 286,185 actions from 500,869 station–fuel changes at 1,047 stations, representing 44 brand labels and 385 distinct anchors. About three quarters of actions occur from 2022 onward. Of the recorded actions, 184,324 change both fuels and 29,575 occur at cross-brand tied clocks.
+
+\Needspace{10\baselineskip}
+
+**Table 3. Recorded actions by market-month roster size**
+
+| Brands present | Market-months with actions | Brand actions |
+| ---: | ---: | ---: |
+| 2 | 4,430 | 143,981 |
+| 3 | 1,167 | 62,912 |
+| 4 | 483 | 46,911 |
+| 5–7 | 285 | 32,381 |
+| Total | 6,365 | 286,185 |
+
+\Needspace{5\baselineskip}
+
+#### 4.2.3 Episodes, timing, and comparable quotes {#episodes-and-quotes}
+
+An episode ends at a new market-month or after a gap of more than 24 hours between action groups. The two-hour rule defines the unit of observation. The 24-hour rule governs which earlier moves can enter the response history. To inform that choice, we compare whether a rival moves next after a recorded action with whether a rival moves next at the same local clock in the same market one week earlier or later. Under the primary quote-coverage screen, the next-rival probability is 1.31 percentage points higher in the two-to-six-hour window (pointwise 95 percent market-bootstrap interval 0.80–1.87). At longer lags the comparison is sensitive to the coverage rule, and a six-hour episode leaves too few complete histories for the three-brand benchmark. We use six hours for the fast-reply comparison and check sensitivity to a 48-hour episode.
+
+There are 176,876 strictly ordered adjacent transitions between different brands, including 38,488 within two hours. For the cheapest-rival measure we use the lowest rival brand mean price for each fuel, excluding the responding brand. Each eligible outlet among the rival brands must have a valid quote from the preceding 24 hours at the relevant boundary. Among adjacent transitions within two hours, we can calculate the cheapest rival brand price both before and after the initiating move for 16,973 diesel and 15,915 E10 observations. In 5,683 and 5,086 cases, respectively, the initiating brand’s mean price changes while the cheapest rival price stays the same. Those cases give the two price signals different empirical content.
+
+### 4.3 Estimation {#estimation}
+
+\Needspace{5\baselineskip}
+
+#### 4.3.1 Response curves with varying rival rosters {#roster-estimation}
+
+Index a market-month by $m$, its anchor by $b(m)$, and its brand roster by $\mathcal I_m$. The dependent variable $y_{ima}$ is responding brand $i$’s two-fuel cut at recorded action $a$. For a present rival $j$, $x_{jma^-}=(d_{jma^-},e_{jma^-})^\top$ is its latest usable move before the action group. Let $o_{jma}$ indicate that the earlier move is observed, belongs to the episode, and ended at most 48 hours earlier. Set $w_{ijm}=1/(|\mathcal I_m|-1)$ for all present rivals. The vector $z_{ma}$ contains weekday indicators and two time-of-day harmonics. Define $\phi(d,e)=(d,e,d^2,e^2,de)^\top$. We fit
+
+$$
+\begin{aligned}
+y_{ima}={}&\alpha_{i,b(m)}+\Gamma z_{ma}+\eta_i q_{ima}\\
+ &+\sum_{\substack{j\in\mathcal I_m\setminus\{i\}\\o_{jma}=1}}
+ w_{ijm}B_{ij}\phi(x_{jma^-})+\varepsilon_{ima},\\
+q_{ima}={}&\sum_{j\in\mathcal I_m\setminus\{i\}}w_{ijm}(1-o_{jma}).
+\end{aligned}
+\tag{E.1}
+$$
+
+Each row of the $2\times5$ coefficient matrix $B_{ij}$ represents one responding fuel. The brand-by-anchor intercept $\alpha_{i,b(m)}$ allows different local baselines. If A faces B alone, B gets full weight. If A faces B and C, each gets half weight. When C belongs to the roster but lacks a usable move and B’s is observed, B retains its half weight and $q_{ima}$ equals one-half. A brand outside the roster contributes neither a response term nor a missing-history indicator. This lets all recorded actions enter the fit even when some rival histories are incomplete.
+
+We estimate the directed response matrices across markets with partial pooling. In $B_{ij}=B_0+A_i+C_j+D_{ij}$, $B_0$ is the common response and the remaining terms are departures for the responding brand, rival brand, and directed pair. With fitted values from (E.1) on training actions $\mathcal A$, the objective is
+
+$$
+\sum_{(i,m,a)\in\mathcal A}\|y_{ima}-\widehat y_{ima}\|^2
++\lambda_A\sum_i\|A_i\|_F^2
++\lambda_C\sum_j\|C_j\|_F^2
++\lambda_D\sum_{i\ne j}\|D_{ij}\|_F^2.
+\tag{E.2}
+$$
+
+The squared Frobenius norm sums the squared entries of each coefficient matrix. Inputs are scaled in units of five cents per liter for estimation. We penalize pair departures four times as heavily as either brand-level departure. We fit through 2022 and select the common penalty multiplier on 2023–2024. We then use all years to estimate the slopes and equilibrium dynamics at that penalty. [Appendix G](#forecast-diagnostics) describes the separate out-of-time checks.
+
+\Needspace{5\baselineskip}
+
+#### 4.3.2 Marginal responses and tests {#marginal-response-inference}
+
+Write $X$ for the latest two-fuel move of each brand in the local roster. For $i\neq j$, the derivative of the fitted response to brand $j$'s move, with coefficients expressed for inputs in cents per liter, is
+
+$$
+J_{ij,m}(X)=w_{ijm}B_{ij}
+\begin{pmatrix}1&0\\0&1\\2d_j&0\\0&2e_j\\e_j&d_j\end{pmatrix}.
+\tag{E.3}
+$$
+
+The first row and second column measures the additional own diesel cut from a one-cent-per-liter increase in the rival's E10 cut at $(d_j,e_j)$. For example, if the diesel equation's coefficients on $e_j$, $e_j^2$, and $d_je_j$ are $\beta_E$, $\beta_{EE}$, and $\beta_{DE}$, this derivative is $w_{ijm}(\beta_E+2\beta_{EE}e_j+\beta_{DE}d_j)$. The linear coefficient alone gives the unweighted slope at zero cuts. The derivative can vary with the size and mix of the rival's cuts.
+
+We summarize the pooled fit by evaluating (E.3) at each observed action–rival history with a usable rival move and taking the mean for each of the four fuel combinations. These are changes in the conditional mean of a brand's recorded cut. They include the roster weight and hold the other rival inputs and controls fixed. At the chosen penalty the averages are linear contrasts of the fitted coefficients. We use the anchored-market-clustered covariance for these contrasts and normal interval endpoints with Bonferroni adjustment over the four reported slopes. Inference is conditional on the selected penalty.
+
+We separately estimate a fixed three-brand system with a complete rival history, using the full quadratic for each rival in each fuel equation. We test jointly whether all cross-fuel terms vanish, and test whether each directed rival's coefficients vanish across the two fuels. The tests use episode-clustered covariance and Holm adjustment across the six directed-link tests. This design conditions on the observed markets and treats episodes within them as independent for inference.
+
+\Needspace{5\baselineskip}
+
+#### 4.3.3 From marginal responses to local stability {#stability-estimation}
+
+For stability, evaluate the map with complete histories and hold the calendar controls at Wednesday noon. The own block is zero in (E.1). A roster with $N_m$ brands yields a $2N_m\times 2N_m$ simultaneous response Jacobian. Sequential updates use the corresponding $H$ matrices in (G.2).
+
+For each market-month we require at least ten observed actions and ten usable appearances as a rival input per brand. We solve from four starts within the intersection of the observed coordinate ranges for own moves and rival inputs. Solutions must have residuals below the numerical tolerance and satisfy these range checks. The checks are coordinate by coordinate. The numerical procedure can miss roots and the range does not guarantee joint support.
+
+We compute the simultaneous and two sequential radii at each supported root. The sequential orders follow the order of brands’ first recorded appearances and its reverse. These calculations isolate the consequences of the assumed schedule with the fitted responses held fixed. For the bilateral comparison, we keep only the two brands’ rows and columns at the full-system equilibrium, retaining the original weights. This is a local calculation holding other brands fixed. For the cross-fuel comparison, we set terms involving the other fuel to zero, solve for a new supported fixed point and recompute the radius.
+
+We use a wild score bootstrap with one Rademacher multiplier per anchor, shared across episodes and fuels. For stability we follow the fitted root in each draw and form intervals conditional on the root remaining supported. The summaries are pointwise across markets. Correlation across anchors from common costs or centralized pricing could affect these intervals.
+
+### 4.4 Application results {#french-fuel-results}
+
+\Needspace{5\baselineskip}
+
+#### 4.4.1 Same-fuel matching and cross-fuel responses {#fuel-response-results}
+
+The pooled model uses 286,185 actions in 49,115 episodes. At least one rival move is usable for 219,421 actions, and 170,123 have complete rival histories. [Table 4](#average-marginal-responses) reports the response to a rival's latest cut, conditional on repricing and holding the other inputs fixed.
+
+\Needspace{12\baselineskip}
+
+[]{#average-marginal-responses}**Table 4. Average marginal responses to a rival's price cut**
+
+| Responding fuel | Rival cuts diesel | Rival cuts E10 |
+| --- | ---: | ---: |
+| Diesel | 0.167 (0.0066) | 0.035 (0.0061) |
+| 95 percent simultaneous interval | [0.150, 0.183] | [0.020, 0.051] |
+| E10 | 0.050 (0.0043) | 0.111 (0.0087) |
+| 95 percent simultaneous interval | [0.040, 0.061] | [0.089, 0.133] |
+
+*Notes.* Entries are cents per liter of additional own cut per one-cent-per-liter increase in one rival's cut. We average the weighted derivatives in (E.3) over observed action–rival histories. Parentheses report anchored-market-clustered standard errors conditional on the selected penalty. The intervals adjust for the four average derivatives.
+
+A one-cent-per-liter larger diesel cut by a rival is associated with a 0.167-cent larger own diesel cut and a 0.050-cent larger own E10 cut. The parallel E10 effects are 0.111 cents on E10 and 0.035 cents on diesel. The same-fuel responses indicate partial price matching among brands that reprice. All four average derivatives are positive after adjustment for the four comparisons. Both cross-fuel responses are economically meaningful. For example, the average diesel-to-E10 slope is about 30 percent of the diesel-to-diesel slope.
+
+The same-fuel slopes are consistent with strategic complementarity in price setting. The cross-fuel slopes show that the adjustment extends beyond the fuel on which the rival moved. In a multiproduct best response, this can reflect a change in the marginal profit of the other fuel or interaction between the responding brand's own prices through its profit Hessian. Correlated diesel and E10 costs can also generate the same pattern. The slopes quantify the adjustment in posted cuts. The profit interpretation depends on the conditions in [Section 4.5](#interpretation).
+
+The slopes vary with the initial rival cut because the fitted curves are quadratic. [Tables F.5–F.6](#f-pooled-tables) report the linear, square, and interaction terms for the illustrated roster. At zero rival cuts, the fitted diesel-to-diesel slope for Esso facing Total Access is 0.154 in a three-brand market after applying its one-half rival weight. The same local slope facing TotalEnergies is 0.107. These fitted values illustrate how to read a directed coefficient. Comparing the two requires an equality restriction and the covariance of the two estimates.
+
+\Needspace{5\baselineskip}
+
+#### 4.4.2 Joint tests in the fixed three-brand sample {#directed-response-tests}
+
+The fixed roster of Esso, Total Access, and TotalEnergies gives a separate test of whether the cross-fuel and bilateral terms matter for the fitted response system. We estimate the quadratic curves for each directed pair on 2,598 complete-history actions across 360 episodes in six markets. Each directed pair contributes five coefficients to each of its two response equations. The cross-fuel exclusion sets the other fuel's linear and squared terms and the product of the two fuels to zero in each equation. The resulting 36 restrictions are jointly rejected ($F(36,359)=10.72$, $p<0.001$).
+
+\Needspace{12\baselineskip}
+
+[]{#directed-response-test-table}**Table 5. Tests of zero response by directed brand pair**
+
+| Responding brand | Rival | $F(10,359)$ | Holm-adjusted $p$ |
+| --- | --- | ---: | ---: |
+| Esso | Total Access | 59.97 | $<0.001$ |
+| Esso | TotalEnergies | 2.42 | $0.0085$ |
+| Total Access | Esso | 6.77 | $<0.001$ |
+| Total Access | TotalEnergies | 10.89 | $<0.001$ |
+| TotalEnergies | Esso | 4.24 | $<0.001$ |
+| TotalEnergies | Total Access | 15.27 | $<0.001$ |
+
+*Notes.* Each test sets the ten coefficients on one rival's moves to zero across both responding fuels. The tests use episode clustering and Holm adjustment across the six directed links. The working assumption is independence across episodes within the six markets.
+
+[Table 5](#directed-response-test-table) rejects the zero-response restriction for all six directed links at the 5 percent familywise level. This is evidence of reciprocal adjustment within the fitted three-brand system. The hypotheses concern whether a particular rival's terms contribute to the response equation. Establishing that a brand responds differently to two rivals requires testing equality of their coefficient blocks. The six-market design and its episode-level inference also limit how far the findings can be generalized. [Tables F.3–F.4](#f-pilot-tables) give the individual estimates and standard errors.
+
+\Needspace{5\baselineskip}
+
+#### 4.4.3 How responses propagate through the fitted system {#system-stability-results}
+
+The baseline search finds one supported root in each of 2,577 of the 6,365 active market-months. Of the remainder, 3,232 fall below the minimum support requirement and 556 yield no root within the screened ranges. Every supported estimate is locally stable under all three update schedules. The median radius is 0.379 simultaneously and 0.152 in each sequential order, to three decimals. Conditional on supported bootstrap draws, the pointwise 95 percent intervals for the simultaneous radius have upper endpoints below one. At least 160 of 199 draws retain a supported root in 2,226 market-months.
+
+\Needspace{12\baselineskip}
+
+[]{#stability-comparison-table}**Table 6. Spectral radii under alternative adjustment rules**
+
+| Specification | Market-months | Median radius |
+| --- | ---: | ---: |
+| Full simultaneous update | 2,577 | 0.379 |
+| Sequential, first observed order | 2,577 | 0.152 |
+| Sequential, reverse order | 2,577 | 0.152 |
+| Full simultaneous update, three or more brands | 1,117 | 0.392 |
+| Largest bilateral radius, same markets | 1,117 | 0.201 |
+| Full simultaneous update, paired cross-fuel sample | 2,566 | 0.379 |
+| Cross-fuel terms set to zero, fixed point recomputed | 2,566 | 0.334 |
+
+*Notes.* The bilateral statistic is the maximum radius across brand pairs in a market-month, with other brands held fixed at the full equilibrium. We calculate differences for each pair of fitted radii before taking medians.
+
+Among the 1,117 supported market-months with at least three brands, the full simultaneous radius exceeds the largest bilateral radius in every case, with a median paired gap of 0.173. Excluding the cross-fuel terms lowers the simultaneous radius by a median of 0.045 across the 2,566 matched fixed points. The paired comparisons show that the additional channels increase estimated persistence within regions where the fitted dynamics contract. These are comparisons of fitted maps holding the other coefficients fixed. The 48-hour fit gives contraction at all 3,119 supported roots. For the 2,544 market-months supported under both episode rules, the median simultaneous radius is 0.379 at 24 hours and 0.329 at 48 hours.
+
+In the fixed three-brand sample, the simultaneous radius drops from 0.617 to 0.467 after excluding the cross-fuel terms and solving for the restricted fixed point. The paired difference is 0.150 (95 percent episode-bootstrap interval 0.075–0.200). The interval for the full radius is 0.561–0.681, and both sequential orders also give radii below one. These estimates connect the joint exclusion test in [Section 4.4.2](#directed-response-tests) to the size of the feedback measured at equilibrium.
+
+\begin{center}
+\begin{minipage}{\linewidth}
+\phantomsection\label{stability-figure}
+\centering
+\includegraphics[page=18,trim=34bp 157bp 36bp 144bp,clip,width=\linewidth]{research/non-conflict/france-fuel-history/French_Fuel_Empirical_Tables_and_Figures.pdf}
+\begin{singlespace}
+\itshape\raggedright
+\textbf{Figure 2. Estimated marginal responses and cross-fuel stability.} Derived from the French fuel data. Left, average marginal responses and pointwise 95 percent market-clustered intervals. Right, distribution of simultaneous spectral radii at the paired fixed points for the full and cross-fuel exclusion models.
+\end{singlespace}
+\end{minipage}
+\end{center}
+
+[Figure 2](#stability-figure) shows the distribution of simultaneous radii. [Figures F.8–F.10](#f-pooled-curves) plot reciprocal slices for the illustrated three-brand market-month with the remaining coordinates held at their fitted equilibrium values. [Figure F.11](#f-system-figures) traces the estimated propagation of an Esso diesel cut through both fuels at all three brands under two move schedules.
+
+\Needspace{5\baselineskip}
+
+#### 4.4.4 Scalar benchmark {#scalar-fuel-benchmark}
+
+To connect the fuel results to the original scalar framework, we estimate a pair of reciprocal curves for Intermarché and TotalEnergies separately by fuel. This is the pair with the most untied actions among two-brand markets. Following [Berman et al. (2026)](#ref-berman), the 48-hour specification includes inferred zero-change opportunities during lulls and yields 11,163 usable lagged observations. The strict quote follow-up rule yields 7,662 lagged observations without those inferred opportunities. The benchmark regresses the responding brand's cut on the previous rival cut and its square. The simple fitted reciprocal curves slope upward near the intersection. Allowing for serially and cross-correlated errors and earlier moves raises estimated persistence, particularly for E10.
+
+\Needspace{10\baselineskip}
+
+**Table 7. Full-round spectral radii in the two-brand benchmark**
+
+| Specification | Diesel | E10 |
+| --- | ---: | ---: |
+| Simple quadratic, 48-hour episodes | 0.075 | 0.033 |
+| Latest-move response with correlated errors | 0.219 | 0.244 |
+| Response including earlier moves | 0.303 | 0.420 |
+| Simple quadratic, strict quote follow-up | 0.115 | 0.042 |
+
+For the simple 48-hour model, the 95 percent market-bootstrap intervals are 0.054–0.103 for diesel and 0.012–0.077 for E10. The earlier-move specification uses a lag-state Jacobian. [Tables F.1–F.2](#f-regression-tables) and [Figures F.1–F.4](#f-scalar-curves) give the underlying coefficients, standard errors, and reciprocal curves. The scalar and three-brand estimates use different samples and specifications, so their difference does not isolate the effect of adding a brand.
+
+### 4.5 Identification and structural interpretation {#interpretation}
+
+The estimand is the slope of the conditional mean of a posted cut at a recorded action. Its sign and magnitude describe how brands adjust when they reprice. The timing comparison in [Section 4.2.3](#episodes-and-quotes) describes how often a rival is observed to move next under a particular quote screen. A model of strategic timing would specify firms' adjustment opportunities and the information available when they decide whether to move.
+
+The estimates can reflect common shocks. For example, a wholesale diesel cost change can lead several retailers to cut at different times, producing a positive own-on-rival slope. Joint changes in cost or demand across fuels can produce cross-fuel coefficients. Brand-by-anchor effects absorb persistent differences in baseline cuts, and calendar controls account for regular weekly and daily patterns. Recovering a causal response requires variation in one rival's prices that is independent of the responding brand's costs, demand, and unobserved incentives to reprice. A pricing authority or ownership crosswalk would also help distinguish responses between decision-makers from common pricing decisions assigned to different labels.
+
+The two strategic hypotheses about rival identity are distinct. A firm may give different weight to particular rivals, or it may respond to the cheapest offer. The former is about equality of directed response blocks. The latter requires variation in a named rival's price conditional on the cheapest offer and starting prices. The quote data contain cases where a rival changes its price while the cheapest offer stays fixed. These observations can help distinguish the mechanisms in a design that addresses common shocks. A cheapest-price rule is smooth in a neighborhood with a unique lowest-priced rival and can have a kink where rivals tie. Stability near such a tie requires arguments that cover the relevant branches. [Appendix G](#forecast-diagnostics) reports the descriptive quote and earlier-move checks.
+
+The system results describe the supported fixed points of the fitted latest-move law. The exercise holds the roster and background conditions fixed and compares particular schedules. If earlier moves enter the response law, stability requires the Jacobian of an enlarged state as in [Appendix D](#general-actor-results). The pointwise intervals characterize uncertainty under the maintained specifications and clustering assumptions.
+
+A differentiated-products model could discipline the structural interpretation ([Berry, Levinsohn, and Pakes, 1995](#ref-berry)). Estimating demand would require station-by-fuel volumes, market size, and valid variation in prices, with vehicle compatibility and geography shaping the choice set. Matching demand to pricing authority under an assumed model of conduct would give markups and the profit derivatives in [Appendix E](#profit-best-responses).
+
+## 5. Conclusion {#conclusion}
+
+The scalar deterrence-curve model gives a direct test of whether a small disturbance grows or fades as two actors respond. The ordered product of update Jacobians extends that test to any finite number of actors and outcomes. The same construction covers alternating, sequential, simultaneous, and grouped moves. The fixed-point equations determine the levels of harm. The eigenvalues of the round derivative determine the local behavior of disturbances under a specified schedule away from the unit-circle boundary.
+
+The extension makes it possible to trace feedback that travels through several actors or outcomes, and to distinguish a shared equilibrium from the ways different schedules approach it. In the French fuel example, cross-fuel response estimates illustrate how the additional channels can be measured and how they change persistence in a fitted system. The application estimates conditional adjustment in posted cuts. Its interpretation as causal strategic behavior depends on separating rival moves from common shocks and identifying who sets prices.
+
+### Data and code availability {#data-and-code}
+
+The companion replication guide (REPLICATION.md) documents the rebuild, including the pinned source snapshots and SHA-256 verification. The government archive uses the Open Licence. The station directory uses the Open Database Licence. [Government archive](https://www.prix-carburants.gouv.fr/rubrique/opendata/) · [Station directory](https://www.data.gouv.fr/datasets/referentiel-des-noms-et-enseignes-de-stations-service-enrichi-par-openstreetmap/)
 
 \newpage
 
-## 5. Types of equilibrium
+## Works Cited {#works-cited}
 
-Let $\lambda$ denote an eigenvalue of the full-round Jacobian. Its modulus $|\lambda|$ tells us whether the associated mode contracts, expands, or lies on the unit circle. A mode can involve several actors and outcomes at once.
+[]{#ref-berman}Berman, E., P. B. Khadka, D. Klinenberg, and E. F. Klor (2026). [Deterrence Through Response Curves: An Empirical Analysis of the Gaza-Israel Conflict](https://www.nber.org/papers/w33273). July 2026 version of NBER Working Paper No. 33273. The NBER record lists the original December 2024 issue date.
 
-**Table 1. Local equilibrium types in arbitrary dimension**
+[]{#ref-berry}Berry, S., J. Levinsohn, and A. Pakes (1995). [Automobile Prices in Market Equilibrium](https://doi.org/10.2307/2171802). *Econometrica* 63(4), 841–890.
 
-| Type | Spectral criterion | What happens after a small shock? |
-|-------------------------|---------------------|----------------------------------------------------------------|
-| Fully stable | All $|\lambda|<1$ | Every sufficiently small shock stays nearby and eventually dies out. |
-| Partially stable (saddle) | Some $|\lambda|<1$, some $|\lambda|>1$, none equal to $1$ | Shocks on the local stable manifold die out. Arbitrarily small shocks can also move the system away, so the equilibrium is unstable overall. |
-| Fully unstable (repeller) | All $|\lambda|>1$ | Every nonzero shock that starts sufficiently close eventually leaves a small neighborhood. |
-| Critical | Some $|\lambda|=1$, none above $1$ | The eigenvalue test alone generally leaves open whether nearby paths return, persist, or move away. |
-| Critical and unstable | Some $|\lambda|=1$, some $|\lambda|>1$ | An expanding mode already makes the equilibrium unstable. The behavior associated with the unit-modulus modes may still depend on higher-order terms. |
+[]{#ref-border}Border, K. C. (1985). [*Fixed Point Theorems with Applications to Economics and Game Theory*](https://doi.org/10.1017/CBO9780511625756). Cambridge University Press.
 
-Apply the classification to the state you are tracking. In the two-actor alternating example, $M$ in (5) tracks the damage that returns to A. The full-state matrix $H_{\{B\}}H_{\{A\}}$ also includes $n$ zero eigenvalues for the overwritten damage to B. These add contracting directions and leave the spectral radius unchanged.
+[]{#ref-chamayou}Chamayou, É., and R. Le Saout (2016). [Changement d’enseigne sur le marché français des carburants : effets sur la concurrence locale d’une baisse des prix](https://dialnet.unirioja.es/servlet/articulo?codigo=5714091). *Revue économique* 67(5), 1085–1105.
 
-A critical equilibrium sits on the threshold of the eigenvalue test. Let $z_k$ be a deviation after $k$ full rounds. The updates $z_{k+1}=z_k-0.5z_k^3$ and $z_{k+1}=z_k+0.5z_k^3$ both have derivative $+1$ at $z=0$. The first brings small deviations back to zero. The second pushes them away. If the update is exactly $z_{k+1}=z_k$, the deviation persists. All three have the same slope at equilibrium. An equilibrium with a critical mode is distinct from a kink in the response function, where the ordinary derivative may fail to exist.
+[]{#ref-gale}Gale, D., and H. Nikaidô (1965). [The Jacobian matrix and global univalence of mappings](https://doi.org/10.1007/BF01360282). *Mathematische Annalen*, 159, 81–93.
 
-![Five panels compare normalized deviations after shocks to fully stable, saddle, repelling, critical, and critical-and-unstable equilibria.](research/theory/figures/local-equilibrium-types.png){width=100% fig-alt="The stable paths fall to zero. The saddle has one falling and one rising path. Both repeller paths rise. At derivative plus one, nonlinear examples fall or rise and the identity update stays flat. The critical-and-unstable example has one flat and one rising path."}
+[]{#ref-gautier}Gautier, E., and R. Le Saout (2017). [L’ajustement microéconomique des prix des carburants en France](https://www.persee.fr/doc/ecop_0249-4744_2017_num_210_1_8208). *Économie & prévision* no. 210, 1–24.
 
-**Figure 4. How small shocks evolve in each equilibrium type.** *Illustrative model.* The paths use hypothetical update rules and start at the same normalized deviation of one. The critical panel compares the two cubic updates above with the identity update. The last panel includes an expanding mode and illustrates its critical mode with the identity update. The curves show selected directions of adjustment.
+[]{#ref-hirsch}Hirsch, M. W., C. C. Pugh, and M. Shub (1977). [*Invariant Manifolds*](https://link.springer.com/book/10.1007/BFb0092042). Lecture Notes in Mathematics 583. Springer.
 
-## 6. Application to French fuel prices
+[]{#ref-horn}Horn, R. A., and C. R. Johnson (2013). [*Matrix Analysis*](https://doi.org/10.1017/CBO9781139020411), 2nd ed. Cambridge University Press.
 
-Response curves give us two empirical questions. First, at what level of damage do the responses reproduce one another? Second, what happens if an interaction starts a little away from that level? These questions can have different answers across settings. A low-harm equilibrium can be fragile, and a high-harm equilibrium can draw the interaction back after a shock. At a damage equilibrium, zero damage in every outcome is complete deterrence. Zero damage in some outcomes is selective deterrence if other forms of damage persist. Where an equilibrium is on the boundary, the relevant deviations are those the players can actually experience.
+[]{#ref-kuznetsov}Kuznetsov, Y. A. (2004). [*Elements of Applied Bifurcation Theory*](https://link.springer.com/book/10.1007/978-1-4757-3978-7), 3rd ed. Springer.
 
-In the French retail fuel panel, the actors are local brands and the outcomes are diesel and E10 price changes. We apply the stability test to fitted responses across 385 markets and 6,360 market-months. Each brand's hourly response depends on the rivals' moves in the preceding two hours and on the price gaps at the start of that window. The full update therefore tracks recent price history alongside current prices. Two directions in that state correspond to constant common shifts in diesel and E10 prices. We set those directions aside to ask whether the brands' prices return toward their baseline gaps.
+[]{#ref-lewis}Lewis, M. S. (2012). [Price Leadership and Coordination in Retail Gasoline Markets with Price Cycles](https://www.sciencedirect.com/science/article/abs/pii/S0167718711001081). *International Journal of Industrial Organization* 30(4), 342–351.
 
-At the point estimates, the relative-price dynamics contract in 6,258 market-months (98.4%). The 102 cases above one come from five distinct brand rosters, with a maximum spectral radius of 1.00062. Those estimates sit close to the threshold. In the most observed three-brand roster, we simulate a one-cent diesel cut at Esso. The resulting relative diesel price gap shrinks over the following week, while the E10 price gaps move in different directions. The two fuels can therefore follow different paths after the same initial deviation.
+[]{#ref-maskin}Maskin, E., and J. Tirole (1988). [A Theory of Dynamic Oligopoly, II: Price Competition, Kinked Demand Curves, and Edgeworth Cycles](https://doi.org/10.2307/1911701). *Econometrica* 56(3), 571–599.
 
-These results describe adjustment around the fitted baseline under the hourly response rule. Recovering a long-run absolute price equilibrium requires modeling the common price levels. Interpreting the responses as causal requires variation that separates strategic responses from common costs or posting schedules. The local test describes small shocks. For larger deviations, the *basin of attraction* is the set of starting points that return to an equilibrium under the full response functions.
+[]{#ref-noel}Noel, M. D. (2007). [Edgeworth Price Cycles, Cost-Based Pricing, and Sticky Pricing in Retail Gasoline Markets](https://doi.org/10.1162/rest.89.2.324). *Review of Economics and Statistics* 89(2), 324–334.
 
-**AI use in the empirical methods.** In December 2026, OpenAI Codex assisted with writing and checking Python code to construct the hourly brand panel, estimate directed response coefficients, and compute stability diagnostics for the observed brand rosters. The inputs were the [French government's fuel-price archive](https://www.prix-carburants.gouv.fr/rubrique/opendata/) and the [station-name and brand reference](https://www.data.gouv.fr/datasets/referentiel-des-noms-et-enseignes-de-stations-service-enrichi-par-openstreetmap/).
+[]{#ref-rudin}Rudin, W. (1976). [*Principles of Mathematical Analysis*](https://libcat.kyu.ac.ug/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=12988), 3rd ed. McGraw-Hill.
+
+[]{#ref-shub}Shub, M. (1987). [*Global Stability of Dynamical Systems*](https://link.springer.com/book/10.1007/978-1-4757-1947-5). Springer.
+
+[]{#ref-trefethen}Trefethen, L. N., and M. Embree (2005). [*Spectra and Pseudospectra: The Behavior of Nonnormal Matrices and Operators*](https://press.princeton.edu/books/hardcover/9780691119465/spectra-and-pseudospectra). Princeton University Press.
+
+\newpage
 
 ## Appendix A. Formal results for two alternating actors {#two-actor-theorems}
 
 
-Let $K^A,K^B\subseteq\mathbb{R}_+^n$ denote feasible damage spaces, with arbitrary finite n. Write $x=D^A$, $F(x)=R^B(R^A(x))$, $G(x)=x-F(x)$, and $M(x)=J^B(R^A(x))J^A(x)$. An equilibrium solves $G(x^*)=0$, with $D^{B*}=R^A(x^*)$. The following results distinguish existence, uniqueness, and dynamic stability. Proofs are in [Appendix B](#two-actor-proofs). The first six theorems apply established mathematical results to the deterrence setting.
+Let $K^A,K^B\subseteq\mathbb{R}_+^n$ be the feasible damage spaces. With $x=D^A$ and $F$ as in (3), write $G(x)=x-F(x)$ and $M(x)=J^B(R^A(x))J^A(x)$. Proofs are in [Appendix B](#two-actor-proofs).
 
 **Theorem 1 (Existence).** If both damage spaces are nonempty, compact and convex, the responses are continuous, and $R^A(K^A)\subseteq K^B,\ R^B(K^B)\subseteq K^A$, a deterrence equilibrium exists.
-
-This follows from Brouwer’s fixed-point theorem (Border, 1985). No sign restrictions on marginal responses are required.
 
 **Theorem 2 (Local uniqueness).** At an interior equilibrium with continuously differentiable responses in a neighborhood, the equilibrium is locally unique if
 
@@ -244,110 +509,90 @@ $$
 \det(I_n-M(x^*))\ne0.\tag{6}
 $$
 
-The inverse function theorem (Rudin, 1976) implies that absence of an eigenvalue equal to positive one suffices for isolation. It does not exclude other equilibria elsewhere, nor is it necessary for isolation.
+Thus an equilibrium is isolated if $+1$ is absent from the spectrum, a condition compatible with expanding modes.
 
 **Theorem 3 (Global uniqueness).** On a rectangular feasible domain, suppose F is continuously differentiable on an open neighborhood and $I_n-M(x)$ is a P-matrix throughout the domain. Then there is at most one equilibrium.
 
-The P-matrix condition requires every principal minor to be positive (Gale and Nikaidô, 1965):
+The P-matrix condition means every principal minor is positive ([Gale and Nikaidô, 1965](#ref-gale)).
 
 $$
 \det[(I_n-M(x))_{SS}]>0,\qquad\varnothing\ne S\subseteq\{1,\ldots,n\}.\tag{7}
 $$
 
-Together with Theorem 1 this establishes uniqueness, but not stability.
+**Theorem 4 (Local stability).** Suppose $F$ is continuously differentiable near an interior equilibrium. With $M^*=M(x^*)$, the equilibrium is locally asymptotically stable if $\rho(M^*)<1$ and unstable if $\rho(M^*)>1$. At $\rho(M^*)=1$, higher-order terms can determine stability, as in [Section 3.1](#local-stability).
 
-**Theorem 4 (Local stability).** Suppose F is continuously differentiable near an interior equilibrium.
-
-Let $M^*=M(x^*)$ and let $\lambda_i$ be its eigenvalues, counted with algebraic multiplicity. If $\rho(M^*)<1$, the equilibrium is locally asymptotically stable; if $\rho(M^*)>1$, it is unstable. If $\rho(M^*)=1$, linearization alone does not generally decide stability.
-
-Here the spectral radius is
+Let $\lambda_1,\ldots,\lambda_n$ be the eigenvalues of $M^*$, counted with algebraic multiplicity. The reduced state's counts of contracting, expanding, and critical eigenvalues are
 
 $$
-\rho(M^*)=\max_{1\le i\le n}|\lambda_i|.\tag{8}
+\begin{aligned}n_s&=\#\{i:|\lambda_i|<1\},\\ n_u&=\#\{i:|\lambda_i|>1\},\\ n_c&=\#\{i:|\lambda_i|=1\},\qquad n_s+n_u+n_c=n.\end{aligned}\tag{8}
 $$
 
-With A moving at $a$ and B at $a+1$, the first-order dynamics over a pair of actions are $\Delta x_{a+1}\simeq M^*\Delta x_{a-1}$. Define the counts of contracting, expanding and critical modes:
+These count dimensions of real generalized eigenspaces, including both members of complex conjugate pairs ([Kuznetsov, 2004](#ref-kuznetsov)).
 
-$$
-\begin{aligned}n_s&=\#\{i:|\lambda_i|<1\},\\ n_u&=\#\{i:|\lambda_i|>1\},\\ n_c&=\#\{i:|\lambda_i|=1\},\qquad n_s+n_u+n_c=n.\end{aligned}\tag{9}
-$$
-
-These count dimensions of real generalized eigenspaces, including both members of complex conjugate pairs (Kuznetsov, 2004).
-
-Section 5 defines the equilibrium types. The counts here refer to the eigenvalues of the reduced full-round block $M$ in (5).
-
-For hyperbolic equilibria ($n_c=0$), there are $n-1$ possible saddle configurations. We propose the stable-mode share
-
-$$
-S=n_s/n\tag{10}
-$$
-
-as a descriptive measure of the extent of linear contraction, not a measure of overall stability or basin size. Negative real eigenvalues imply alternating deviations; complex eigenvalues imply rotation in real invariant subspaces. Nonnormal matrices can exhibit transient amplification even when all modes ultimately decay (Trefethen and Embree, 2005). Local stability does not imply monotonic de-escalation.
+Negative real eigenvalues give alternating deviations along their modes. Complex eigenvalues give rotation in real invariant subspaces.
 
 **Theorem 5 (Global convergence).** Suppose $K^A$ is nonempty, closed, convex and invariant under F, which is continuously differentiable on a neighborhood. If for a common induced matrix norm
 
 $$
-\sup_{x\in K^A}\|M(x)\|\le c<1,\tag{11}
+\sup_{x\in K^A}\|M(x)\|\le c<1,\tag{9}
 $$
 
-then the equilibrium is unique on $K^A$, its basin is all of $K^A$, and after $k$ full rounds $\|F^k(x_0)-x^*\|\le c^k\|x_0-x^*\|$. The result follows from Banach’s contraction theorem (Border, 1985). For the infinity norm, the bound is on maximum absolute row sums. Neither actor need be a contraction individually. Pointwise spectral radii below one do not suffice for this uniform norm criterion.
+then the equilibrium is unique on $K^A$, its basin is all of $K^A$, and $\|F^k(x_0)-x^*\|\le c^k\|x_0-x^*\|$ after $k$ rounds. For the infinity norm, apply the bound to maximum absolute row sums. Global convergence here requires the uniform bound in a common norm.
 
 **Theorem 6 (Stable and unstable manifolds).** At a hyperbolic interior equilibrium of a continuously differentiable map, the local stable manifold has dimension $n_s$. If F is a local diffeomorphism there, the local unstable manifold has dimension $n_u$.
 
 The basin of attraction is
 
 $$
-\mathcal B(x^*)=\{x_0\in K^A:\lim_{k\to\infty}F^k(x_0)=x^*\}.\tag{12}
+\mathcal B(x^*)=\{x_0\in K^A:\lim_{k\to\infty}F^k(x_0)=x^*\}.\tag{10}
 $$
 
-When $n_u=1$, the stable manifold has codimension one and may form part of a basin boundary (Hirsch, Pugh and Shub, 1977; Shub, 1987). This generalizes the scalar escalation threshold. Departure from a local neighborhood need not imply unbounded escalation; trajectories may approach another equilibrium or invariant set. Basin geometry depends on the full response functions.
+When $n_u=1$, the stable manifold has codimension one and may form part of a basin boundary. Trajectories leaving a neighborhood can approach another equilibrium or invariant set.
 
 **Proposition 1 (Cross-dimensional responses).** For $n\ge2$, the isolated-dimension conditions $|J_{ii}^A J_{ii}^B|<1$ for every i are neither necessary nor sufficient for $\rho(J^B J^A)<1$.
 
-Cross-dimensional responses may stabilize or destabilize the joint system. Appendix C illustrates both possibilities. Appendix B proves the general statement. Modes generally involve combinations of damage dimensions rather than individual dimensions.
+[Appendix B](#two-actor-proofs) gives examples in both directions.
 
 **Proposition 2 (Equilibrium sensitivity).** If $F(x;\theta)$ is jointly continuously differentiable near a regular interior equilibrium satisfying (6), a locally unique differentiable equilibrium branch exists and obeys
 
 $$
-\frac{\partial x^*}{\partial\theta}=(I_n-M^*)^{-1}\frac{\partial F(x^*;\theta)}{\partial\theta}.\tag{13}
+\frac{\partial x^*}{\partial\theta}=(I_n-M^*)^{-1}\frac{\partial F(x^*;\theta)}{\partial\theta}.\tag{11}
 $$
 
-An eigenvalue approaching positive one may amplify parameter changes that load on the sensitive mode. Unit-modulus eigenvalues identify potential bifurcations, subject to additional crossing and nondegeneracy conditions (Kuznetsov, 2004).
-
-**Equilibrium damage.** Complete deterrence requires all components of both damage vectors to vanish; selective deterrence requires some but not all to vanish; pervasive incomplete deterrence occurs when all are positive. These classifications concern location, not stability. Boundary equilibria require feasible perturbations; nonsmooth responses may require directional analysis.
+An eigenvalue approaching $+1$ may amplify parameter changes that load on its mode.
 
 **Quadratic responses.** For actor $j$ and output dimension $i$, a general second-order specification is
 
 $$
-R_i^j(z)=\alpha_i^j+(\beta_i^j)^\top z+z^\top Q_i^jz,\qquad Q_i^j=(Q_i^j)^\top.\tag{14}
+R_i^j(z)=\alpha_i^j+(\beta_i^j)^\top z+z^\top Q_i^jz,\qquad Q_i^j=(Q_i^j)^\top.\tag{12}
 $$
 
-Its gradient is $\beta_i^j+2Q_i^jz$. There are $2n[1+n+n(n+1)/2]$ coefficients across the actors. Coefficients may have either sign, subject to nonnegative predicted damage on the feasible domain. Flooring at zero introduces kinks where ordinary Jacobian tests may not apply. The worked example below illustrates the specification. Appendix C provides two-dimensional criteria.
+Its gradient is $\beta_i^j+2Q_i^jz$. Signs are unrestricted subject to nonnegative predicted damage on the feasible domain. Flooring the response at zero can introduce kinks.
 
 ### A.1 A quadratic example
 
-Consider two identical actors and two dimensions of damage. Let $x=D_1^j$ denote human damage (casualties suffered by actor $j$), and $y=D_2^j$ denote physical damage (destruction of infrastructure and physical assets suffered by $j$). Both are measured in normalized damage units. The outputs $R_1$ and $R_2$ denote human and physical damage inflicted on the opposing actor, respectively. Consider the response functions
+For an illustration, take identical actors with human and physical damage measured in normalized units $(x,y)$. Each actor inflicts damage according to
 
 $$
-R_1(x,y)=0.1+0.6x+0.2y-0.1x^2-0.05xy,\tag{15}
+R_1(x,y)=0.1+0.6x+0.2y-0.1x^2-0.05xy,\tag{13}
 $$
 
 $$
-R_2(x,y)=0.1+0.2x+0.6y-0.1y^2-0.05xy.\tag{16}
+R_2(x,y)=0.1+0.2x+0.6y-0.1y^2-0.05xy.\tag{14}
 $$
 
-The linear coefficients are positive and the own-dimension quadratic coefficients are negative, implying diminishing marginal retaliation. The negative interaction term implies that damage in either dimension reduces the marginal response to damage in the other. The coefficients are illustrative, not estimates. We restrict attention to $K=[0,2]^2$ for each actor, on which both responses are nonnegative.
+On $K=[0,2]^2$, either type of damage reduces the marginal response to the other through the negative interaction term. The same-dimension quadratic terms give diminishing marginal responses.
 
-At a symmetric equilibrium all four damage levels equal d, so
-
-$$
-d=0.1+0.8d-0.15d^2,\qquad d^*=\frac{-0.2+\sqrt{0.1}}{0.3}\approx0.3874.\tag{17}
-$$
-
-The other root is negative and therefore inadmissible. The positive root represents incomplete deterrence in both dimensions. The Jacobian of either actor is
+Consider a symmetric candidate with all four damage levels equal to $d$. It satisfies
 
 $$
-J(x,y)=\begin{pmatrix}0.6-0.2x-0.05y&0.2-0.05x\\0.2-0.05y&0.6-0.2y-0.05x\end{pmatrix}.\tag{18}
+d=0.1+0.8d-0.15d^2,\qquad d^*=\frac{-0.2+\sqrt{0.1}}{0.3}\approx0.3874.\tag{15}
+$$
+
+The positive root lies in $K$. The Jacobian of either actor is
+
+$$
+J(x,y)=\begin{pmatrix}0.6-0.2x-0.05y&0.2-0.05x\\0.2-0.05y&0.6-0.2y-0.05x\end{pmatrix}.\tag{16}
 $$
 
 At the symmetric equilibrium, the composite Jacobian is $M^*=J(d^*,d^*)^2$.
@@ -355,37 +600,35 @@ At the symmetric equilibrium, the composite Jacobian is $M^*=J(d^*,d^*)^2$.
 **Stability.** The eigenvectors $(1,1)^\prime$ and $(1,-1)^\prime$ represent changes in aggregate normalized damage and in the composition of damage, respectively. The associated composite eigenvalues are
 
 $$
-\lambda_+=(0.8-0.3d^*)^2\approx0.4675,\qquad\lambda_-=(0.4-0.2d^*)^2\approx0.1040.\tag{19}
+\lambda_+=(0.8-0.3d^*)^2\approx0.4675,\qquad\lambda_-=(0.4-0.2d^*)^2\approx0.1040.\tag{17}
 $$
 
-Both lie strictly inside the unit circle. Thus the equilibrium is locally asymptotically stable. A perturbation that increases human and physical damage together dissipates more slowly, to first order, than a perturbation that redistributes damage between the two dimensions.
+Both modes contract. A perturbation that raises human and physical damage together dissipates more slowly than one that redistributes damage between them.
 
 **Uniqueness on the feasible damage space.** On $K=[0,2]^2$, all four marginal responses are positive. The minimum response is 0.1 and the maximum is $R_1(2,2)=R_2(2,2)=1.1$. Hence K is invariant under either response function. The maximum absolute row sum of the Jacobian is attained at the origin, giving
 
 $$
-\sup_{z\in K}\|J(z)\|_\infty=0.8,\qquad\sup_{z\in K}\|M(z)\|_\infty\le0.64<1.\tag{20}
+\sup_{z\in K}\|J(z)\|_\infty=0.8,\qquad\sup_{z\in K}\|M(z)\|_\infty\le0.64<1.\tag{18}
 $$
 
-The contraction mapping theorem therefore establishes that the equilibrium is unique on K (including asymmetric candidates) and globally attracting within K. The entire feasible square belongs to its basin of attraction.
-
-**Implications.** Negative curvature limits retaliation as damage increases, while the interaction term allows the composition of damage to influence marginal responses. In this example marginal responses remain positive throughout the feasible square; negative marginal responses are permitted in the general theory but are not required here. The example does not establish global uniqueness on the unbounded nonnegative orthant, where the polynomial can predict negative damage. Nor does negative curvature alone guarantee stability or uniqueness: these follow here from the particular coefficients and invariant domain. Identical actors are assumed only for analytical tractability.
+Theorem 5 gives uniqueness, including asymmetric candidates, and global convergence on $K$.
 
 ## Appendix B. Proofs of theorems and propositions {#two-actor-proofs}
 
 [Appendix A](#two-actor-theorems) states the theorems and propositions proved below.
 
 
-**Proof of Theorem 1.** By continuity and the two inclusion conditions, $F=R^B\circ R^A$ is a continuous self-map of the nonempty compact convex set $K^A$. Brouwer’s theorem gives $x^*\in K^A$ with $F(x^*)=x^*$. Set $y^*=R^A(x^*)\in K^B$. Then $R^B(y^*)=x^*$, so $(x^*,y^*)$ is a deterrence equilibrium. Conversely every deterrence equilibrium gives a fixed point of $F$. $\square$
+**Proof of Theorem 1.** The two inclusions make $F=R^B\circ R^A$ a continuous self-map of $K^A$. Brouwer's theorem ([Border, 1985](#ref-border)) supplies a fixed point $x^*$. Pair it with $R^A(x^*)\in K^B$ to obtain an equilibrium. Conversely, any equilibrium gives a fixed point of $F$. $\square$
 
-**Proof of Theorem 2.** By the chain rule, $DG(x)=I_n-M(x)$. At $x^*$ this matrix is nonsingular by (6). The inverse function theorem gives a neighborhood on which $G$ is one-to-one. Since $G(x^*)=0$, no other zero lies in that neighborhood. The correspondence in Theorem 1 transfers isolation to the equilibrium pair. $\square$
+**Proof of Theorem 2.** The chain rule gives $DG(x^*)=I_n-M(x^*)$. By (6), the inverse function theorem gives a neighborhood in which $G$ is one-to-one. Its zero there gives the locally unique equilibrium pair. $\square$
 
 **Proof of Theorem 3.** The Gale–Nikaidô theorem states that a continuously differentiable map with a P-matrix Jacobian throughout a rectangle is injective there. Apply it to $G$, whose Jacobian is $I_n-M(x)$. Two distinct equilibria would give two distinct zeros of $G$, contradicting injectivity. For unbounded rectangles, any two candidate points lie in a bounded subrectangle, to which the same argument applies. $\square$
 
-**Proof of Theorem 4.** Translate the fixed point to the origin, so the map is $h\mapsto M^*h+r(h)$, with $\|r(h)\|/\|h\|\to0$. If $\rho(M^*)<1$, there is a vector norm whose induced matrix norm satisfies $\|M^*\|<a<1$ (Horn and Johnson, 2013). For sufficiently small $h$, $\|r(h)\|\le(1-a)\|h\|/2$. Hence the translated map contracts distance to zero by a factor at most $(1+a)/2<1$. Iteration proves local asymptotic stability.
+**Proof of Theorem 4.** Translate the fixed point to the origin, so the map is $h\mapsto M^*h+r(h)$, with $\|r(h)\|/\|h\|\to0$. If $\rho(M^*)<1$, there is a vector norm whose induced matrix norm satisfies $\|M^*\|<a<1$ ([Horn and Johnson, 2013](#ref-horn)). For sufficiently small $h$, $\|r(h)\|\le(1-a)\|h\|/2$. Hence the translated map contracts distance to zero by a factor at most $(1+a)/2<1$. Iteration proves local asymptotic stability.
 
-If $\rho(M^*)>1$, the discrete-time linearized instability theorem implies Lyapunov instability (Kuznetsov, 2004). Its hypotheses are met by the continuously differentiable map and an eigenvalue strictly outside the unit circle; invertibility of the entire Jacobian is not required. When all eigenvalues lie outside the unit circle, the inverse function theorem supplies a local inverse with derivative $(M^*)^{-1}$, whose spectral radius is below one. In an adapted norm this inverse contracts locally, so forward iteration expands until leaving a sufficiently small neighborhood. For mixed hyperbolic spectra the stable and unstable subspaces coexist, yielding the saddle classification (Theorem 6).
+If $\rho(M^*)>1$, the discrete-time linearized instability theorem implies Lyapunov instability ([Kuznetsov, 2004](#ref-kuznetsov)). Its hypotheses are met by the continuously differentiable map and an eigenvalue strictly outside the unit circle; invertibility of the entire Jacobian is not required. When all eigenvalues lie outside the unit circle, the inverse function theorem supplies a local inverse with derivative $(M^*)^{-1}$, whose spectral radius is below one. In an adapted norm this inverse contracts locally, so forward iteration expands until leaving a sufficiently small neighborhood. For mixed hyperbolic spectra the stable and unstable subspaces coexist, yielding the saddle classification (Theorem 6).
 
-At unit spectral radius the linearization cannot generally decide stability: the scalar maps $h\mapsto h-h^3$ and $h\mapsto h+h^3$ have the same derivative 1 at zero but respectively attract and repel sufficiently small nonzero perturbations. These examples can be translated to an interior damage point. $\square$
+The critical examples in [Section 3.1](#local-stability) show how maps with the same unit eigenvalue can differ in local stability. $\square$
 
 **Proof of Theorem 5.** Convexity ensures that the segment between any $x,z\in K^A$ lies in $K^A$. By the fundamental theorem of calculus,
 
@@ -393,9 +636,9 @@ $$
 F(x)-F(z)=\int_0^1M(z+t(x-z))(x-z)\,dt.
 $$
 
-Taking the induced norm gives $\|F(x)-F(z)\|\le c\|x-z\|$. The closed set $K^A$ is complete in this norm, and invariance makes $F$ a self-map. Banach’s theorem gives a unique fixed point and convergence from every feasible starting point. Iterating the inequality with $z=x^*$ gives the stated bound and the basin claim. $\square$
+Taking the induced norm gives $\|F(x)-F(z)\|\le c\|x-z\|$. Since $F$ maps the closed set $K^A$ into itself, Banach's theorem ([Border, 1985](#ref-border)) gives the fixed point and its basin. Iterating the inequality with $z=x^*$ gives the convergence bound. $\square$
 
-**Proof of Theorem 6.** The hyperbolic splitting of $M^*$ decomposes $\mathbb{R}^n$ into real invariant generalized eigenspaces $E^s\oplus E^u$ associated with eigenvalues of modulus below and above one. Their dimensions are $n_s$ and $n_u$. The local stable manifold theorem for maps gives a local invariant manifold tangent to $E^s$ at $x^*$, consisting locally of points that remain near and converge to the fixed point. This stable-manifold conclusion also holds for a noninvertible map. When $F$ is a local diffeomorphism, applying the theorem to the local inverse gives the unstable manifold tangent to $E^u$ (Hirsch, Pugh and Shub, 1977; Shub, 1987). If $n_u=1$, $n_s=n-1$. The codimension statement alone does not establish a global basin boundary. $\square$
+**Proof of Theorem 6.** The hyperbolic splitting of $M^*$ decomposes $\mathbb{R}^n$ into real invariant generalized eigenspaces $E^s\oplus E^u$ associated with eigenvalues of modulus below and above one. Their dimensions are $n_s$ and $n_u$. The local stable manifold theorem for maps gives a local invariant manifold tangent to $E^s$ at $x^*$, consisting locally of points that remain near and converge to the fixed point. This stable-manifold conclusion also holds for a noninvertible map. When $F$ is a local diffeomorphism, applying the theorem to the local inverse gives the unstable manifold tangent to $E^u$ ([Hirsch, Pugh and Shub, 1977](#ref-hirsch); [Shub, 1987](#ref-shub)). If $n_u=1$, $n_s=n-1$. The codimension statement alone does not establish a global basin boundary. $\square$
 
 **Proof of Proposition 1.** For $n=2$, take identical Jacobians $J^A=J^B=C$ with
 
@@ -411,9 +654,9 @@ $$
 
 The isolated coefficients are $1.44,1.21>1$. The trace and determinant of $C$ are $.1,.12$; its discriminant is negative. Both eigenvalues have modulus $\sqrt{.12}$, so both eigenvalues of $C^2$ have modulus $.12<1$. For any $n>2$, append the block $.5I_{n-2}$ to each actor’s Jacobian; the extra composite eigenvalues are $.25$, leaving both counterexamples intact. These derivatives are feasible locally: choose a strictly positive equilibrium vector and affine responses with these derivatives in a sufficiently small neighborhood. If globally nonnegative responses are required, a smooth cutoff to the positive constant equilibrium vector outside that neighborhood preserves the derivatives. $\square$
 
-**Proof of Proposition 2.** Define $G(x,\theta)=x-F(x;\theta)$. Its derivative in $x$ at the equilibrium is $I_n-M^*$, nonsingular by (6). The implicit function theorem (Rudin, 1976) gives a locally unique continuously differentiable branch $x^*(\theta)$. Differentiating $G(x^*(\theta),\theta)=0$ yields $(I_n-M^*)\partial_\theta x^*=\partial_\theta F$, and inversion gives (13). The other actor’s equilibrium follows by differentiating $R^A(x^*(\theta);\theta)$. $\square$
+**Proof of Proposition 2.** By (6), the implicit function theorem ([Rudin, 1976](#ref-rudin)) gives a locally unique differentiable branch of zeros of $G(x,\theta)=x-F(x;\theta)$. Differentiating $G(x^*(\theta),\theta)=0$ yields (11). The other actor's comparative statics follow by differentiating $R^A(x^*(\theta);\theta)$. $\square$
 
-## Appendix C. The two-dimensional case
+## Appendix C. The two-dimensional case {#two-dimensional-case}
 
 For $n=2$, let $M=J^B J^A$ be the block of $H_{\{B\}}H_{\{A\}}$ that returns a shock to A, as in (5). Write $T=\operatorname{tr}M$ and $\Delta=\det M$. At equilibrium, the characteristic polynomial of $M$ is $\lambda^2-T\lambda+\Delta$, so
 
@@ -445,7 +688,7 @@ $$
 
 These are equivalent to both eigenvalues lying strictly inside the unit circle. They suffice for nonlinear local asymptotic stability at a continuously differentiable interior equilibrium.
 
-For comparative statics, the inverse appearing in Appendix A is
+For comparative statics, the inverse appearing in [Appendix A](#two-actor-theorems) is
 
 $$
 (I_2-M^*)^{-1}=\frac{1}{1-T+\Delta}\begin{pmatrix}1-m_{22}&m_{12}\\m_{21}&1-m_{11}\end{pmatrix},\tag{C.6}
@@ -453,70 +696,35 @@ $$
 
 where the entries, trace and determinant are evaluated at equilibrium.
 
-**Classification.** Define $p=1-T+\Delta$ and $q=1+T+\Delta$. In two dimensions, the equilibrium types in Section 5 can be characterized by the following inequalities.
+Define $p=1-T+\Delta$ and $q=1+T+\Delta$.
+
+\Needspace{9\baselineskip}
 
 **Table C1. Two-dimensional equilibrium types**
 
-| Type | Eigenvalue criterion | Trace–determinant criterion |
-|---|---|---|
-| Fully stable | Both moduli below one | $p>0$, $q>0$, $\Delta<1$ |
-| Saddle | One below, one above one | $pq<0$ |
-| Repeller | Both moduli above one | $\lvert\Delta\rvert>1$, $\Delta p>0$, $\Delta q>0$ |
-| Critical | At least one unit modulus | $p=0$ or $q=0$ or $\Delta=1$, $\lvert T\rvert<2$ |
+| Type | Trace–determinant criterion |
+|---|---|
+| Fully stable | Jury inequalities (C.5) |
+| Saddle | $pq<0$ |
+| Repeller | $\lvert\Delta\rvert>1$, $\Delta p>0$, $\Delta q>0$ |
+| Critical | $(p=0\text{ or }q=0)$ with $\lvert\Delta\rvert\le1$, or $\Delta=1$ with $\lvert T\rvert<2$ |
+| Critical and unstable | $(p=0\text{ or }q=0)$ with $\lvert\Delta\rvert>1$ |
 
-The saddle criterion follows from $pq=(1-\lambda_1^2)(1-\lambda_2^2)$. The repeller criterion follows by applying the Jury inequalities to the inverse matrix, whose trace and determinant are $T/\Delta$ and $1/\Delta$. A critical equilibrium with an additional expanding mode is unstable.
+The saddle criterion follows from $pq=(1-\lambda_1^2)(1-\lambda_2^2)$. The repeller criterion follows by applying the Jury inequalities to the inverse matrix, whose trace and determinant are $T/\Delta$ and $1/\Delta$. When $p=0$ or $q=0$, one root is $+1$ or $-1$ and the other has modulus $|\Delta|$. This distinguishes the last two rows.
 
 Complex eigenvalues arise when $T^2<4\Delta$ and have modulus $\sqrt{\Delta}$. The boundaries $p=0$, $q=0$, and $\Delta=1$ with $|T|<2$ correspond respectively to eigenvalues $+1$, $-1$, and a complex unit-modulus pair. These identify potential fold, period-doubling, and Neimark–Sacker bifurcations; additional nondegeneracy and parameter-crossing conditions are needed.
 
-**Cross-dimensional stabilization and destabilization.** Consider first identical local Jacobians
+## Appendix D. Results for $N$ actors {#general-actor-results}
 
-$$
-J^A=J^B=\begin{pmatrix}0.4&0.8\\0.8&0.4\end{pmatrix}.
-$$
+**Common equilibrium set.** A joint response fixed point is fixed by every group update. Conversely, if $X^{(q)}=X^{(0)}$, the block for each actor $i\in S_r$ equals $x_i^{(0)}$ both before and after its only update. Before the update it has yet to change. Afterward it equals $x_i^{(q)}$. Thus every intermediate state is $X^{(0)}$, and each response reproduces its starting block. At a joint equilibrium the factors in (G.2) are therefore all evaluated at $X^*$.
 
-The isolated coefficients are both 0.16, whereas the composite eigenvalues are 1.44 and 0.16. The equilibrium is a saddle. Conversely, if
+**Responses with memory.** Augment the state with the recorded past actions and specify when the history shifts. Suppose the lagged round-end states are held fixed during the actor updates and shift after the round. At a fixed point all stored round-end states equal the current actor state. The same fixed-point argument then applies with that constant history. The stability derivative includes the rows that shift the history. More generally, with stage maps $V_1,\ldots,V_q$ on an augmented state $Z$, the round derivative is $DV_q(Z^{(q-1)})\cdots DV_1(Z^{(0)})$. Each factor is evaluated at its incoming state along the fixed round. When the history shifts within a round, the stages can have different intermediate states, so the equilibrium correspondence needs to be checked for the specified history rule.
 
-$$
-J^A=J^B=\begin{pmatrix}1.2&1.2\\-1.2&-1.1\end{pmatrix},
-$$
+### D.1 Examples under different move schedules {#schedule-examples}
 
-the isolated coefficients are 1.44 and 1.21, yet the composite eigenvalues both have modulus 0.12. The equilibrium is fully stable. These are illustrative local derivatives, not globally specified damage functions. The examples also extend to higher dimensions by adjoining independent contracting modes to both Jacobians.
+**A three-actor feedback loop.** Suppose each actor has one outcome. Near equilibrium A responds to C with slope $a$, B to A with slope $b$, and C to B with slope $c$. All other slopes are zero. Under simultaneous updating, the characteristic polynomial is $\lambda^3-abc$, so the spectral radius is $|abc|^{1/3}$. Under the sequential order A, B, C, an initial deviation in C returns to C as $abc$ times that deviation after one round. The two other eigenvalues of the full-round derivative are zero because the round overwrites the old A and B moves. If $a=b=c=1.1$, the simultaneous spectral radius is $1.1$ and the sequential spectral radius is $1.331$. The equilibrium is unstable under both timing rules. Every reciprocal two-actor product is zero, so a test confined to pairs would miss the source of instability.
 
-**Quadratic specification.** With two input dimensions, the general quadratic response in Appendix A becomes
-
-$$
-R_i^j(x,y)=\alpha_i^j+\beta_{i1}^jx+\beta_{i2}^jy+\gamma_{i1}^jx^2+\gamma_{i2}^jy^2+\delta_i^jxy.\tag{C.7}
-$$
-
-There are 24 coefficients across two actors and two output dimensions. The marginal responses are $\beta_{i1}^j+2\gamma_{i1}^jx+\delta_i^jy$ and $\beta_{i2}^j+2\gamma_{i2}^jy+\delta_i^jx$. The worked example in Appendix A gives a concrete specification with positive linear coefficients, negative own-dimension quadratic coefficients, and a negative interaction term.
-
-## Appendix D. Results for $N$ actors
-
-**Existence and the equilibrium set.** For a compact convex product $K$, the continuous joint response $\mathcal R$ is a self-map, so Brouwer gives a fixed point. Let $X^{(r)}$ be the state after group $S_r$ moves. If $X^{(q)}=X^{(0)}$, each actor $i$ in $S_r$ has $x_i^{(r)}=x_i^{(q)}=x_i^{(0)}$ because that block is updated exactly once. Before its update the block also equals its starting value. Thus all intermediate states equal $X^{(0)}$, and every response equals its starting block. Conversely, a joint response fixed point is fixed by every group update.
-
-**Derivative and local classification.** Differentiate the responses in the updated block rows and the identity in the other rows to obtain $DU_S$. At a joint equilibrium all intermediate states equal $X^*$, so the chain rule gives (G.2). The Lyapunov stability and manifold arguments in Appendix B apply to the chosen $\Phi$ with $m$ in place of $n$, using its full derivative. In particular, when $\rho(D\Phi(X^*))<1$, choose an induced norm contracting the linear part. The differentiable remainder is of smaller order than the deviation, so in a sufficiently small ball the nonlinear iterates stay near the fixed point and converge geometrically.
-
-**Uniqueness, convergence and sensitivity.** Define $G(X;\theta)=X-\Phi(X;\theta)$. Its derivative in $X$ is $I_m-D_X\Phi$. Apply the inverse function theorem for local uniqueness, Gale–Nikaidô univalence for global uniqueness on a rectangle, and the implicit function theorem for (G.3). On a closed convex invariant set, integrate $D\Phi$ along the line segment between two points. The common norm bound gives $\|\Phi(X)-\Phi(Y)\|\le c\|X-Y\|$. Banach's theorem gives global convergence on that set. The schedules in (G.1) have identical fixed-point sets for each parameter value, so their locally unique smooth branches agree wherever both formulations are regular.
-
-**Reduction to the two-actor derivative.** In state order $(D^A,D^B)$, the alternating update is $(R^B(R^A(D^A)),R^A(D^A))$. The two $H$ matrices in Section 3.3 give the block-triangular derivative
-
-$$
-J_{\rm round}=D\Phi_{A,B}(X^*)=H_{\{B\}}H_{\{A\}}=
-\begin{pmatrix}
-J^BJ^A & 0\\
-J^A & 0
-\end{pmatrix}.
-\tag{D.1}
-$$
-
-The upper-left block is $M$ from (5). The full-state matrix has its eigenvalues plus $d$ zeros, where $d=n$ in the two-actor model. The zeros record that A overwrites the old $D^B$. The spectral radius is the same for both matrices.
-
-
-### D.1 Why timing changes the paths in Figures 2 and 3
-
-**The three-actor loop in Figure 2.** Suppose each actor has one outcome. Near equilibrium A responds to C with slope $a$, B to A with slope $b$, and C to B with slope $c$. All other slopes are zero. Under simultaneous updating, the characteristic polynomial is $\lambda^3-abc$, so the spectral radius is $|abc|^{1/3}$. Under the sequential order A, B, C, an initial deviation in C returns to C as $abc$ times that deviation after one round. The two other eigenvalues of the full-round derivative are zero because the round overwrites the old A and B moves. If $a=b=c=1.1$, the simultaneous spectral radius is $1.1$ and the sequential spectral radius is $1.331$. The equilibrium is unstable under both timing rules. Every reciprocal two-actor product is zero, so a test confined to pairs would miss the source of instability.
-
-**The timing comparison in Figure 3.** Stack the players’ deviations as $(x_A,x_B,x_C)$. Each player's response is $-0.6$ times the sum of its two rivals' deviations. The simultaneous update $H_{\{A,B,C\}}$ has zero diagonal entries and every off-diagonal entry is $-0.6$. Its eigenvalues are $-1.2,0.6,0.6$. A common deviation therefore changes sign each period and grows in magnitude. For the sequential order A, B, C, the derivative from (G.2) is
+**A change in stability.** Stack the players’ deviations as $(x_A,x_B,x_C)$. Each player's response is $-0.6$ times the sum of its two rivals' deviations. The simultaneous update $H_{\{A,B,C\}}$ has zero diagonal entries and every off-diagonal entry is $-0.6$. Its eigenvalues are $-1.2,0.6,0.6$. A common deviation therefore changes sign each round and grows in magnitude. For the sequential order A, B, C, the derivative from (G.2) is
 $$
 J_{\rm round}=H_{\{C\}}H_{\{B\}}H_{\{A\}}=\begin{pmatrix}
 0&-0.6&-0.6\\
@@ -524,42 +732,156 @@ J_{\rm round}=H_{\{C\}}H_{\{B\}}H_{\{A\}}=\begin{pmatrix}
 0&0.144&0.504
 \end{pmatrix}.
 $$
-Its characteristic polynomial is $\lambda(\lambda^2-0.864\lambda+0.216)$. The two nonzero eigenvalues are complex conjugates of modulus $\sqrt{0.216}\approx0.465$. Thus the common fixed point is stable with sequential updates and unstable with simultaneous updates. Figure 3 plots the norm of each deviation divided by the norm of the initial shock.
+Its characteristic polynomial is $\lambda(\lambda^2-0.864\lambda+0.216)$. The two nonzero eigenvalues are complex conjugates of modulus $\sqrt{0.216}\approx0.465$. Thus the common fixed point is stable with sequential updates and unstable with simultaneous updates.
 
-### D.2 Conditions for the general model
+### D.2 Existence, uniqueness, and comparative statics
 
+If the continuous joint response maps a nonempty compact convex product into itself, Brouwer gives an equilibrium for every schedule. For a continuously differentiable round map, the uniqueness, local stability, and convergence proofs in [Appendix B](#two-actor-proofs) apply with $\Phi$ in place of $F$ and $D\Phi$ in place of $M$. In particular, a P-matrix derivative of $X-\Phi(X)$ on a rectangular domain gives global uniqueness. A uniform contraction bound in a common norm on a closed convex invariant set gives convergence from every point in that set. The basin defined using $\Phi$ can depend on the move schedule.
 
-Let $K=\prod_i K_i$ be the feasible state space and suppose each actor's response stays in $K_i$ whenever $X\in K$. The following results apply to every schedule in (G.1), with $\Phi$ denoting the full-round map.
+For a regular equilibrium branch, differentiating $X^*=\Phi(X^*;\theta)$ gives
 
-- **Existence.** If each $K_i$ is nonempty, compact and convex and responses are continuous, there is a joint equilibrium.
-- **Uniqueness.** If $I_m-D\Phi(X^*)$ is nonsingular at an interior equilibrium and $\Phi$ is continuously differentiable nearby, the equilibrium is locally unique. On a rectangular feasible domain, a sufficient condition for global uniqueness is that $I_m-D\Phi(X)$ be a P-matrix throughout the domain, with $\Phi$ continuously differentiable on a neighborhood of the domain.
-- **Global convergence.** On a nonempty closed convex invariant set, a uniform bound $\sup_X\|D\Phi(X)\|\le c<1$ in a common induced norm gives a unique equilibrium on that set and convergence from every point in it. More generally the basin is $\{X_0:\Phi^k(X_0)\to X^*\text{ as }k\to\infty\}$ within the feasible domain, so it depends on the specified timing.
-- **Comparative statics.** For a smooth, regular equilibrium branch and a parameter $\theta$, differentiating $X^*=\Phi(X^*;\theta)$ gives
-  $$
-  \frac{\partial X^*}{\partial\theta}
-  =(I_m-D_X\Phi(X^*;\theta))^{-1}D_\theta\Phi(X^*;\theta).
-  \tag{G.3}
-  $$
-  Different schedules give the same derivative wherever their equilibrium equations are regular and describe the same branch.
+$$
+\frac{\partial X^*}{\partial\theta}
+=(I_m-D_X\Phi(X^*;\theta))^{-1}D_\theta\Phi(X^*;\theta).
+\tag{G.3}
+$$
 
-For a quadratic specification, let $w_i$ collect the inputs observed by actor $i$. Each component can be written $R_{i,k}=\alpha_{i,k}+\beta_{i,k}^{\top}w_i+w_i^{\top}Q_{i,k}w_i$, with $Q_{i,k}$ symmetric. Its gradient in $w_i$ is $\beta_{i,k}+2Q_{i,k}w_i$. Selecting the columns for each actor's input populates the appropriate Jacobian block. The entries can have either sign and vary with the point of evaluation.
+The schedules in (G.1) give the same comparative statics wherever they describe the same regular branch.
 
-## References
+\newpage
 
-Berman, E., P. B. Khadka, D. Klinenberg, and E. F. Klor (2026). Deterrence Through Response Curves: An Empirical Analysis of the Gaza-Israel Conflict. Working paper, July.
+## Appendix E. Response curves from profit maximization {#profit-best-responses}
 
-Border, K. C. (1985). Fixed Point Theorems with Applications to Economics and Game Theory. Cambridge University Press.
+### E.1 Best responses from a general profit function
 
-Gale, D., and H. Nikaidô (1965). The Jacobian matrix and global univalence of mappings. Mathematische Annalen, 159, 81–93. doi:10.1007/BF01360282.
+When firm $i$ updates, it chooses its price vector $p_i$ to maximize current profit $\pi_i(p_i,p_{-i};z)$, taking rivals' prices $p_{-i}$ and background conditions $z$ as given. In the fuel application $p_i=(p_{iD},p_{iE})^\top$ is the vector of diesel and E10 prices in cents per liter. The argument applies to any fixed roster and any number of products per firm. Suppose profit is three times continuously differentiable. At an interior optimal price vector $p_i=b_i(p_{-i};z)$, the first-order conditions are
 
-Hirsch, M. W., C. C. Pugh, and M. Shub (1977). Invariant Manifolds. Lecture Notes in Mathematics 583. Springer.
+$$
+F_i(b_i(p_{-i};z),p_{-i};z)=0,
+\qquad F_i(p_i,p_{-i};z)=\nabla_{p_i}\pi_i(p_i,p_{-i};z).
+\tag{P.1}
+$$
 
-Horn, R. A., and C. R. Johnson (2013). Matrix Analysis, 2nd ed. Cambridge University Press.
+Let $K_i=D_{p_i}F_i$ be the Hessian of profit with respect to the firm's own prices, evaluated at the optimum. If $K_i$ is negative definite, the optimum is a strict local maximum. The implicit function theorem gives a locally unique, twice continuously differentiable branch of best responses through that optimum. Write $C_{ij}=D_{p_j}F_i$ for how rival $j$'s prices change $i$'s marginal profits. Differentiating (P.1) with respect to $p_j$ gives
 
-Kuznetsov, Y. A. (2004). Elements of Applied Bifurcation Theory, 3rd ed. Springer.
+$$
+K_i\frac{\partial b_i}{\partial p_j}+C_{ij}=0,
+\qquad
+\frac{\partial b_i}{\partial p_j}=-K_i^{-1}C_{ij}.
+\tag{P.2}
+$$
 
-Rudin, W. (1976). Principles of Mathematical Analysis, 3rd ed. McGraw-Hill.
+For diesel and E10, (P.2) is a $2\times 2$ block. Its first row and second column gives the response of $i$'s diesel price to $j$'s E10 price. That slope combines the effect of the rival's price on marginal profit with the way the firm's own two prices interact in its profit function.
 
-Shub, M. (1987). Global Stability of Dynamical Systems. Springer.
+### E.2 Signed cuts and the first-order approximation
 
-Trefethen, L. N., and M. Embree (2005). Spectra and Pseudospectra: The Behavior of Nonnormal Matrices and Operators. Princeton University Press.
+Fix reference prices $\bar p=(\bar p_1,\ldots,\bar p_N)$ and keep costs and demand conditions fixed. If rival $j$ cuts its prices by $x_j$, the new prices are $p_j=\bar p_j-x_j$. The profit-maximizing signed cut by $i$, measured from its own reference prices, is
+
+$$
+R_i(x_{-i};\bar p,z)=\bar p_i-b_i(\bar p_{-i}-x_{-i};z).
+\tag{P.3}
+$$
+
+A larger rival cut lowers the rival price, and a larger own cut lowers the own price. The two sign changes cancel in the first derivative. Thus $D_{x_j}R_i=-K_i^{-1}C_{ij}$ at the optimum associated with the given rival prices. The first-order approximation near zero rival cuts is $R_i(0)+D R_i(0)x_{-i}$. The intercept is the optimal own cut when rivals stay at their reference prices. It is zero when the reference prices form a price equilibrium.
+
+The fixed change of coordinates preserves the update Jacobians. At the cut equilibrium $X^*=\bar p-p^*$, the first-order blocks therefore give the full-round derivative (G.2). For two single-product firms moving in turn, this reduces to the slope product in [Section 2.1](#scalar-response).
+
+### E.3 Second-order responses and interactions across rivals
+
+The second-order approximation lets the slope change with the size and mix of the rivals' cuts. Holding $\bar p$ and $z$ fixed, expand around zero rival cuts to get
+
+$$
+R_i(x_{-i})=R_i(0)+D R_i(0)x_{-i}
++\tfrac12 D^2 R_i(0)[x_{-i},x_{-i}]+o(\|x_{-i}\|^2).
+\tag{P.4}
+$$
+
+Let $u$ and $v$ be two directions in rival prices, and let $T_i u=(D b_i\,u,u)$ denote the associated change in all prices along $i$'s best response. Differentiating (P.1) twice gives $K_i D^2 b_i[u,v]+D^2 F_i[T_i u,T_i v]=0$, where $D^2 F_i$ differentiates over all prices. At $p_{-i}=\bar p_{-i}$ and $p_i=b_i(\bar p_{-i};z)$, this implies
+
+$$
+D^2 R_i(0)[u,v]=K_i^{-1}D^2 F_i[T_i u,T_i v].
+\tag{P.5}
+$$
+
+The two input sign changes cancel in the second derivative. The output sign in (P.3) gives $D^2 R_i=-D^2 b_i$. Within a rival's block, the second derivative gives the squares of its diesel and E10 cuts and the product of those cuts. Blocks that involve two different rivals give additional terms, such as the product of B's diesel cut and C's E10 cut. Equation (E.1) keeps interactions within each rival and adds the contributions across rivals. In markets with enough variation in joint moves, we can test that restriction by adding the cross-rival products and scoring both fits on the same held-out actions.
+
+### E.4 Reference prices in the action data
+
+Each archived cut uses the price just before the move as its reference. The same cut from a different starting price can give a different optimal response. A structural interpretation of the action slopes requires conditioning on the relevant price levels, costs, and demand conditions or establishing invariance to their variation.
+
+A fixed point in action sizes has a different interpretation when references keep moving. Repeating a nonzero cut changes the price each round. The profit derivation conditions on a pricing move. An extension to endogenous timing or forward-looking pricing would specify adjustment opportunities and continuation profits.
+
+### E.5 A demand example with exact quadratic responses
+
+To obtain the additive quadratic in (E.1) exactly, take constant marginal costs $c_i$ and profit $\pi_i=(p_i-c_i)^\top q_i(p_i,p_{-i})$. On a region with positive quantities, suppose demand is affine in own prices and each rival contributes a vector of quadratic functions.
+
+$$
+\begin{aligned}
+q_i(p_i,p_{-i})&=a_i-L_i p_i+\sum_{j\ne i}w_{ij}v_{ij}(p_j),\\
+v_{ij,\ell}(p_j)&=\gamma_{ij,\ell}^{\top}p_j+\tfrac12 p_j^\top Q_{ij,\ell}p_j,
+\qquad \ell\in\{D,E\}.
+\end{aligned}
+\tag{P.6}
+$$
+
+The weights $w_{ij}$ are fixed within the market, and each $Q_{ij,\ell}$ is symmetric. Substituting the demand system in $F_i=q_i+(D_{p_i}q_i)^\top(p_i-c_i)$ gives $F_i=a_i+L_i^\top c_i+\sum_{j\ne i}w_{ij}v_{ij}(p_j)-(L_i+L_i^\top)p_i$. If $L_i+L_i^\top$ is positive definite and the solution is interior, the best response is
+
+$$
+b_i(p_{-i})=(L_i+L_i^\top)^{-1}
+\left(a_i+L_i^\top c_i+\sum_{j\ne i}w_{ij}v_{ij}(p_j)\right).
+\tag{P.7}
+$$
+
+Substituting (P.7) into (P.3), the change in the optimal cut from the zero-rival-cut case is $(L_i+L_i^\top)^{-1}$ times the weighted sum of $v_{ij}(\bar p_j)-v_{ij}(\bar p_j-x_j)$. In component $\ell$, that difference is
+
+$$
+(\gamma_{ij,\ell}+Q_{ij,\ell}\bar p_j)^\top x_j
+-\tfrac12 x_j^\top Q_{ij,\ell}x_j.
+\tag{P.8}
+$$
+
+Writing $x_j=(d_j,e_j)^\top$ gives the five rival terms in [Section 4.3.1](#roster-estimation), $d_j$, $e_j$, $d_j^2$, $e_j^2$, and $d_je_j$. The linear coefficient in (P.8) depends on the starting rival price $\bar p_j$ when $Q_{ij,\ell}\bar p_j$ varies. The equal rival weights in [Section 4.3.1](#roster-estimation) can enter (P.6) as an additional restriction on demand.
+
+Linear demand in all prices sets $Q_{ij,\ell}=0$ and gives linear response curves. For two firms with one product each and demand $q_i=a_i-\ell_i p_i+\gamma_{ij}p_j$, the best response is $(a_i+\ell_i c_i+\gamma_{ij}p_j)/(2\ell_i)$. Its slope in levels and signed cuts is $\gamma_{ij}/(2\ell_i)$.
+
+\newpage
+
+## Appendix F. Regression tables and response curves {#fuel-results-appendix}
+
+### F.1 Reading the reciprocal curves
+
+Each axis gives one brand's cut, as in [Figure 1](#reciprocal-response-figure). With two fuels, each brand pair has four panels, one per fuel combination. We hold the other coordinates at the full-system equilibrium. The marked intersection is its projection, and the bands show pointwise uncertainty in the fitted means at those inputs.
+
+### F.2 What to look for in the estimates
+
+[Tables F.1–F.2](#f-regression-tables) report the Berman-style scalar specifications. [Tables F.3–F.4](#f-pilot-tables) show all six response equations of the three-brand pilot, including the common-sample and correlated-error models. [Tables F.5–F.6](#f-pooled-tables) show directed coefficients and standard errors from the pooled fit for the roster used in the figures. The replication files provide the coefficients for all 333 observed directed brand pairs and both fuels.
+
+[Figures F.1–F.4](#f-scalar-curves) show the scalar curves under both quote rules, and [Figures F.5–F.7](#f-pilot-curves) show the pilot curves. [Figures F.8–F.10](#f-pooled-curves) show the pooled fit for the supported three-brand market-month with the most actions, an Esso, Total Access, and TotalEnergies market in January 2026 with 146 actions. [Figures F.11–F.12](#f-system-figures) show how the fitted system transmits a simulated diesel cut and how spectral radii vary across supported markets.
+
+\includepdf[pages=-,fitpaper=true,pagecommand={\thispagestyle{empty}},picturecommand={\put(396,14){\makebox(0,0){\thepage}}},addtotoc={1,subsubsection,3,Two-brand regression tables,f-regression-tables,3,subsubsection,3,Three-brand regression tables,f-pilot-tables,5,subsubsection,3,Pooled regression tables,f-pooled-tables,7,subsubsection,3,Two-brand scalar curves,f-scalar-curves,11,subsubsection,3,Three-brand pilot curves,f-pilot-curves,14,subsubsection,3,Pooled reciprocal curves,f-pooled-curves,17,subsubsection,3,Full-system response and stability,f-system-figures}]{research/non-conflict/france-fuel-history/French_Fuel_Empirical_Tables_and_Figures.pdf}
+
+\newpage
+
+## Appendix G. Specification checks on held-out actions {#forecast-diagnostics}
+
+We refit through 2024 and score observed actions in 2025–2026 for brand-by-anchor combinations seen in training. On 87,330 common actions, the named-rival model lowers diesel RMSE from 3.703 to 3.628 cents per liter relative to calendar and history-availability controls. E10 RMSE falls from 2.715 to 2.698. Paired anchor-bootstrap intervals for the gain over a common quadratic include zero for both fuels. This compares forecast losses. Equality of the directed coefficient blocks is a separate hypothesis.
+
+Adding the second-most-recent rival moves reduces mean squared error by 0.127 for diesel (95 percent paired interval 0.070–0.204) and 0.063 for E10 (0.022–0.120), in squared cents per liter. The stability estimates in [Section 4.4.3](#system-stability-results) apply to the latest-move fit. A stability calculation with earlier moves would include their evolution in the state.
+
+The minimum-price comparison uses untied rival moves within six hours and requires the previous move's before and after minimum quotes and the responder's beginning quotes for both fuels. We compare a quadratic in the change in the lowest rival brand price with the named-rival model, using the same baseline price controls. The held-out sample contains 6,076 actions in 123 markets.
+
+The raw quadratics score worse than the price controls alone. The raw named-rival fit predicts at least one cut with absolute size above 90 cents per liter. Bounding the inputs after inspecting the raw forecasts reverses the ranking of the rival models ([Table G.1](#held-out-predictions)). In the bounded fit, the paired interval for the named-rival gain includes zero for diesel and excludes zero for E10. The ordering is sensitive to large inputs.
+
+\Needspace{10\baselineskip}
+
+[]{#held-out-predictions}**Table G.1. Held-out predictions with usable pre-move quotes**
+
+| Specification | Diesel RMSE | E10 RMSE |
+| --- | ---: | ---: |
+| Calendar and price-level controls | 2.816 | 2.054 |
+| Cheapest rival brand, raw changes | 3.077 | 2.289 |
+| Named rivals, raw changes | 3.596 | 3.190 |
+| Cheapest rival brand, bounded inputs | 2.747 | 2.092 |
+| Named rivals, bounded inputs | 2.643 | 1.998 |
+
+*Notes.* RMSE is in cents per liter. Bounds use the 0.5th and 99.5th percentiles of the 2010–2024 inputs. All models are scored on the same held-out actions.
