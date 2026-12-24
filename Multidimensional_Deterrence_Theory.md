@@ -17,9 +17,18 @@ header-includes:
   - |
     ~~~{=latex}
     \usepackage{setspace}
-    \AtBeginDocument{\doublespacing\hypersetup{bookmarksdepth=3}}
     \usepackage{pdfpages}
     \usepackage{needspace}
+    \newcommand{\DraftHeader}{{\small\sffamily\bfseries\color{black!70}DRAFT}}
+    \makeatletter
+    \let\original@ps@plain\ps@plain
+    \def\ps@plain{%
+      \original@ps@plain
+      \def\@oddhead{\hfil\DraftHeader}%
+      \let\@evenhead\@oddhead
+    }
+    \makeatother
+    \AtBeginDocument{\pagestyle{plain}\doublespacing\hypersetup{bookmarksdepth=3}}
     ~~~
 ---
 
@@ -179,7 +188,7 @@ Continuity and invariance of a nonempty compact convex feasible set are sufficie
 
 **Proposition (local adjustment).** Suppose the round map is continuously differentiable near an interior equilibrium. If $\rho(J_{\mathrm{round}})<1$, the equilibrium is locally asymptotically stable. If $\rho(J_{\mathrm{round}})>1$, it is unstable. At $\rho(J_{\mathrm{round}})=1$, the linear test is generally inconclusive.
 
-For the first claim, choose an induced norm in which the operator norm of $J_{\mathrm{round}}$ is strictly less than one. Continuity gives the same strict bound in a small neighborhood, and repeated rounds contract toward the fixed point. For the second claim, a mode outside the unit circle implies local instability of the nonlinear fixed point. [Appendix B](#two-actor-proofs) gives the formal argument. Local stability allows for temporary amplification when modes are nonorthogonal ([Trefethen and Embree, 2005](#ref-trefethen)). A global convergence claim requires further restrictions, such as a uniform contraction bound on an invariant domain. Multiple roots can have different local stability and basins of attraction.
+For the first claim, choose an induced norm in which the operator norm of $J_{\mathrm{round}}$ is strictly less than one. Continuity gives the same strict bound in a small neighborhood, and repeated rounds contract toward the fixed point. For the second claim, a mode outside the unit circle implies local instability of the nonlinear fixed point. [Appendix B](#two-actor-proofs) gives the formal argument. Local stability allows for temporary amplification when modes are nonorthogonal ([Trefethen, 1997](#ref-trefethen)). A global convergence claim requires further restrictions, such as a uniform contraction bound on an invariant domain. Multiple roots can have different local stability and basins of attraction.
 
 \Needspace{19\baselineskip}
 
@@ -209,7 +218,7 @@ The framework requires a choice of actors and outcomes, evidence on the sequence
 
 ### 4.1 Pricing interpretation {#pricing-interpretation}
 
-Dynamic models show how move timing can sustain price cycles ([Maskin and Tirole, 1988](#ref-maskin)). Empirical studies distinguish cycles from sticky or cost-based pricing and examine price leadership ([Noel, 2007](#ref-noel), [Lewis, 2012](#ref-lewis)). In France, [Gautier and Le Saout (2017)](#ref-gautier) study station-level price adjustment and [Chamayou and Le Saout (2016)](#ref-chamayou) study nearby stations' responses to rebranding and lower prices. The two-fuel application uses posted moves to estimate how adjustment travels across products and rivals.
+Dynamic models show how move timing can sustain price cycles ([Maskin and Tirole, 1988](#ref-maskin)). Empirical studies distinguish cycles from sticky or cost-based pricing and examine price leadership ([Noel, 2007](#ref-noel), [Lewis, 2012](#ref-lewis)). Upstream cost changes also pass through to retail fuel prices and can lead stations to move in the same direction ([Borenstein, Cameron, and Gilbert, 1997](#ref-borenstein)). The two-fuel application uses posted moves to estimate how adjustment travels across products and rivals.
 
 For a firm setting a vector of prices $p_i$, let $\pi_i(p_i,p_{-i};z)$ be current profit with demand and cost shifters $z$. Suppose the firm chooses an interior best response at an update, taking other prices as given. Let $K_i=D^2_{p_i p_i}\pi_i$ be the own-price Hessian and $C_{ij}=D^2_{p_i p_j}\pi_i$ the effect of rival $j$’s prices on $i$’s marginal profits. Differentiating the first-order condition gives the best-response block $-K_i^{-1}C_{ij}$. A cross-fuel coefficient can reflect either a cross-fuel effect on marginal profit or interaction among the firm’s own prices through $K_i^{-1}$.
 
@@ -468,15 +477,9 @@ The companion replication guide (REPLICATION.md) documents the rebuild, includin
 
 []{#ref-berry}Berry, S., J. Levinsohn, and A. Pakes (1995). [Automobile Prices in Market Equilibrium](https://doi.org/10.2307/2171802). *Econometrica* 63(4), 841–890.
 
-[]{#ref-border}Border, K. C. (1985). [*Fixed Point Theorems with Applications to Economics and Game Theory*](https://doi.org/10.1017/CBO9780511625756). Cambridge University Press.
-
-[]{#ref-chamayou}Chamayou, É., and R. Le Saout (2016). [Changement d’enseigne sur le marché français des carburants : effets sur la concurrence locale d’une baisse des prix](https://dialnet.unirioja.es/servlet/articulo?codigo=5714091). *Revue économique* 67(5), 1085–1105.
+[]{#ref-borenstein}Borenstein, S., A. C. Cameron, and R. Gilbert (1997). [Do Gasoline Prices Respond Asymmetrically to Crude Oil Price Changes?](https://doi.org/10.1162/003355397555118) *Quarterly Journal of Economics* 112(1), 305–339.
 
 []{#ref-gale}Gale, D., and H. Nikaidô (1965). [The Jacobian matrix and global univalence of mappings](https://doi.org/10.1007/BF01360282). *Mathematische Annalen*, 159, 81–93.
-
-[]{#ref-gautier}Gautier, E., and R. Le Saout (2017). [L’ajustement microéconomique des prix des carburants en France](https://www.persee.fr/doc/ecop_0249-4744_2017_num_210_1_8208). *Économie & prévision* no. 210, 1–24.
-
-[]{#ref-hirsch}Hirsch, M. W., C. C. Pugh, and M. Shub (1977). [*Invariant Manifolds*](https://link.springer.com/book/10.1007/BFb0092042). Lecture Notes in Mathematics 583. Springer.
 
 []{#ref-horn}Horn, R. A., and C. R. Johnson (2013). [*Matrix Analysis*](https://doi.org/10.1017/CBO9781139020411), 2nd ed. Cambridge University Press.
 
@@ -486,13 +489,15 @@ The companion replication guide (REPLICATION.md) documents the rebuild, includin
 
 []{#ref-maskin}Maskin, E., and J. Tirole (1988). [A Theory of Dynamic Oligopoly, II: Price Competition, Kinked Demand Curves, and Edgeworth Cycles](https://doi.org/10.2307/1911701). *Econometrica* 56(3), 571–599.
 
+[]{#ref-mas-colell}Mas-Colell, A., M. D. Whinston, and J. R. Green (1995). [*Microeconomic Theory*](https://ideas.repec.org/b/oxp/obooks/9780195102680.html). Oxford University Press.
+
 []{#ref-noel}Noel, M. D. (2007). [Edgeworth Price Cycles, Cost-Based Pricing, and Sticky Pricing in Retail Gasoline Markets](https://doi.org/10.1162/rest.89.2.324). *Review of Economics and Statistics* 89(2), 324–334.
 
 []{#ref-rudin}Rudin, W. (1976). [*Principles of Mathematical Analysis*](https://libcat.kyu.ac.ug/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=12988), 3rd ed. McGraw-Hill.
 
-[]{#ref-shub}Shub, M. (1987). [*Global Stability of Dynamical Systems*](https://link.springer.com/book/10.1007/978-1-4757-1947-5). Springer.
+[]{#ref-teschl}Teschl, G. (2012). [*Ordinary Differential Equations and Dynamical Systems*](https://www.mat.univie.ac.at/~gerald/ftp/book-ode/index.html). Graduate Studies in Mathematics 140. American Mathematical Society.
 
-[]{#ref-trefethen}Trefethen, L. N., and M. Embree (2005). [*Spectra and Pseudospectra: The Behavior of Nonnormal Matrices and Operators*](https://press.princeton.edu/books/hardcover/9780691119465/spectra-and-pseudospectra). Princeton University Press.
+[]{#ref-trefethen}Trefethen, L. N. (1997). [Pseudospectra of Linear Operators](https://doi.org/10.1137/S0036144595295284). *SIAM Review* 39(3), 383–406.
 
 \newpage
 
@@ -618,7 +623,7 @@ Theorem 5 gives uniqueness, including asymmetric candidates, and global converge
 [Appendix A](#two-actor-theorems) states the theorems and propositions proved below.
 
 
-**Proof of Theorem 1.** The two inclusions make $F=R^B\circ R^A$ a continuous self-map of $K^A$. Brouwer's theorem ([Border, 1985](#ref-border)) supplies a fixed point $x^*$. Pair it with $R^A(x^*)\in K^B$ to obtain an equilibrium. Conversely, any equilibrium gives a fixed point of $F$. $\square$
+**Proof of Theorem 1.** The two inclusions make $F=R^B\circ R^A$ a continuous self-map of $K^A$. Brouwer's theorem ([Mas-Colell, Whinston, and Green, 1995](#ref-mas-colell)) supplies a fixed point $x^*$. Pair it with $R^A(x^*)\in K^B$ to obtain an equilibrium. Conversely, any equilibrium gives a fixed point of $F$. $\square$
 
 **Proof of Theorem 2.** The chain rule gives $DG(x^*)=I_n-M(x^*)$. By (6), the inverse function theorem gives a neighborhood in which $G$ is one-to-one. Its zero there gives the locally unique equilibrium pair. $\square$
 
@@ -636,9 +641,9 @@ $$
 F(x)-F(z)=\int_0^1M(z+t(x-z))(x-z)\,dt.
 $$
 
-Taking the induced norm gives $\|F(x)-F(z)\|\le c\|x-z\|$. Since $F$ maps the closed set $K^A$ into itself, Banach's theorem ([Border, 1985](#ref-border)) gives the fixed point and its basin. Iterating the inequality with $z=x^*$ gives the convergence bound. $\square$
+Taking the induced norm gives $\|F(x)-F(z)\|\le c\|x-z\|$. Since $F$ maps the closed set $K^A$ into itself, Banach's theorem ([Rudin, 1976](#ref-rudin)) gives the fixed point and its basin. Iterating the inequality with $z=x^*$ gives the convergence bound. $\square$
 
-**Proof of Theorem 6.** The hyperbolic splitting of $M^*$ decomposes $\mathbb{R}^n$ into real invariant generalized eigenspaces $E^s\oplus E^u$ associated with eigenvalues of modulus below and above one. Their dimensions are $n_s$ and $n_u$. The local stable manifold theorem for maps gives a local invariant manifold tangent to $E^s$ at $x^*$, consisting locally of points that remain near and converge to the fixed point. This stable-manifold conclusion also holds for a noninvertible map. When $F$ is a local diffeomorphism, applying the theorem to the local inverse gives the unstable manifold tangent to $E^u$ ([Hirsch, Pugh and Shub, 1977](#ref-hirsch); [Shub, 1987](#ref-shub)). If $n_u=1$, $n_s=n-1$. The codimension statement alone does not establish a global basin boundary. $\square$
+**Proof of Theorem 6.** The hyperbolic splitting of $M^*$ decomposes $\mathbb{R}^n$ into real invariant generalized eigenspaces $E^s\oplus E^u$ associated with eigenvalues of modulus below and above one. Their dimensions are $n_s$ and $n_u$. The forward-orbit construction of the local stable manifold uses nonnegative powers of the stable block and inverse powers of the unstable block ([Teschl, 2012, Section 10.4](#ref-teschl)). The unstable block is invertible by hyperbolicity, so the forward contraction argument applies even when the stable block is singular. This gives a local invariant manifold tangent to $E^s$ at $x^*$, consisting locally of points that remain near and converge to the fixed point. When $F$ is a local diffeomorphism, the same construction for the local inverse gives the unstable manifold tangent to $E^u$. If $n_u=1$, $n_s=n-1$. The codimension statement alone does not establish a global basin boundary. $\square$
 
 **Proof of Proposition 1.** For $n=2$, take identical Jacobians $J^A=J^B=C$ with
 
@@ -858,7 +863,16 @@ Each axis gives one brand's cut, as in [Figure 1](#reciprocal-response-figure). 
 
 [Figures F.1–F.4](#f-scalar-curves) show the scalar curves under both quote rules, and [Figures F.5–F.7](#f-pilot-curves) show the pilot curves. [Figures F.8–F.10](#f-pooled-curves) show the pooled fit for the supported three-brand market-month with the most actions, an Esso, Total Access, and TotalEnergies market in January 2026 with 146 actions. [Figures F.11–F.12](#f-system-figures) show how the fitted system transmits a simulated diesel cut and how spectral radii vary across supported markets.
 
-\includepdf[pages=-,fitpaper=true,pagecommand={\thispagestyle{empty}},picturecommand={\put(396,14){\makebox(0,0){\thepage}}},addtotoc={1,subsubsection,3,Two-brand regression tables,f-regression-tables,3,subsubsection,3,Three-brand regression tables,f-pilot-tables,5,subsubsection,3,Pooled regression tables,f-pooled-tables,7,subsubsection,3,Two-brand scalar curves,f-scalar-curves,11,subsubsection,3,Three-brand pilot curves,f-pilot-curves,14,subsubsection,3,Pooled reciprocal curves,f-pooled-curves,17,subsubsection,3,Full-system response and stability,f-system-figures}]{research/non-conflict/france-fuel-history/French_Fuel_Empirical_Tables_and_Figures.pdf}
+\includepdf[
+  pages=-,
+  fitpaper=true,
+  pagecommand={\thispagestyle{empty}},
+  picturecommand={%
+    \put(396,14){\makebox(0,0){\thepage}}%
+    \put(756,586){\makebox(0,0)[r]{\DraftHeader}}%
+  },
+  addtotoc={1,subsubsection,3,Two-brand regression tables,f-regression-tables,3,subsubsection,3,Three-brand regression tables,f-pilot-tables,5,subsubsection,3,Pooled regression tables,f-pooled-tables,7,subsubsection,3,Two-brand scalar curves,f-scalar-curves,11,subsubsection,3,Three-brand pilot curves,f-pilot-curves,14,subsubsection,3,Pooled reciprocal curves,f-pooled-curves,17,subsubsection,3,Full-system response and stability,f-system-figures}
+]{research/non-conflict/france-fuel-history/French_Fuel_Empirical_Tables_and_Figures.pdf}
 
 \newpage
 
