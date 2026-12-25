@@ -18,6 +18,19 @@ Research repository for extending empirical deterrence response curves to multip
 - [Next steps from the December 2026 review](research/next-steps/README.md)
 - [Checksums for files kept outside the repository](research/external-files.csv)
 
+## Rebuild the theory manuscript
+
+From the repository root, run the following commands with Python 3, Pandoc 3 and a TeX installation that includes pdfLaTeX, PGFPlots 1.18 or later, pdfpages and the Palatino and Helvetica fonts.
+
+```sh
+python3 research/theory/verify_response_schedules.py
+pandoc --from=markdown-implicit_figures --shift-heading-level-by=-1 \
+  --pdf-engine=pdflatex Multidimensional_Deterrence_Theory.md \
+  -o Multidimensional_Deterrence_Theory.pdf
+```
+
+The Python script uses the standard library to check the order reversal in Section 3.2, all 13 fixed schedules in Section 3.4 and the alternating sequence. It prints the coordinates for Figure 2. The PDF build uses the existing fuel exhibits. Table 4 uses counts from the reported estimates. Neither command re-estimates the fuel models.
+
 ## Reproduce the historical incident extracts
 
 Run from the repository root with Python 3.12 and curl.
