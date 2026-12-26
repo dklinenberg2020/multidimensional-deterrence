@@ -1,11 +1,6 @@
 ---
 title: "Multidimensional Deterrence Curves"
 subtitle: "Strategic Interaction Across Actors and Outcomes"
-author:
-  - 'Danny Klinenberg`\tabularnewline[4pt]{\footnotesize\shortstack[c]{University of California Institute\\on Global Conflict and Cooperation}}`{=latex}'
-  - 'Eli Berman`\tabularnewline[4pt]{\footnotesize\shortstack[c]{Department of Economics\\UC San Diego}}`{=latex}'
-  - 'Esteban Klor`\tabularnewline[4pt]{\footnotesize\shortstack[c]{Department of Economics\\Hebrew University of Jerusalem}}`{=latex}'
-author-meta: "Danny Klinenberg; Eli Berman; Esteban Klor"
 date: December 25, 2026
 block-headings: false
 colorlinks: true
@@ -32,9 +27,7 @@ header-includes:
     \renewcommand{\@maketitle}{\newpage\null\vskip 1.4em
       \begin{center}
         {\color{accent}\LARGE\bfseries\@title\par}\vskip 1.7em
-        {\setlength{\tabcolsep}{0pt}\renewcommand{\and}{\end{tabular}\hfill\begin{tabular}[t]{c}}\large
-        \begin{tabular}[t]{c}\@author\end{tabular}\par}
-        \vskip 1.2em{\normalsize\@date\par}
+        {\normalsize\@date\par}
       \end{center}\par\vskip 1.0em}
     \makeatother
     \newcommand{\DraftHeader}{{\footnotesize\sffamily\bfseries\color{black!65}DRAFT}}
